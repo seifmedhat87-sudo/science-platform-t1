@@ -9,15 +9,18 @@
 
 | الحقل | النوع |
 | --- | --- |
+| `id` | string — نفس قيمة `lessonId` (اسم بديل يسهّل على المحمّل) |
 | `lessonId` | string |
+| `lessonNumber` | integer — نفس قيمة `order` |
 | `order` | integer |
+| `durationMinutes` | integer — مجموع دقائق أقسام الدرس |
 | `title` | string |
 | `pageRange` | object — from, to |
 | `estimatedMinutes` | integer |
 | `learningObjectives` | array |
 | `keyTerms` | array — عناصرها: term, definition, pageRef |
 | `summary` | object — mustMemorize, mustUnderstand |
-| `flashcards` | array — عناصرها: front, back, pageRef |
+| `flashcards` | array — عناصرها: front, back, pageRef, kind (`term` للمصطلح/التعريف، `law` للقانون/الاستخدام، `experiment` للتجربة/الاستنتاج) |
 | `teacherReview` | array |
 
 ## 1ب) القسم — `lesson.sections[]`
@@ -385,3 +388,32 @@ interactive_question: ...
 ## 9) الأشكال — `public/figures/figures.json`
 
 `{meta, figures:[{figureId, bookLabel, page, sectionId, caption, description, needsTeacherReview, svg, note?}]}`. الحقل `svg` مسار نسبي داخل `public/figures/` أو `null`.
+
+## 10) سكربتات السبورة بصيغة الموجز — `content/whiteboard-scripts/u01_lXX_pYY.json`
+
+| الحقل | النوع |
+| --- | --- |
+| `videoId` | string — `u01_lXX_pYY_whiteboard` |
+| `lessonId` / `sectionId` | string |
+| `title` | string |
+| `estimatedDuration` | integer — ثوانٍ |
+| `audioFile` | string — `/audio/u01_lXX_pYY.mp3` |
+| `learningGoal` | string |
+| `boardStyle` | object — background, penColor, accentColor, font, rtl |
+| `eventTypes` | array — أنواع الأحداث المستخدمة في الملف |
+| `note` | string — ملاحظة تحريرية |
+| `timeline` | array — كل حدث: `time`, `type`, وحقول النوع |
+
+أنواع الأحداث المستخدمة مأخوذة من قائمة الموجز الخمسة عشر: `write_text`, `draw_shape`, `draw_arrow`, `highlight`, `erase`, `show_question`, `pause_for_thinking`, `reveal_answer`. والمخطط الأوسع (15 نوعًا مع `zoom` و`show_image` و`show_experiment_step` و`show_result` و`compare` و`label` و`draw_table`) يبقى في `content/whiteboard-videos/`.
+
+## 11) أدوات تحويل النص إلى كلام — `tools/tts/`
+
+| الملف | الغرض |
+| --- | --- |
+| `README.md` | مقارنة محركات TTS العربية (Piper، XTTS v2، OpenVoice V2، Kokoro، eSpeak NG) + التوصية + التثبيت على Linux وWindows + نصائح وضوح النطق |
+| `requirements.txt` | حزم بايثون المطلوبة |
+| `synthesize.py` | يقرأ السكربتات الستة المفاتيح ويحوّل وقفات `(وقفة)` إلى صمت زمني، ويولّد MP3 ويكتب `public/audio/audio-manifest.json` |
+
+## 12) رسوم SVG — `public/figures/lesson-diagrams/`
+
+شكل واحد لكل شكل مطبوع في الوحدة (`fig-01.svg` … `fig-54.svg`)، وحقل `svg` في `public/figures/figures.json` يشير إلى مساره. الرسم تخطيطي مبسّط، وتسمياته مأخوذة من وصف الشكل المطبوع وتعليقه، وليس نسخًا فنيًا للصورة المطبوعة.

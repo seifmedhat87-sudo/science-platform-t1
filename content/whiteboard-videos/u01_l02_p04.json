@@ -1,0 +1,167 @@
+{
+ "videoId": "u01_l02_p04_whiteboard",
+ "lessonId": "2-1",
+ "sectionId": "2-1-s4",
+ "title": "التحلل المائي للأملاح",
+ "estimatedDuration": 100,
+ "audioFile": "/audio/u01_l02_p04.mp3",
+ "learningGoal": "يصنف الأملاح إلى حمضية وقاعدية ومتعادلة",
+ "boardStyle": {
+  "background": "white",
+  "penColor": "#1E40AF",
+  "accentColor": "#F59E0B",
+  "font": "Cairo",
+  "rtl": true
+ },
+ "timeline": [
+  {
+   "time": 0,
+   "type": "write_text",
+   "text": "التحلل المائي للأملاح",
+   "position": {
+    "x": 80,
+    "y": 60
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "ليس كل ملح يُذاب في الماء يعطي محلولًا متعادلًا.",
+   "learningGoal": "يوصل الفكرة: التحلل المائي للأملاح"
+  },
+  {
+   "time": 5,
+   "type": "write_text",
+   "text": "ملح + ماء ← حمض + قاعدة",
+   "position": {
+    "x": 80,
+    "y": 140
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "ليس كل ملح يُذاب في الماء يعطي محلولًا متعادلًا.",
+   "learningGoal": "يوصل الفكرة: ملح + ماء ← حمض + قاعدة"
+  },
+  {
+   "time": 11,
+   "type": "draw_table",
+   "text": "NH4Cl: حمضي | NaHCO3: قاعدي | NH4HCO3: متعادل",
+   "duration": 7,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "ليس كل ملح يُذاب في الماء يعطي محلولًا متعادلًا.",
+   "learningGoal": "يعرض البيانات في جدول بسيط: NH4Cl: حمضي | NaHCO3: قاعدي | NH4HCO3: متعادل"
+  },
+  {
+   "time": 21,
+   "type": "highlight",
+   "target": "NH4Cl",
+   "color": "#F59E0B",
+   "duration": 2,
+   "text": "NH4Cl",
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "بعض الأملاح تجعل الماء حمضيًا وبعضها قاعديًا.",
+   "learningGoal": "يبرز النقطة الأهم في الشرح"
+  },
+  {
+   "time": 26,
+   "type": "write_text",
+   "text": "حمضي: يقل OH− ويزيد H+",
+   "position": {
+    "x": 80,
+    "y": 320
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "التحلل المائي للأملاح هو تفاعل يحدث عند ذوبان ملح صلب في الماء مكونًا حمضًا وقاعدة، أحدهما أو كلاهما ضعيف.",
+   "learningGoal": "يوصل الفكرة: حمضي: يقل OH− ويزيد H+"
+  },
+  {
+   "time": 31,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "التحلل المائي للأملاح هو تفاعل يحدث عند ذوبان ملح صلب في الماء مكونًا حمضًا وقاعدة، أحدهما أو كلاهما ضعيف.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 35,
+   "type": "write_text",
+   "text": "قاعدي: يقل H+ ويزيد OH−",
+   "position": {
+    "x": 80,
+    "y": 390
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "ثلاث حالات: الأولى الملح الحمضي، مثل كلوريد الأمونيوم، حيث يقل تركيز أيونات الهيدروكسيد ويزيد تركيز أيونات الهيدروجين فيصبح المحلول حمضيًا.",
+   "learningGoal": "يوصل الفكرة: قاعدي: يقل H+ ويزيد OH−"
+  },
+  {
+   "time": 42,
+   "type": "write_text",
+   "text": "متعادل: لا يتأثر التركيزان",
+   "position": {
+    "x": 80,
+    "y": 460
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "ثلاث حالات: الأولى الملح الحمضي، مثل كلوريد الأمونيوم، حيث يقل تركيز أيونات الهيدروكسيد ويزيد تركيز أيونات الهيدروجين فيصبح المحلول حمضيًا.",
+   "learningGoal": "يوصل الفكرة: متعادل: لا يتأثر التركيزان"
+  },
+  {
+   "time": 48,
+   "type": "show_question",
+   "questionId": "q-u01-l02-p04-01",
+   "text": "لماذا يكون محلول كلوريد الأمونيوم حمضيًا؟",
+   "duration": 8,
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "الثانية الملح القاعدي، مثل بيكربونات الصوديوم، حيث يقل تركيز أيونات الهيدروجين ويزيد تركيز أيونات الهيدروكسيد فيصبح المحلول قاعديًا.",
+   "learningGoal": "يتحقق من فهم الطالب للسؤال المطروح"
+  },
+  {
+   "time": 58,
+   "type": "pause_for_thinking",
+   "text": "فكر قبل الإجابة",
+   "duration": 5,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "الثالثة الملح المتعادل، مثل بيكربونات الأمونيوم، حيث لا يتأثر تركيز الأيونين فيبقى المحلول متعادلًا.",
+   "learningGoal": "يتيح وقتًا للطالب للتفكير قبل الإجابة"
+  },
+  {
+   "time": 64,
+   "type": "reveal_answer",
+   "text": "لأن OH− يقل و H+ يزيد (ص11)",
+   "duration": 4,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "الثالثة الملح المتعادل، مثل بيكربونات الأمونيوم، حيث لا يتأثر تركيز الأيونين فيبقى المحلول متعادلًا.",
+   "learningGoal": "يثبت الإجابة الصحيحة بعد المحاولة"
+  },
+  {
+   "time": 68,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 6,
+   "scriptSentence": "فكر قبل أن تكمل: ما الذي يحدد نوع المحلول؟",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 72,
+   "type": "show_result",
+   "text": "نقطة امتحان: اربط النوع بتركيز الأيونين",
+   "duration": 5,
+   "scriptSentenceIndex": 6,
+   "scriptSentence": "فكر قبل أن تكمل: ما الذي يحدد نوع المحلول؟",
+   "learningGoal": "يعرض نتيجة أو استنتاجًا: نقطة امتحان: اربط النوع بتركيز الأيونين"
+  },
+  {
+   "time": 78,
+   "type": "erase",
+   "text": "مسح",
+   "duration": 2,
+   "scriptSentenceIndex": 7,
+   "scriptSentence": "نعم، أي الأيونين يزيد وأيهما يقل.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  }
+ ]
+}

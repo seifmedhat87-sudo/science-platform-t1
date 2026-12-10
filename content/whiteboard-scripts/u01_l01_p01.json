@@ -1,0 +1,204 @@
+{
+ "videoId": "u01_l01_p01_whiteboard",
+ "lessonId": "1-1",
+ "sectionId": "1-1-s1",
+ "title": "الغلاف المائي وتوزيع الماء على الأرض",
+ "estimatedDuration": 85,
+ "audioFile": "/audio/u01_l01_p01.mp3",
+ "learningGoal": "يوضح معنى الغلاف المائي ونسب الماء واليابس والعذب",
+ "boardStyle": {
+  "background": "white",
+  "penColor": "#1E40AF",
+  "accentColor": "#F59E0B",
+  "font": "Cairo",
+  "rtl": true
+ },
+ "eventTypes": [
+  "write_text",
+  "draw_shape",
+  "draw_arrow",
+  "highlight",
+  "show_question",
+  "pause_for_thinking",
+  "reveal_answer"
+ ],
+ "note": "نسخة المشغل: الأنواع السبعة التي تنفذها المنصة فقط، مع حدث erase لمسح اللوحة. المخطط الكامل بأنواعه الـ15 في content/whiteboard-videos بنفس الاسم.",
+ "timeline": [
+  {
+   "time": 0,
+   "type": "write_text",
+   "text": "الغلاف المائي",
+   "position": {
+    "x": 80,
+    "y": 60
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "أهلاً بك.",
+   "learningGoal": "يوصل الفكرة: الغلاف المائي"
+  },
+  {
+   "time": 4,
+   "type": "write_text",
+   "text": "الماء = 70% من سطح الأرض",
+   "position": {
+    "x": 80,
+    "y": 140
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "أهلاً بك.",
+   "learningGoal": "يوصل الفكرة: الماء = 70% من سطح الأرض"
+  },
+  {
+   "time": 9,
+   "type": "draw_shape",
+   "shape": "circle",
+   "position": {
+    "x": 620,
+    "y": 160
+   },
+   "size": {
+    "w": 160,
+    "h": 160
+   },
+   "label": "70% ماء",
+   "duration": 4,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "انظر إلى صورة الأرض من الفضاء… ماذا تلاحظ؟",
+   "learningGoal": "يرسم الفكرة بصريًا على السبورة"
+  },
+  {
+   "time": 15,
+   "type": "draw_shape",
+   "shape": "circle",
+   "position": {
+    "x": 620,
+    "y": 160
+   },
+   "size": {
+    "w": 90,
+    "h": 90
+   },
+   "label": "30% يابس",
+   "duration": 4,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "انظر إلى صورة الأرض من الفضاء… ماذا تلاحظ؟",
+   "learningGoal": "يرسم الفكرة بصريًا على السبورة"
+  },
+  {
+   "time": 20,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "اللون الأزرق هو الأغلب.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 24,
+   "type": "write_text",
+   "text": "97% مالح",
+   "position": {
+    "x": 80,
+    "y": 300
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "هذا الماء هو ما يجعل أرضنا مختلفة عن بقية كواكب النظام الشمسي، ويسمى الغلاف المائي.",
+   "learningGoal": "يوصل الفكرة: 97% مالح"
+  },
+  {
+   "time": 29,
+   "type": "write_text",
+   "text": "2% متجمد",
+   "position": {
+    "x": 80,
+    "y": 370
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "هذا الماء هو ما يجعل أرضنا مختلفة عن بقية كواكب النظام الشمسي، ويسمى الغلاف المائي.",
+   "learningGoal": "يوصل الفكرة: 2% متجمد"
+  },
+  {
+   "time": 34,
+   "type": "write_text",
+   "text": "1% عذب متاح",
+   "position": {
+    "x": 80,
+    "y": 440
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "الماء يغطي حوالي سبعين بالمئة من سطح الأرض، واليابس ثلاثين بالمئة فقط.",
+   "learningGoal": "يوصل الفكرة: 1% عذب متاح"
+  },
+  {
+   "time": 40,
+   "type": "highlight",
+   "target": "1% عذب متاح",
+   "color": "#F59E0B",
+   "duration": 2,
+   "text": "1% عذب متاح",
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "لكن انتبه… ليس كل هذا الماء صالحًا للشرب.",
+   "learningGoal": "يبرز النقطة الأهم في الشرح"
+  },
+  {
+   "time": 45,
+   "type": "show_question",
+   "questionId": "q-u01-l01-p01-01",
+   "text": "إذا كانت المياه تغطي 70% من سطح الأرض، فما نسبة اليابس؟",
+   "duration": 8,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "لكن انتبه… ليس كل هذا الماء صالحًا للشرب.",
+   "learningGoal": "يتحقق من فهم الطالب للسؤال المطروح"
+  },
+  {
+   "time": 55,
+   "type": "pause_for_thinking",
+   "text": "فكر قبل أن نكمل",
+   "duration": 5,
+   "scriptSentenceIndex": 7,
+   "scriptSentence": "فكم يبقى عذبًا متاحًا؟",
+   "learningGoal": "يتيح وقتًا للطالب للتفكير قبل الإجابة"
+  },
+  {
+   "time": 60,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 7,
+   "scriptSentence": "فكم يبقى عذبًا متاحًا؟",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 63,
+   "type": "reveal_answer",
+   "text": "30% — من الشكل 1-1 ص5",
+   "duration": 4,
+   "scriptSentenceIndex": 8,
+   "scriptSentence": "واحد بالمئة فقط، في الأنهار والبحيرات والجداول والخزانات والمياه الجوفية.",
+   "learningGoal": "يثبت الإجابة الصحيحة بعد المحاولة"
+  },
+  {
+   "time": 69,
+   "type": "write_text",
+   "text": "نقطة امتحان: احفظ النسب الثلاث مع وصفها",
+   "duration": 5,
+   "scriptSentenceIndex": 8,
+   "scriptSentence": "واحد بالمئة فقط، في الأنهار والبحيرات والجداول والخزانات والمياه الجوفية.",
+   "learningGoal": "يعرض نتيجة أو استنتاجًا: نقطة امتحان: احفظ النسب الثلاث مع وصفها"
+  },
+  {
+   "time": 76,
+   "type": "erase",
+   "text": "مسح الفراغ",
+   "duration": 2,
+   "scriptSentenceIndex": 9,
+   "scriptSentence": "فكر قبل أن تكمل: لو كانت المياه تغطي سبعين بالمئة من الأرض، فلماذا نخاف من نقص الماء العذب؟",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  }
+ ]
+}

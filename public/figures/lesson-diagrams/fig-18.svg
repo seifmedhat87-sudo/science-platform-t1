@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="الطاقة الحرارية ودرجة الحرارة: عندما تزداد الطاقة الحرارية لمادة تتحرك جزيئاتها أسرع.">
+<rect width="560" height="380" fill="#ffffff"/>
+<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الطاقة الحرارية ودرجة الحرارة: عندما تزداد الطاقة الحرارية</text>
+<text x="536" y="40" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">لمادة تتحرك جزيئاتها أسرع.</text>
+<rect x="60" y="64" width="440" height="48" rx="10" fill="#1E40AF" opacity="0.08" stroke="#1E40AF" stroke-width="1.6"/>
+<circle cx="92" cy="88" r="15" fill="#F59E0B" opacity="0.85"/>
+<text x="92" y="93" direction="rtl" font-family="Cairo, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">1</text>
+<text x="300" y="93" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">طاقة حرارية أكبر</text>
+<rect x="60" y="136" width="440" height="48" rx="10" fill="#1E40AF" opacity="0.08" stroke="#1E40AF" stroke-width="1.6"/>
+<circle cx="92" cy="160" r="15" fill="#F59E0B" opacity="0.85"/>
+<text x="92" y="165" direction="rtl" font-family="Cairo, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">2</text>
+<text x="300" y="165" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">حركة جزيئات أسرع</text>
+</svg>

@@ -1,0 +1,198 @@
+{
+ "videoId": "u01_l02_p01_whiteboard",
+ "lessonId": "2-1",
+ "sectionId": "2-1-s1",
+ "title": "تركيب جزيء الماء وقطبيته",
+ "estimatedDuration": 100,
+ "audioFile": "/audio/u01_l02_p01.mp3",
+ "learningGoal": "يصف التركيب والنسب والزاوية ويشرح القطبية",
+ "boardStyle": {
+  "background": "white",
+  "penColor": "#1E40AF",
+  "accentColor": "#F59E0B",
+  "font": "Cairo",
+  "rtl": true
+ },
+ "eventTypes": [
+  "write_text",
+  "draw_shape",
+  "draw_arrow",
+  "highlight",
+  "show_question",
+  "pause_for_thinking",
+  "reveal_answer"
+ ],
+ "note": "نسخة المشغل: الأنواع السبعة التي تنفذها المنصة فقط، مع حدث erase لمسح اللوحة. المخطط الكامل بأنواعه الـ15 في content/whiteboard-videos بنفس الاسم.",
+ "timeline": [
+  {
+   "time": 0,
+   "type": "write_text",
+   "text": "تركيب جزيء الماء",
+   "position": {
+    "x": 80,
+    "y": 60
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "جزيء الماء بسيط: ثلاث ذرات فقط.",
+   "learningGoal": "يوصل الفكرة: تركيب جزيء الماء"
+  },
+  {
+   "time": 5,
+   "type": "draw_shape",
+   "shape": "circle",
+   "position": {
+    "x": 620,
+    "y": 160
+   },
+   "size": {
+    "w": 120,
+    "h": 120
+   },
+   "label": "O",
+   "duration": 3,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "جزيء الماء بسيط: ثلاث ذرات فقط.",
+   "learningGoal": "يرسم الفكرة بصريًا على السبورة"
+  },
+  {
+   "time": 11,
+   "type": "draw_shape",
+   "shape": "circle",
+   "position": {
+    "x": 540,
+    "y": 300
+   },
+   "size": {
+    "w": 70,
+    "h": 70
+   },
+   "label": "H",
+   "duration": 3,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "جزيء الماء بسيط: ثلاث ذرات فقط.",
+   "learningGoal": "يرسم الفكرة بصريًا على السبورة"
+  },
+  {
+   "time": 17,
+   "type": "draw_shape",
+   "shape": "circle",
+   "position": {
+    "x": 700,
+    "y": 300
+   },
+   "size": {
+    "w": 70,
+    "h": 70
+   },
+   "label": "H",
+   "duration": 3,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "لكن هذه البساطة هي سر كل خواص الماء.",
+   "learningGoal": "يرسم الفكرة بصريًا على السبورة"
+  },
+  {
+   "time": 21,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "لكن هذه البساطة هي سر كل خواص الماء.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 25,
+   "type": "write_text",
+   "text": "104.5°",
+   "position": {
+    "x": 620,
+    "y": 360
+   },
+   "duration": 2,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "لكن هذه البساطة هي سر كل خواص الماء.",
+   "learningGoal": "يسمّي الجزء المرسوم"
+  },
+  {
+   "time": 32,
+   "type": "write_text",
+   "text": "O = 88.89%  |  H = 11.11%",
+   "position": {
+    "x": 80,
+    "y": 430
+   },
+   "duration": 4,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "جزيء الماء يتكون من اتحاد ذرة أكسجين وذرتي هيدروجين.",
+   "learningGoal": "يوصل الفكرة: O = 88.89%  |  H = 11.11%"
+  },
+  {
+   "time": 39,
+   "type": "highlight",
+   "target": "88.89%",
+   "color": "#F59E0B",
+   "duration": 2,
+   "text": "88.89%",
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "جزيء الماء يتكون من اتحاد ذرة أكسجين وذرتي هيدروجين.",
+   "learningGoal": "يبرز النقطة الأهم في الشرح"
+  },
+  {
+   "time": 44,
+   "type": "write_text",
+   "left": "δ− على O",
+   "right": "δ+ على H",
+   "text": "δ− على O مقابل δ+ على H — سبب القطبية: اختلاف السالبية الكهربية",
+   "duration": 6,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "الأكسجين يمثل ثمانية وثمانين وتسعة من عشرة بالمئة من كتلة الجزيء، والهيدروجين أحد عشر وواحد من مئة بالمئة.",
+   "learningGoal": "يقارن بين مفهومين: سبب القطبية: اختلاف السالبية الكهربية"
+  },
+  {
+   "time": 52,
+   "type": "show_question",
+   "questionId": "q-u01-l02-p01-01",
+   "text": "ما نسبة كتلة الهيدروجين في جزيء الماء؟",
+   "duration": 8,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "الأكسجين يمثل ثمانية وثمانين وتسعة من عشرة بالمئة من كتلة الجزيء، والهيدروجين أحد عشر وواحد من مئة بالمئة.",
+   "learningGoal": "يتحقق من فهم الطالب للسؤال المطروح"
+  },
+  {
+   "time": 60,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "ترتبط ذرتا الهيدروجين بذرة الأكسجين برابطتين تساهميتين أحاديتين، وبينهما زاوية قياسها حوالي مئة وأربع درجات ونصف.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 64,
+   "type": "reveal_answer",
+   "text": "11.11%",
+   "duration": 3,
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "ترتبط ذرتا الهيدروجين بذرة الأكسجين برابطتين تساهميتين أحاديتين، وبينهما زاوية قياسها حوالي مئة وأربع درجات ونصف.",
+   "learningGoal": "يثبت الإجابة الصحيحة بعد المحاولة"
+  },
+  {
+   "time": 69,
+   "type": "write_text",
+   "text": "نقطة امتحان: القطبية سببها السالبية الكهربية (ص8)",
+   "duration": 5,
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "ترتبط ذرتا الهيدروجين بذرة الأكسجين برابطتين تساهميتين أحاديتين، وبينهما زاوية قياسها حوالي مئة وأربع درجات ونصف.",
+   "learningGoal": "يعرض نتيجة أو استنتاجًا: نقطة امتحان: القطبية سببها السالبية الكهربية (ص8)"
+  },
+  {
+   "time": 76,
+   "type": "erase",
+   "text": "مسح",
+   "duration": 2,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "والآن انتبه للقطبية: الأكسجين أعلى سالبية كهربية من الهيدروجين، فتُستقطب الإلكترونات الرابطة تجاهه، فتظهر شحنة جزئية سالبة على الأكسجين وشحنة جزئية موجبة على الهيدروجين.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  }
+ ]
+}

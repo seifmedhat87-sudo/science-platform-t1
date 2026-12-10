@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="كائنات وحيدة الخلية (أميبا، براميسيوم، يوجلينا) يظهر فيها تركيب الفجوة المنقبضة.">
+<rect width="560" height="380" fill="#ffffff"/>
+<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">كائنات وحيدة الخلية (أميبا، براميسيوم، يوجلينا) يظهر فيها</text>
+<text x="536" y="40" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">تركيب الفجوة المنقبضة.</text>
+<ellipse cx="130" cy="190" rx="52" ry="40" fill="#1E40AF" opacity="0.10" stroke="#1E40AF" stroke-width="2"/>
+<text x="130" y="275" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">أميبا</text>
+<ellipse cx="280" cy="190" rx="58" ry="34" fill="#1E40AF" opacity="0.10" stroke="#1E40AF" stroke-width="2"/>
+<path d="M222 190 q58 -30 116 0 q-58 30 -116 0" fill="none" stroke="#1E40AF" stroke-width="1.4" opacity="0.6"/>
+<text x="280" y="275" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">براميسيوم</text>
+<ellipse cx="432" cy="190" rx="46" ry="30" fill="#1E40AF" opacity="0.10" stroke="#1E40AF" stroke-width="2"/>
+<path d="M478 190 q26 -22 30 -4 q-6 18 -30 4" fill="#F59E0B" opacity="0.35" stroke="#F59E0B" stroke-width="1.6"/>
+<text x="432" y="275" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">يوجلينا</text>
+<circle cx="110" cy="182" r="8" fill="#93c5fd" opacity="0.9" stroke="#1E40AF" stroke-width="1.2"/>
+<circle cx="300" cy="182" r="8" fill="#93c5fd" opacity="0.9" stroke="#1E40AF" stroke-width="1.2"/>
+<circle cx="452" cy="182" r="8" fill="#93c5fd" opacity="0.9" stroke="#1E40AF" stroke-width="1.2"/>
+<text x="280" y="320" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">الفجوة المنقبضة</text>
+<line x1="280" y1="312" x2="292" y2="196" stroke="#0f172a" stroke-width="1" stroke-dasharray="4 3"/>
+</svg>

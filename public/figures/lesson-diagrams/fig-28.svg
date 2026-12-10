@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="الإنزيم كعامل محفز: مادة التفاعل، معقد الإنزيم ومادة التفاعل كمركب وسطي، النواتج، الإنزيم، الجانب النشط.">
+<rect width="560" height="380" fill="#ffffff"/>
+<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الإنزيم كعامل محفز: مادة التفاعل، معقد الإنزيم ومادة</text>
+<text x="536" y="40" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">التفاعل كمركب وسطي، النواتج، الإنزيم، الجانب النشط.</text>
+<path d="M180 240 q-6 -80 60 -104 q60 -22 100 22 q34 38 20 82 z" fill="#1E40AF" opacity="0.14" stroke="#1E40AF" stroke-width="2.5"/>
+<path d="M240 138 q22 26 44 0" fill="none" stroke="#F59E0B" stroke-width="4"/>
+<text x="280" y="104" direction="rtl" font-family="Cairo, sans-serif" font-size="11" fill="#0f172a" text-anchor="middle">الجانب النشط</text>
+<line x1="280" y1="108" x2="264" y2="132" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="120" cy="208" r="16" fill="#F59E0B" opacity="0.5" stroke="#b45309" stroke-width="1.6"/>
+<circle cx="150" cy="232" r="16" fill="#F59E0B" opacity="0.5" stroke="#b45309" stroke-width="1.6"/>
+<text x="126" y="176" direction="rtl" font-family="Cairo, sans-serif" font-size="11" fill="#0f172a" text-anchor="middle">مادة التفاعل</text>
+<text x="280" y="268" direction="rtl" font-family="Cairo, sans-serif" font-size="11" fill="#0f172a" text-anchor="middle">معقد الإنزيم</text>
+<circle cx="440" cy="208" r="16" fill="#22c55e" opacity="0.45" stroke="#15803d" stroke-width="1.6"/>
+<circle cx="470" cy="232" r="16" fill="#22c55e" opacity="0.45" stroke="#15803d" stroke-width="1.6"/>
+<text x="452" y="176" direction="rtl" font-family="Cairo, sans-serif" font-size="11" fill="#0f172a" text-anchor="middle">النواتج</text>
+<path d="M166 214 q30 -10 40 6" fill="none" stroke="#0f172a" stroke-width="1.4" stroke-dasharray="4 3"/>
+<path d="M362 190 q34 12 62 18" fill="none" stroke="#0f172a" stroke-width="1.4" stroke-dasharray="4 3"/>
+</svg>

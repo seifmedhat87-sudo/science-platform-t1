@@ -1,0 +1,184 @@
+{
+ "videoId": "u01_l02_p03_whiteboard",
+ "lessonId": "2-1",
+ "sectionId": "2-1-s3",
+ "title": "الماء مذيب عام والاتزان الأيوني",
+ "estimatedDuration": 95,
+ "audioFile": "/audio/u01_l02_p03.mp3",
+ "learningGoal": "يشرح إذابة المركبات الأيونية ويميزها من التحلل المائي",
+ "boardStyle": {
+  "background": "white",
+  "penColor": "#1E40AF",
+  "accentColor": "#F59E0B",
+  "font": "Cairo",
+  "rtl": true
+ },
+ "timeline": [
+  {
+   "time": 0,
+   "type": "write_text",
+   "text": "الماء مذيب عام",
+   "position": {
+    "x": 80,
+    "y": 60
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "ضع ملعقة ملح في كوب ماء وحرّك… يختفي الملح.",
+   "learningGoal": "يوصل الفكرة: الماء مذيب عام"
+  },
+  {
+   "time": 5,
+   "type": "draw_shape",
+   "shape": "rect",
+   "position": {
+    "x": 520,
+    "y": 150
+   },
+   "size": {
+    "w": 180,
+    "h": 80
+   },
+   "label": "NaCl",
+   "duration": 3,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "ضع ملعقة ملح في كوب ماء وحرّك… يختفي الملح.",
+   "learningGoal": "يرسم الفكرة بصريًا على السبورة"
+  },
+  {
+   "time": 11,
+   "type": "draw_arrow",
+   "from": {
+    "x": 700,
+    "y": 190
+   },
+   "to": {
+    "x": 880,
+    "y": 190
+   },
+   "label": "تفكك",
+   "duration": 2,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "ضع ملعقة ملح في كوب ماء وحرّك… يختفي الملح.",
+   "learningGoal": "يوضح العلاقة بين فكرتين"
+  },
+  {
+   "time": 16,
+   "type": "write_text",
+   "text": "Na+  و  Cl−  محاطة بجزيئات الماء",
+   "position": {
+    "x": 520,
+    "y": 260
+   },
+   "duration": 4,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "أين ذهب؟",
+   "learningGoal": "يوصل الفكرة: Na+  و  Cl−  محاطة بجزيئات الماء"
+  },
+  {
+   "time": 21,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "أين ذهب؟",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 25,
+   "type": "label",
+   "text": "الموجب نحو الأكسجين",
+   "position": {
+    "x": 520,
+    "y": 340
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "الماء مادة قادرة على إذابة المركبات ذات الجزيئات القطبية والمركبات الأيونية.",
+   "learningGoal": "يسمّي الجزء المرسوم"
+  },
+  {
+   "time": 31,
+   "type": "label",
+   "text": "السالب نحو الهيدروجين",
+   "position": {
+    "x": 520,
+    "y": 440
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "الماء مادة قادرة على إذابة المركبات ذات الجزيئات القطبية والمركبات الأيونية.",
+   "learningGoal": "يسمّي الجزء المرسوم"
+  },
+  {
+   "time": 38,
+   "type": "write_text",
+   "text": "H2O ⇌ H+ + OH−",
+   "position": {
+    "x": 80,
+    "y": 470
+   },
+   "duration": 4,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "وعند إضافة مركبات أيونية إلى الماء تتفكك الشبكة البلورية إلى أيونات حرة محاطة بجزيئات الماء.",
+   "learningGoal": "يوصل الفكرة: H2O ⇌ H+ + OH−"
+  },
+  {
+   "time": 45,
+   "type": "highlight",
+   "target": "H+ + OH−",
+   "color": "#F59E0B",
+   "duration": 2,
+   "text": "H+ + OH−",
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "وعند إضافة مركبات أيونية إلى الماء تتفكك الشبكة البلورية إلى أيونات حرة محاطة بجزيئات الماء.",
+   "learningGoal": "يبرز النقطة الأهم في الشرح"
+  },
+  {
+   "time": 50,
+   "type": "show_question",
+   "questionId": "q-u01-l02-p03-01",
+   "text": "إلى أي قطب في جزيء الماء تنجذب أيونات الصوديوم الموجبة؟",
+   "duration": 8,
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "لاحظ الاتجاه: الأيونات الموجبة تنجذب إلى القطب السالب في جزيئات الماء وهو ذرات الأكسجين، والأيونات السالبة تنجذب إلى ذرات الهيدروجين.",
+   "learningGoal": "يتحقق من فهم الطالب للسؤال المطروح"
+  },
+  {
+   "time": 58,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "لاحظ الاتجاه: الأيونات الموجبة تنجذب إلى القطب السالب في جزيئات الماء وهو ذرات الأكسجين، والأيونات السالبة تنجذب إلى ذرات الهيدروجين.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 62,
+   "type": "reveal_answer",
+   "text": "لا — لا تتكون أحماض أو قواعد جديدة (ص10)",
+   "duration": 4,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "وفي حالة كلوريد الصوديوم تتفكك الجزيئات إلى أيونات صوديوم وكلوريد.",
+   "learningGoal": "يثبت الإجابة الصحيحة بعد المحاولة"
+  },
+  {
+   "time": 69,
+   "type": "show_result",
+   "text": "الماء النقي متعادل لأن التركيزين متساويان",
+   "duration": 5,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "وفي حالة كلوريد الصوديوم تتفكك الجزيئات إلى أيونات صوديوم وكلوريد.",
+   "learningGoal": "يعرض نتيجة أو استنتاجًا: الماء النقي متعادل لأن التركيزين متساويان"
+  },
+  {
+   "time": 76,
+   "type": "erase",
+   "text": "مسح",
+   "duration": 2,
+   "scriptSentenceIndex": 6,
+   "scriptSentence": "لكن انتبه: هذا ليس تحللًا مائيًا، لأن الأيونات لا تتفاعل مع الماء لتكوين أحماض أو قواعد جديدة.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  }
+ ]
+}

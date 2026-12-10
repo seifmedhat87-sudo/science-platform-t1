@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="الخلية النباتية والخلية الحيوانية: جدار الخلية، غشاء الخلية، النواة، السيتوبلازم، البلاستيدات الخضراء، الميتوكوندريا، الشبكة الإندوبلازمية، الفجوة العصارية.">
+<rect width="560" height="380" fill="#ffffff"/>
+<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الخلية النباتية والخلية الحيوانية: جدار الخلية، غشاء</text>
+<text x="536" y="40" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الخلية، النواة، السيتوبلازم، البلاستيدات الخضراء،</text>
+<text x="536" y="58" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الميتوكوندريا، الشبكة الإندوبلازمية، الفجوة العصارية.</text>
+<rect x="150" y="96" width="260" height="200" rx="14" fill="none" stroke="#F59E0B" stroke-width="5" opacity="0.6"/>
+<rect x="160" y="106" width="240" height="180" rx="10" fill="#1E40AF" opacity="0.05" stroke="#1E40AF" stroke-width="2"/>
+<text x="280" y="88" direction="rtl" font-family="Cairo, sans-serif" font-size="11" fill="#0f172a" text-anchor="middle">جدار الخلية</text>
+<line x1="280" y1="92" x2="280" y2="100" stroke="#0f172a" stroke-width="1.2"/>
+<circle cx="300" cy="142" r="26" fill="#F59E0B" opacity="0.3" stroke="#F59E0B" stroke-width="2"/>
+<text x="300" y="146" direction="rtl" font-family="Cairo, sans-serif" font-size="10" fill="#0f172a" text-anchor="middle">النواة</text>
+<ellipse cx="332" cy="242" rx="34" ry="24" fill="#93c5fd" opacity="0.75" stroke="#1E40AF" stroke-width="1.6"/>
+<text x="332" y="246" direction="rtl" font-family="Cairo, sans-serif" font-size="10" fill="#0f172a" text-anchor="middle">الفجوة</text>
+<ellipse cx="198" cy="132" rx="13" ry="9" fill="#22c55e" opacity="0.6" stroke="#15803d" stroke-width="1.4"/>
+<ellipse cx="198" cy="170" rx="13" ry="9" fill="#22c55e" opacity="0.6" stroke="#15803d" stroke-width="1.4"/>
+<text x="104" y="138" direction="rtl" font-family="Cairo, sans-serif" font-size="11" fill="#0f172a" text-anchor="middle">البلاستيدات</text>
+<line x1="132" y1="142" x2="185" y2="150" stroke="#0f172a" stroke-width="1.2"/>
+<ellipse cx="198" cy="252" rx="15" ry="10" fill="#f59e0b" opacity="0.55" stroke="#b45309" stroke-width="1.4"/>
+<text x="104" y="252" direction="rtl" font-family="Cairo, sans-serif" font-size="10" fill="#0f172a" text-anchor="middle">الميتوكوندريا</text>
+<line x1="140" y1="252" x2="183" y2="252" stroke="#0f172a" stroke-width="1.2"/>
+<text x="240" y="206" direction="rtl" font-family="Cairo, sans-serif" font-size="10" fill="#0f172a" text-anchor="middle">السيتوبلازم</text>
+</svg>

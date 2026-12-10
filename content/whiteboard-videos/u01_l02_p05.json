@@ -1,0 +1,181 @@
+{
+ "videoId": "u01_l02_p05_whiteboard",
+ "lessonId": "2-1",
+ "sectionId": "2-1-s5",
+ "title": "الرقم الهيدروجيني pH",
+ "estimatedDuration": 105,
+ "audioFile": "/audio/u01_l02_p05.mp3",
+ "learningGoal": "يقرأ مقياس pH ويقارن مصادر المياه",
+ "boardStyle": {
+  "background": "white",
+  "penColor": "#1E40AF",
+  "accentColor": "#F59E0B",
+  "font": "Cairo",
+  "rtl": true
+ },
+ "timeline": [
+  {
+   "time": 0,
+   "type": "write_text",
+   "text": "الرقم الهيدروجيني pH",
+   "position": {
+    "x": 80,
+    "y": 60
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "كيف نعرف أن ماء النهر حمضي قليلًا أو قاعدي؟",
+   "learningGoal": "يوصل الفكرة: الرقم الهيدروجيني pH"
+  },
+  {
+   "time": 5,
+   "type": "draw_shape",
+   "shape": "rect",
+   "position": {
+    "x": 520,
+    "y": 140
+   },
+   "size": {
+    "w": 320,
+    "h": 60
+   },
+   "label": "0 ─── 7 ─── 14",
+   "duration": 5,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "كيف نعرف أن ماء النهر حمضي قليلًا أو قاعدي؟",
+   "learningGoal": "يرسم الفكرة بصريًا على السبورة"
+  },
+  {
+   "time": 12,
+   "type": "label",
+   "text": "حمضي < 7",
+   "position": {
+    "x": 540,
+    "y": 230
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "بجهاز صغير يعطي رقمًا واحدًا من صفر إلى أربعة عشر.",
+   "learningGoal": "يسمّي الجزء المرسوم"
+  },
+  {
+   "time": 18,
+   "type": "label",
+   "text": "متعادل = 7",
+   "position": {
+    "x": 680,
+    "y": 230
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "بجهاز صغير يعطي رقمًا واحدًا من صفر إلى أربعة عشر.",
+   "learningGoal": "يسمّي الجزء المرسوم"
+  },
+  {
+   "time": 22,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "الرقم الهيدروجيني مقياس كمي يعبر عن درجة حمضية أو قاعدية السوائل والمحاليل، ويتخذ القيم من صفر إلى أربعة عشر.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 26,
+   "type": "label",
+   "text": "قاعدي > 7",
+   "position": {
+    "x": 820,
+    "y": 230
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "الرقم الهيدروجيني مقياس كمي يعبر عن درجة حمضية أو قاعدية السوائل والمحاليل، ويتخذ القيم من صفر إلى أربعة عشر.",
+   "learningGoal": "يسمّي الجزء المرسوم"
+  },
+  {
+   "time": 33,
+   "type": "draw_table",
+   "text": "ماء مقطر 7 | بحار 7.5–8.4 | أنهار 6.8–7.8 | مناجم 3–4",
+   "duration": 7,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "وهو يعبر عن العلاقة بين تركيز أيونات الهيدروجين وأيونات الهيدروكسيد.",
+   "learningGoal": "يعرض البيانات في جدول بسيط: ماء مقطر 7 | بحار 7.5–8.4 | أنهار 6.8–7.8 | مناجم 3–4"
+  },
+  {
+   "time": 43,
+   "type": "highlight",
+   "target": "مناجم 3–4",
+   "color": "#F59E0B",
+   "duration": 2,
+   "text": "مناجم 3–4",
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "القاعدة: إذا زاد تركيز أيونات الهيدروجين كان المحلول حمضيًا وقيمة pH أقل من سبعة.",
+   "learningGoal": "يبرز النقطة الأهم في الشرح"
+  },
+  {
+   "time": 48,
+   "type": "show_experiment_step",
+   "text": "نشاط ص12-13: معايرة الجهاز بالماء المقطر ثم غمر القطب",
+   "duration": 5,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "وإذا زاد تركيز أيونات الهيدروكسيد كان المحلول قاعديًا وقيمة pH أكبر من سبعة.",
+   "learningGoal": "يعرض خطوة من خطوات النشاط"
+  },
+  {
+   "time": 55,
+   "type": "show_experiment_step",
+   "text": "تسجيل القراءة عند استقرارها لكل عينة",
+   "duration": 4,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "وإذا زاد تركيز أيونات الهيدروكسيد كان المحلول قاعديًا وقيمة pH أكبر من سبعة.",
+   "learningGoal": "يعرض خطوة من خطوات النشاط"
+  },
+  {
+   "time": 59,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 6,
+   "scriptSentence": "وفي الماء النقي التركيزان متساويان، و pH يساوي سبعة.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 63,
+   "type": "show_question",
+   "questionId": "q-u01-l02-p05-01",
+   "text": "عينة ماء قيمتها pH تساوي 5، فما وصفها؟",
+   "duration": 8,
+   "scriptSentenceIndex": 6,
+   "scriptSentence": "وفي الماء النقي التركيزان متساويان، و pH يساوي سبعة.",
+   "learningGoal": "يتحقق من فهم الطالب للسؤال المطروح"
+  },
+  {
+   "time": 73,
+   "type": "reveal_answer",
+   "text": "حمضية",
+   "duration": 3,
+   "scriptSentenceIndex": 7,
+   "scriptSentence": "ونشاط الكتاب يقيس pH لعينات مياه بحر ونهر وآبار بعد معايرة الجهاز بالماء المقطر.",
+   "learningGoal": "يثبت الإجابة الصحيحة بعد المحاولة"
+  },
+  {
+   "time": 78,
+   "type": "show_result",
+   "text": "القيم في الجدول تقريبية وتتأثر بالبيئة (ص13)",
+   "duration": 5,
+   "scriptSentenceIndex": 8,
+   "scriptSentence": "وفي جدول ص13: ماء مقطر سبعة، ماء البحار من سبعة ونصف إلى ثمانية وأربعة، السحب من أربعة ونصف إلى خمسة، ومياه المناجم من ثلاثة إلى أربعة.",
+   "learningGoal": "يعرض نتيجة أو استنتاجًا: القيم في الجدول تقريبية وتتأثر بالبيئة (ص13)"
+  },
+  {
+   "time": 85,
+   "type": "erase",
+   "text": "مسح",
+   "duration": 2,
+   "scriptSentenceIndex": 8,
+   "scriptSentence": "وفي جدول ص13: ماء مقطر سبعة، ماء البحار من سبعة ونصف إلى ثمانية وأربعة، السحب من أربعة ونصف إلى خمسة، ومياه المناجم من ثلاثة إلى أربعة.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  }
+ ]
+}

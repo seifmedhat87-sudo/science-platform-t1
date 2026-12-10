@@ -1,0 +1,233 @@
+{
+ "videoId": "u01_l09_p04_whiteboard",
+ "lessonId": "9-1",
+ "sectionId": "9-1-s4",
+ "title": "الهيكل العظمي والهيكل الغضروفي",
+ "estimatedDuration": 100,
+ "audioFile": "/audio/u01_l09_p04.mp3",
+ "learningGoal": "أن يقارن الطالب بين الأسماك العظمية والغضروفية من حيث التركيب والفائدة.",
+ "boardStyle": {
+  "background": "white",
+  "penColor": "#1E40AF",
+  "accentColor": "#F59E0B",
+  "font": "Cairo",
+  "rtl": true
+ },
+ "timeline": [
+  {
+   "time": 0,
+   "type": "write_text",
+   "text": "الهيكل العظمي والهيكل الغضروفي",
+   "position": {
+    "x": 80,
+    "y": 60
+   },
+   "duration": 4,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "ليست كل الأسماك عظامًا… القرش كله غضروف، وهذا يمنحه مرونة ووزنًا أخف.",
+   "learningGoal": "يوصل الفكرة: الهيكل العظمي والهيكل الغضروفي"
+  },
+  {
+   "time": 4,
+   "type": "write_text",
+   "text": "ليست كل الأسماك عظامًا: القرش كله غضروف، وهذا يمنحه مرونة ووزنًا أخف.",
+   "position": {
+    "x": 80,
+    "y": 140
+   },
+   "duration": 6,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "ليست كل الأسماك عظامًا… القرش كله غضروف، وهذا يمنحه مرونة ووزنًا أخف.",
+   "learningGoal": "يوصل الفكرة: ليست كل الأسماك عظامًا: القرش كله غضروف، وهذا يمنحه مرونة وو"
+  },
+  {
+   "time": 10,
+   "type": "write_text",
+   "text": "الأسماك العظمية : الأسماك العظمية (bony fish أو Osteichthyes) مثل سمك البلطي وسمك البوري تتميز بامتلاك هيكل عظمي مصنوع من العظام، يوفر دعمًا قويًا لجسم السمكة وثباتًا…",
+   "position": {
+    "x": 80,
+    "y": 250
+   },
+   "duration": 6,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "ليست كل الأسماك عظامًا… القرش كله غضروف، وهذا يمنحه مرونة ووزنًا أخف.",
+   "learningGoal": "يوصل الفكرة: الأسماك العظمية : الأسماك العظمية (bony fish أو Osteichthyes"
+  },
+  {
+   "time": 16,
+   "type": "highlight",
+   "target": "الأسماك العظمية",
+   "color": "#F59E0B",
+   "duration": 2,
+   "text": "الأسماك العظمية",
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "الأسماك العظمية مثل البلطي والبوري لها هيكل عظمي من العظام، يوفر دعمًا قويًا لجسم السمكة وثباتًا تحت ضغوط مختلفة مثل حركة المياه أو ضغط الماء.",
+   "learningGoal": "يبرز النقطة الأهم في الشرح"
+  },
+  {
+   "time": 18,
+   "type": "erase",
+   "text": "مسح لمساحة جديدة",
+   "duration": 2,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "الأسماك العظمية مثل البلطي والبوري لها هيكل عظمي من العظام، يوفر دعمًا قويًا لجسم السمكة وثباتًا تحت ضغوط مختلفة مثل حركة المياه أو ضغط الماء.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 20,
+   "type": "write_text",
+   "text": "الأسماك الغضروفية : الأسماك الغضروفية (cartilaginous fish أو Chondrichthyes) مثل أسماك القرش والراي تتميز بامتلاكها هيكلًا غضروفيًا بدلًا من الهيكل العظمي",
+   "position": {
+    "x": 80,
+    "y": 370
+   },
+   "duration": 6,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "الأسماك العظمية مثل البلطي والبوري لها هيكل عظمي من العظام، يوفر دعمًا قويًا لجسم السمكة وثباتًا تحت ضغوط مختلفة مثل حركة المياه أو ضغط الماء.",
+   "learningGoal": "يوصل الفكرة: الأسماك الغضروفية : الأسماك الغضروفية (cartilaginous fish أو"
+  },
+  {
+   "time": 26,
+   "type": "write_text",
+   "text": "فائدة الغضروف : الغضروف نسيج أكثر مرونة وأخف وزنًا مقارنة بالعظام، مما يمنح الأسماك الغضروفية مرونة تميزها عن الأسماك العظمية",
+   "position": {
+    "x": 80,
+    "y": 480
+   },
+   "duration": 6,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "الأسماك العظمية مثل البلطي والبوري لها هيكل عظمي من العظام، يوفر دعمًا قويًا لجسم السمكة وثباتًا تحت ضغوط مختلفة مثل حركة المياه أو ضغط الماء.",
+   "learningGoal": "يوصل الفكرة: فائدة الغضروف : الغضروف نسيج أكثر مرونة وأخف وزنًا مقارنة با"
+  },
+  {
+   "time": 32,
+   "type": "draw_table",
+   "text": "أمثلة مطبوعة: البلطي والبوري من الأسماك العظمية، والقرش والراي من الأسماك الغضروفية",
+   "duration": 7,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "والأسماك الغضروفية مثل القرش والراي لها هيكل غضروفي بدلًا من العظمي.",
+   "learningGoal": "يعرض البيانات في جدول بسيط: أمثلة مطبوعة: البلطي والبوري من الأسماك العظمية، والقرش والر"
+  },
+  {
+   "time": 39,
+   "type": "erase",
+   "text": "مسح",
+   "duration": 2,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "والأسماك الغضروفية مثل القرش والراي لها هيكل غضروفي بدلًا من العظمي.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 41,
+   "type": "show_image",
+   "text": "سمكة القرش",
+   "duration": 5,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "والأسماك الغضروفية مثل القرش والراي لها هيكل غضروفي بدلًا من العظمي.",
+   "learningGoal": "يعرض رسمًا توضيحيًا للفكرة"
+  },
+  {
+   "time": 46,
+   "type": "show_question",
+   "questionId": "q-u01-l09-p04-01",
+   "text": "أي مما يأتي من الأسماك الغضروفية؟",
+   "duration": 8,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "والغضروف نسيج أكثر مرونة وأخف وزنًا من العظام، فيمنحها مرونة تميزها عن الأسماك العظمية.",
+   "learningGoal": "يتحقق من فهم الطالب للسؤال المطروح"
+  },
+  {
+   "time": 54,
+   "type": "pause_for_thinking",
+   "text": "فكر قبل الإجابة",
+   "duration": 5,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "والغضروف نسيج أكثر مرونة وأخف وزنًا من العظام، فيمنحها مرونة تميزها عن الأسماك العظمية.",
+   "learningGoal": "يتيح وقتًا للطالب للتفكير قبل الإجابة"
+  },
+  {
+   "time": 59,
+   "type": "reveal_answer",
+   "text": "القرش والراي",
+   "duration": 4,
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "فكر قبل أن تكمل: هل القرش من الأسماك العظمية لأنه كبير وقوي؟",
+   "learningGoal": "يثبت الإجابة الصحيحة بعد المحاولة"
+  },
+  {
+   "time": 63,
+   "type": "show_question",
+   "questionId": "q-u01-l09-p04-02",
+   "text": "ما ميزة الهيكل الغضروفي عن العظمي؟",
+   "duration": 8,
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "فكر قبل أن تكمل: هل القرش من الأسماك العظمية لأنه كبير وقوي؟",
+   "learningGoal": "يتحقق من فهم الطالب للسؤال المطروح"
+  },
+  {
+   "time": 71,
+   "type": "pause_for_thinking",
+   "text": "فكر قبل الإجابة",
+   "duration": 5,
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "فكر قبل أن تكمل: هل القرش من الأسماك العظمية لأنه كبير وقوي؟",
+   "learningGoal": "يتيح وقتًا للطالب للتفكير قبل الإجابة"
+  },
+  {
+   "time": 76,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "لا، هو غضروفي، والتصنيف يعتمد على نوع الهيكل لا على الحجم.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 78,
+   "type": "reveal_answer",
+   "text": "الغضروف أكثر مرونة وأخف وزنًا من العظام، فيمنح السمكة مرونة أكبر (ص58).",
+   "duration": 4,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "لا، هو غضروفي، والتصنيف يعتمد على نوع الهيكل لا على الحجم.",
+   "learningGoal": "يثبت الإجابة الصحيحة بعد المحاولة"
+  },
+  {
+   "time": 82,
+   "type": "compare",
+   "left": "خطأ شائع",
+   "right": "الصواب",
+   "text": "{'wrong': 'يصنف الطالب القرش ضمن الأسماك العظمية لأنه كبير وقوي', 'right': 'القرش من الأسماك الغضروفية، هيكله غضروفي أكثر مرونة وأخف وزنًا', 'why': 'لأن…",
+   "duration": 6,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "لا، هو غضروفي، والتصنيف يعتمد على نوع الهيكل لا على الحجم.",
+   "learningGoal": "يقارن بين مفهومين: {'wrong': 'يصنف الطالب القرش ضمن الأسماك العظمية لأنه كبير و"
+  },
+  {
+   "time": 88,
+   "type": "show_result",
+   "text": "المقارنة بين Osteichthyes وChondrichthyes وأمثلتهما مطلب مطبوع في ص58.",
+   "duration": 6,
+   "scriptSentenceIndex": 6,
+   "scriptSentence": "نقطة امتحان.",
+   "learningGoal": "يعرض نتيجة أو استنتاجًا: المقارنة بين Osteichthyes وChondrichthyes وأمثلتهما مطلب مطب"
+  },
+  {
+   "time": 94,
+   "type": "zoom",
+   "text": "تكبير الخلاصة على السبورة",
+   "duration": 3,
+   "scriptSentenceIndex": 6,
+   "scriptSentence": "نقطة امتحان.",
+   "learningGoal": "يكبّر الجزء المهم من الرسم"
+  },
+  {
+   "time": 97,
+   "type": "erase",
+   "text": "مسح السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 6,
+   "scriptSentence": "نقطة امتحان.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  }
+ ]
+}

@@ -13,7 +13,7 @@
    "caption": "دائرة نسبية تقارن الغلاف المائي باليابس على سطح الأرض: الماء 70% من سطح الكوكب واليابس 30%.",
    "description": "دائرة نسبية تقارن الغلاف المائي باليابس على سطح الأرض: الماء 70% من سطح الكوكب واليابس 30%.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-01.svg"
   },
   {
    "figureId": "fig-02",
@@ -23,7 +23,7 @@
    "caption": "دورة الماء في الطبيعة — عناصر: التكثف لتكوين السحب، أمطار، التبخر، جليد، مياه جارية، المياه العذبة، تسرب المياه خلال المسام، حركة المياه الجوفية، المياه المالحة في البحار والمحيطات.",
    "description": "دورة الماء في الطبيعة — عناصر: التكثف لتكوين السحب، أمطار، التبخر، جليد، مياه جارية، المياه العذبة، تسرب المياه خلال المسام، حركة المياه الجوفية، المياه المالحة في البحار والمحيطات.",
    "needsTeacherReview": null,
-   "svg": "lesson-diagrams/water-cycle.svg"
+   "svg": "lesson-diagrams/fig-02.svg"
   },
   {
    "figureId": "fig-03",
@@ -33,7 +33,7 @@
    "caption": "النبات كجزء من دورة الماء (1 تمتص الجذور الماء من التربة، 2 يسحب الساق الماء لأعلى، 3 يتبخر الماء غير المستخدم من سطح الورقة، ضوء الشمس).",
    "description": "النبات كجزء من دورة الماء (1 تمتص الجذور الماء من التربة، 2 يسحب الساق الماء لأعلى، 3 يتبخر الماء غير المستخدم من سطح الورقة، ضوء الشمس).",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-03.svg"
   },
   {
    "figureId": "fig-04",
@@ -43,7 +43,7 @@
    "caption": "تركيب جزيء الماء: ذرة أكسجين مركزية مرتبطة بذرتي هيدروجين، والزاوية بين الرابطتين 104.5°.",
    "description": "تركيب جزيء الماء: ذرة أكسجين مركزية مرتبطة بذرتي هيدروجين، والزاوية بين الرابطتين 104.5°.",
    "needsTeacherReview": null,
-   "svg": "lesson-diagrams/water-molecule.svg"
+   "svg": "lesson-diagrams/fig-04.svg"
   },
   {
    "figureId": "fig-05",
@@ -53,7 +53,7 @@
    "caption": "قطبية جزيء الماء: δ- / δ+.",
    "description": "قطبية جزيء الماء: δ- / δ+.",
    "needsTeacherReview": null,
-   "svg": "lesson-diagrams/water-molecule.svg"
+   "svg": "lesson-diagrams/fig-05.svg"
   },
   {
    "figureId": "fig-06",
@@ -63,7 +63,7 @@
    "caption": "الروابط الهيدروجينية بين جزيئات الماء: حتى 4 روابط.",
    "description": "الروابط الهيدروجينية بين جزيئات الماء: حتى 4 روابط.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-06.svg"
   },
   {
    "figureId": "fig-07",
@@ -73,7 +73,7 @@
    "caption": "جزيء الماء وجزيء كبريتيد الهيدروجين.",
    "description": "جزيء الماء وجزيء كبريتيد الهيدروجين.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-07.svg"
   },
   {
    "figureId": "fig-08",
@@ -83,7 +83,7 @@
    "caption": "«أيوني الكلور والصوديوم في الماء» — أيون الصوديوم موجب محاط بالشحنة السالبة (الأكسجين) وأيون الكلوريد سالب محاط بالشحنة الموجبة (الهيدروجين).",
    "description": "«أيوني الكلور والصوديوم في الماء» — أيون الصوديوم موجب محاط بالشحنة السالبة (الأكسجين) وأيون الكلوريد سالب محاط بالشحنة الموجبة (الهيدروجين).",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-08.svg"
   },
   {
    "figureId": "fig-09",
@@ -93,7 +93,7 @@
    "caption": "«تفكك ملح كلوريد الصوديوم في الماء» — بلورة NaCl ثم NaCl(s) → Na+(aq) + Cl−(aq) مع H2O فوق السهم.",
    "description": "«تفكك ملح كلوريد الصوديوم في الماء» — بلورة NaCl ثم NaCl(s) → Na+(aq) + Cl−(aq) مع H2O فوق السهم.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-09.svg"
   },
   {
    "figureId": "fig-10",
@@ -103,7 +103,7 @@
    "caption": "جهاز قياس الرقم الهيدروجيني.",
    "description": "جهاز قياس الرقم الهيدروجيني.",
    "needsTeacherReview": null,
-   "svg": "experiment-tools/ph-meter.svg"
+   "svg": "lesson-diagrams/fig-10.svg"
   },
   {
    "figureId": "fig-11",
@@ -113,7 +113,7 @@
    "caption": "تغير كثافة الماء مع درجة الحرارة: منحنى، محور الكثافة kg/m3 من 999.6 إلى 1000.1، درجة الحرارة 0..10.",
    "description": "تغير كثافة الماء مع درجة الحرارة: منحنى، محور الكثافة kg/m3 من 999.6 إلى 1000.1، درجة الحرارة 0..10.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-11.svg"
   },
   {
    "figureId": "fig-12",
@@ -123,7 +123,7 @@
    "caption": "الهيدروميتر: مقياس كثافة السوائل، يشير أسفل تدريجه إلى أعلى كثافة يقيسها وأعلاه إلى أدنى كثافة.",
    "description": "الهيدروميتر: مقياس كثافة السوائل، يشير أسفل تدريجه إلى أعلى كثافة يقيسها وأعلاه إلى أدنى كثافة.",
    "needsTeacherReview": null,
-   "svg": "experiment-tools/hydrometer.svg"
+   "svg": "lesson-diagrams/fig-12.svg"
   },
   {
    "figureId": "fig-13",
@@ -133,7 +133,7 @@
    "caption": "استخدام الهيدروميتر: تُقرأ الكثافة النسبية عند قسم التدريج المقابل لتقعّر أو تحدب السطح المنحني للسائل.",
    "description": "استخدام الهيدروميتر: تُقرأ الكثافة النسبية عند قسم التدريج المقابل لتقعّر أو تحدب السطح المنحني للسائل.",
    "needsTeacherReview": null,
-   "svg": "experiment-tools/test-tube.svg"
+   "svg": "lesson-diagrams/fig-13.svg"
   },
   {
    "figureId": "fig-14",
@@ -143,7 +143,7 @@
    "caption": "التيارات المائية في المحيطات: تيارات دافئة/تيارات باردة/مناطق أخرى رئيسية.",
    "description": "التيارات المائية في المحيطات: تيارات دافئة/تيارات باردة/مناطق أخرى رئيسية.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-14.svg"
   },
   {
    "figureId": "fig-15",
@@ -153,7 +153,7 @@
    "caption": "تغير حجم الماء مع درجة الحرارة: ينكمش الماء من 0°C إلى 4°C ثم يتمدد فوق 4°C.",
    "description": "تغير حجم الماء مع درجة الحرارة: ينكمش الماء من 0°C إلى 4°C ثم يتمدد فوق 4°C.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-15.svg"
   },
   {
    "figureId": "fig-16",
@@ -163,7 +163,7 @@
    "caption": "الكائنات المائية في بحيرة متجمدة: 0°C سطح، 1°C، 2°C، 3°C، 4°C قاع.",
    "description": "الكائنات المائية في بحيرة متجمدة: 0°C سطح، 1°C، 2°C، 3°C، 4°C قاع.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-16.svg"
   },
   {
    "figureId": "fig-17",
@@ -173,7 +173,7 @@
    "caption": "تدريجي كلفن وسيليزيوس للدرجة الحرارة: 100°C=373K، 0°C=273K، -273°C=0K، الصفر المطلق.",
    "description": "تدريجي كلفن وسيليزيوس للدرجة الحرارة: 100°C=373K، 0°C=273K، -273°C=0K، الصفر المطلق.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-17.svg"
   },
   {
    "figureId": "fig-18",
@@ -183,7 +183,7 @@
    "caption": "الطاقة الحرارية ودرجة الحرارة: عندما تزداد الطاقة الحرارية لمادة تتحرك جزيئاتها أسرع.",
    "description": "الطاقة الحرارية ودرجة الحرارة: عندما تزداد الطاقة الحرارية لمادة تتحرك جزيئاتها أسرع.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-18.svg"
   },
   {
    "figureId": "fig-19",
@@ -193,7 +193,7 @@
    "caption": "نسيم البحر: النهار، الهواء الساخن، الأرض دافئة، البحر بارد، نسيم البحر.",
    "description": "نسيم البحر: النهار، الهواء الساخن، الأرض دافئة، البحر بارد، نسيم البحر.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-19.svg"
   },
   {
    "figureId": "fig-20",
@@ -203,7 +203,7 @@
    "caption": "كمية الحرارة التي يكتسبها الماء عند تسخينه: منحنى: A ثم B ثم C؛ الطاقة المضافة بالجول 62.7، 396، 815، 3070، 3110؛ المحور الرأسي 0..120.",
    "description": "كمية الحرارة التي يكتسبها الماء عند تسخينه: منحنى: A ثم B ثم C؛ الطاقة المضافة بالجول 62.7، 396، 815، 3070، 3110؛ المحور الرأسي 0..120.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-20.svg"
   },
   {
    "figureId": "fig-21",
@@ -213,7 +213,7 @@
    "caption": "(a) كائنات ذات دم بارد (أسماك، برمائيات، زواحف) / (b) كائنات ذات دم دافئ: إنسان، طيور، ثدييات.",
    "description": "(a) كائنات ذات دم بارد (أسماك، برمائيات، زواحف) / (b) كائنات ذات دم دافئ: إنسان، طيور، ثدييات.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-21.svg"
   },
   {
    "figureId": "fig-22",
@@ -223,7 +223,7 @@
    "caption": "الاتزان الديناميكي بين السائل وبخاره في دورق مغلق: يتساوى معدل التبخر مع معدل التكثف.",
    "description": "الاتزان الديناميكي بين السائل وبخاره في دورق مغلق: يتساوى معدل التبخر مع معدل التكثف.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-22.svg"
   },
   {
    "figureId": "fig-23",
@@ -233,7 +233,7 @@
    "caption": "يقل ضغط بخار السائل بقل إضافة مادة ذائبة: الضغط الجوي، نقي/مذاب.",
    "description": "يقل ضغط بخار السائل بقل إضافة مادة ذائبة: الضغط الجوي، نقي/مذاب.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-23.svg"
   },
   {
    "figureId": "fig-24",
@@ -243,7 +243,7 @@
    "caption": "انخفاض درجة غليان الماء مع الارتفاع عن سطح البحر (المحور الرأسي: درجة غليان الماء بالدرجة المئوية 70..100، الأفقي: الارتفاع: م) 0..8000.",
    "description": "انخفاض درجة غليان الماء مع الارتفاع عن سطح البحر (المحور الرأسي: درجة غليان الماء بالدرجة المئوية 70..100، الأفقي: الارتفاع: م) 0..8000.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-24.svg"
   },
   {
    "figureId": "fig-25",
@@ -253,7 +253,7 @@
    "caption": "الأسموزية: غشاء شبه منفذ، حركة الماء الأسموزية، حركة الماء المذاب.",
    "description": "الأسموزية: غشاء شبه منفذ، حركة الماء الأسموزية، حركة الماء المذاب.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-25.svg"
   },
   {
    "figureId": "fig-26",
@@ -263,7 +263,7 @@
    "caption": "خلية بكتيرية: خلية بكتيرية، الغشاء البلازمي، السيتوبلازم، المادة الوراثية.",
    "description": "خلية بكتيرية: خلية بكتيرية، الغشاء البلازمي، السيتوبلازم، المادة الوراثية.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-26.svg"
   },
   {
    "figureId": "fig-27",
@@ -273,7 +273,7 @@
    "caption": "الخلية النباتية والخلية الحيوانية: جدار الخلية، غشاء الخلية، النواة، السيتوبلازم، البلاستيدات الخضراء، الميتوكوندريا، الشبكة الإندوبلازمية، الفجوة العصارية.",
    "description": "الخلية النباتية والخلية الحيوانية: جدار الخلية، غشاء الخلية، النواة، السيتوبلازم، البلاستيدات الخضراء، الميتوكوندريا، الشبكة الإندوبلازمية، الفجوة العصارية.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-27.svg"
   },
   {
    "figureId": "fig-28",
@@ -283,7 +283,7 @@
    "caption": "الإنزيم كعامل محفز: مادة التفاعل، معقد الإنزيم ومادة التفاعل كمركب وسطي، النواتج، الإنزيم، الجانب النشط.",
    "description": "الإنزيم كعامل محفز: مادة التفاعل، معقد الإنزيم ومادة التفاعل كمركب وسطي، النواتج، الإنزيم، الجانب النشط.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-28.svg"
   },
   {
    "figureId": "fig-29",
@@ -293,7 +293,7 @@
    "caption": "منحنى نشاط الإنزيم: الأمثل pH، 4..11، معدل التفاعل.",
    "description": "منحنى نشاط الإنزيم: الأمثل pH، 4..11، معدل التفاعل.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-29.svg"
   },
   {
    "figureId": "fig-30",
@@ -303,7 +303,7 @@
    "caption": "التكيفات التركيبية للأسماك: الشكل الانسيابي والزعانف والخياشيم.",
    "description": "التكيفات التركيبية للأسماك: الشكل الانسيابي والزعانف والخياشيم.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-30.svg"
   },
   {
    "figureId": "fig-31",
@@ -313,7 +313,7 @@
    "caption": "سمكة الجليد.",
    "description": "سمكة الجليد.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-31.svg"
   },
   {
    "figureId": "fig-32",
@@ -323,7 +323,7 @@
    "caption": "لوحة مطبوعة في درس التكيفات ص37 لم أسجّل وصفها المطبوع بدقة، فوصفها يحتاج مراجعة المعلم.",
    "description": "لوحة مطبوعة في درس التكيفات ص37 لم أسجّل وصفها المطبوع بدقة، فوصفها يحتاج مراجعة المعلم.",
    "needsTeacherReview": "الوصف المطبوع للشكل غير مسجّل بدقة في الملاحظات",
-   "svg": null
+   "svg": "lesson-diagrams/fig-32.svg"
   },
   {
    "figureId": "fig-33",
@@ -333,7 +333,7 @@
    "caption": "التكيفات السلوكية للحيتان.",
    "description": "التكيفات السلوكية للحيتان.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-33.svg"
   },
   {
    "figureId": "fig-34",
@@ -343,7 +343,7 @@
    "caption": "هجرة أسماك السلمون.",
    "description": "هجرة أسماك السلمون.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-34.svg"
   },
   {
    "figureId": "fig-35",
@@ -353,7 +353,7 @@
    "caption": "سمكة الأفعى.",
    "description": "سمكة الأفعى.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-35.svg"
   },
   {
    "figureId": "fig-36",
@@ -363,7 +363,7 @@
    "caption": "الضغط الأسموزي: المحلول الأعلى تركيزًا له ضغط أسموزي أعلى، فينتقل الماء إليه من المحلول الأقل تركيزًا عبر غشاء شبه منفذ.",
    "description": "الضغط الأسموزي: المحلول الأعلى تركيزًا له ضغط أسموزي أعلى، فينتقل الماء إليه من المحلول الأقل تركيزًا عبر غشاء شبه منفذ.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-36.svg"
   },
   {
    "figureId": "fig-37",
@@ -373,7 +373,7 @@
    "caption": "كائنات وحيدة الخلية (أميبا، براميسيوم، يوجلينا) يظهر فيها تركيب الفجوة المنقبضة.",
    "description": "كائنات وحيدة الخلية (أميبا، براميسيوم، يوجلينا) يظهر فيها تركيب الفجوة المنقبضة.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-37.svg"
   },
   {
    "figureId": "fig-38",
@@ -383,7 +383,7 @@
    "caption": "الكلية في الأسماك.",
    "description": "الكلية في الأسماك.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-38.svg"
   },
   {
    "figureId": "fig-39",
@@ -393,7 +393,7 @@
    "caption": "علاقة الأمواج بذوبانية الغازات: الأمواج تزيد ذوبانية الغازات في الماء.",
    "description": "علاقة الأمواج بذوبانية الغازات: الأمواج تزيد ذوبانية الغازات في الماء.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-39.svg"
   },
   {
    "figureId": "fig-40",
@@ -403,7 +403,7 @@
    "caption": "العلاقة بين ذوبانية غازي CO2 وO2 في الماء ودرجة الحرارة: منحنيان هابطان مع ارتفاع درجة الحرارة من 0 إلى 60 °م، وقيم المحور الرأسي ووحدته غير واضحة في الصورة.",
    "description": "العلاقة بين ذوبانية غازي CO2 وO2 في الماء ودرجة الحرارة: منحنيان هابطان مع ارتفاع درجة الحرارة من 0 إلى 60 °م، وقيم المحور الرأسي ووحدته غير واضحة في الصورة.",
    "needsTeacherReview": "المحور الرأسي ووحدته غير مقروءين في الطبعة",
-   "svg": null
+   "svg": "lesson-diagrams/fig-40.svg"
   },
   {
    "figureId": "fig-41",
@@ -413,7 +413,7 @@
    "caption": "صورة مطبوعة لكائن بحري، والتعليق المطبوع «المحار ذو هيكل خارجي» لا يطابق ما تظهره الصورة (حوض أسماك بفقاعات هواء).",
    "description": "صورة مطبوعة لكائن بحري، والتعليق المطبوع «المحار ذو هيكل خارجي» لا يطابق ما تظهره الصورة (حوض أسماك بفقاعات هواء).",
    "needsTeacherReview": "تعليق الشكل لا يطابق الصورة الظاهرة",
-   "svg": null
+   "svg": "lesson-diagrams/fig-41.svg"
   },
   {
    "figureId": "fig-42",
@@ -423,7 +423,7 @@
    "caption": "المحار ذو هيكل خارجي.",
    "description": "المحار ذو هيكل خارجي.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-42.svg"
   },
   {
    "figureId": "fig-43",
@@ -433,7 +433,7 @@
    "caption": "الأشعة الشمسية خلال الماء.",
    "description": "الأشعة الشمسية خلال الماء.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-43.svg"
   },
   {
    "figureId": "fig-44",
@@ -443,7 +443,7 @@
    "caption": "الطيف الكهرومغناطيسي: أشعة جاما، والأشعة السينية، وفوق البنفسجية، وتحت الحمراء، والموجات الراديوية؛ الأطوال الموجية من 0.0001 nm إلى 100 m، والضوء المرئي بين 400 و700 nm.",
    "description": "الطيف الكهرومغناطيسي: أشعة جاما، والأشعة السينية، وفوق البنفسجية، وتحت الحمراء، والموجات الراديوية؛ الأطوال الموجية من 0.0001 nm إلى 100 m، والضوء المرئي بين 400 و700 nm.",
    "needsTeacherReview": "وحدات الأطوال مطبوعة بصيغة غير مقروءة جزئيًا",
-   "svg": null
+   "svg": "lesson-diagrams/fig-44.svg"
   },
   {
    "figureId": "fig-45",
@@ -453,7 +453,7 @@
    "caption": "نفاذ الإشعاع الشمسي في الماء.",
    "description": "نفاذ الإشعاع الشمسي في الماء.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-45.svg"
   },
   {
    "figureId": "fig-46",
@@ -463,7 +463,7 @@
    "caption": "تصنيف المناطق في البيئة البحرية: أعماق 0 m، 200 m، 6000-9000 m؛ الطبقة السطحية / الطبقة العميقة؛ النطاق الضوئي والنطاق المظلم؛ المنطقة البحرية (القاعية).",
    "description": "تصنيف المناطق في البيئة البحرية: أعماق 0 m، 200 m، 6000-9000 m؛ الطبقة السطحية / الطبقة العميقة؛ النطاق الضوئي والنطاق المظلم؛ المنطقة البحرية (القاعية).",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-46.svg"
   },
   {
    "figureId": "fig-47",
@@ -473,7 +473,7 @@
    "caption": "اختراق الضوء في المياه الضحلة | اختراق الضوء في مياه المحيط: محور الأعماق 50، 100، 150، 200.",
    "description": "اختراق الضوء في المياه الضحلة | اختراق الضوء في مياه المحيط: محور الأعماق 50، 100، 150، 200.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-47.svg"
   },
   {
    "figureId": "fig-48",
@@ -483,7 +483,7 @@
    "caption": "القوى الضاغطة على جسم في باطن سائل.",
    "description": "القوى الضاغطة على جسم في باطن سائل.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-48.svg"
   },
   {
    "figureId": "fig-49",
@@ -493,7 +493,7 @@
    "caption": "زيادة الضغط مع العمق.",
    "description": "زيادة الضغط مع العمق.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-49.svg"
   },
   {
    "figureId": "fig-50",
@@ -503,7 +503,7 @@
    "caption": "المثانة الهوائية.",
    "description": "المثانة الهوائية.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-50.svg"
   },
   {
    "figureId": "fig-51",
@@ -513,7 +513,7 @@
    "caption": "سمكة الراي.",
    "description": "سمكة الراي.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-51.svg"
   },
   {
    "figureId": "fig-52",
@@ -523,7 +523,7 @@
    "caption": "سمكة عظمية.",
    "description": "سمكة عظمية.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-52.svg"
   },
   {
    "figureId": "fig-53",
@@ -533,7 +533,7 @@
    "caption": "سمكة القرش.",
    "description": "سمكة القرش.",
    "needsTeacherReview": null,
-   "svg": null
+   "svg": "lesson-diagrams/fig-53.svg"
   },
   {
    "figureId": "fig-54",
@@ -543,7 +543,7 @@
    "caption": "صيغتان بنيويتان للاطلاع فقط: (أ) حمض دهني مشبع بلا روابط مزدوجة، (ب) حمض دهني غير مشبع فيه رابطة مزدوجة واحدة.",
    "description": "صيغتان بنيويتان للاطلاع فقط: (أ) حمض دهني مشبع بلا روابط مزدوجة، (ب) حمض دهني غير مشبع فيه رابطة مزدوجة واحدة.",
    "needsTeacherReview": "الشكل مطبوع «للاطلاع فقط»",
-   "svg": null,
+   "svg": "lesson-diagrams/fig-54.svg",
    "note": "مطبوع في ص58 مع الأشكال 51-53، والتعليق المطبوع «للاطلاع فقط»."
   }
  ]

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="دورة الماء في الطبيعة.">
+<rect width="560" height="380" fill="#ffffff"/>
+<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">دورة الماء في الطبيعة.</text>
+<line x1="320" y1="145" x2="340" y2="165" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 4"/>
+<line x1="340" y1="245" x2="320" y2="265" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 4"/>
+<line x1="240" y1="265" x2="220" y2="245" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 4"/>
+<line x1="220" y1="165" x2="240" y2="145" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="280" cy="105" r="52" fill="#ffffff" stroke="#1E40AF" stroke-width="2"/>
+<text x="280.0" y="109.0" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">تبخر</text>
+<circle cx="380" cy="205" r="52" fill="#ffffff" stroke="#1E40AF" stroke-width="2"/>
+<text x="380.0" y="209.0" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">تكثف</text>
+<circle cx="280" cy="305" r="52" fill="#ffffff" stroke="#1E40AF" stroke-width="2"/>
+<text x="280.0" y="309.0" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">ترسيب</text>
+<circle cx="180" cy="205" r="52" fill="#ffffff" stroke="#1E40AF" stroke-width="2"/>
+<text x="180.0" y="209.0" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">تسرب</text>
+</svg>

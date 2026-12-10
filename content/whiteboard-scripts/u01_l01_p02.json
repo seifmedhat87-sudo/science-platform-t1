@@ -1,0 +1,226 @@
+{
+ "videoId": "u01_l01_p02_whiteboard",
+ "lessonId": "1-1",
+ "sectionId": "1-1-s2",
+ "title": "دورة الماء في الطبيعة",
+ "estimatedDuration": 95,
+ "audioFile": "/audio/u01_l01_p02.mp3",
+ "learningGoal": "يرتب عمليات دورة الماء ويعرف النظام المغلق تقريبًا",
+ "boardStyle": {
+  "background": "white",
+  "penColor": "#1E40AF",
+  "accentColor": "#F59E0B",
+  "font": "Cairo",
+  "rtl": true
+ },
+ "eventTypes": [
+  "write_text",
+  "draw_shape",
+  "draw_arrow",
+  "highlight",
+  "show_question",
+  "pause_for_thinking",
+  "reveal_answer"
+ ],
+ "note": "نسخة المشغل: الأنواع السبعة التي تنفذها المنصة فقط، مع حدث erase لمسح اللوحة. المخطط الكامل بأنواعه الـ15 في content/whiteboard-videos بنفس الاسم.",
+ "timeline": [
+  {
+   "time": 0,
+   "type": "write_text",
+   "text": "دورة الماء",
+   "position": {
+    "x": 80,
+    "y": 60
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "لاحظ معي: الماء لا يزيد ولا ينقص على الأرض، لكنه يسافر باستمرار.",
+   "learningGoal": "يوصل الفكرة: دورة الماء"
+  },
+  {
+   "time": 5,
+   "type": "draw_shape",
+   "shape": "rect",
+   "position": {
+    "x": 520,
+    "y": 150
+   },
+   "size": {
+    "w": 200,
+    "h": 100
+   },
+   "label": "تبخر",
+   "duration": 3,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "لاحظ معي: الماء لا يزيد ولا ينقص على الأرض، لكنه يسافر باستمرار.",
+   "learningGoal": "يرسم الفكرة بصريًا على السبورة"
+  },
+  {
+   "time": 11,
+   "type": "draw_arrow",
+   "from": {
+    "x": 720,
+    "y": 200
+   },
+   "to": {
+    "x": 880,
+    "y": 200
+   },
+   "label": "تكثف",
+   "duration": 2,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "هذه الرحلة تسمى دورة الماء في الطبيعة، أو الدورة الهيدرولوجية.",
+   "learningGoal": "يوضح العلاقة بين فكرتين"
+  },
+  {
+   "time": 16,
+   "type": "write_text",
+   "text": "تكثف ⇒ سحب",
+   "position": {
+    "x": 520,
+    "y": 290
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "هذه الرحلة تسمى دورة الماء في الطبيعة، أو الدورة الهيدرولوجية.",
+   "learningGoal": "يوصل الفكرة: تكثف ⇒ سحب"
+  },
+  {
+   "time": 20,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "يبدأ التبخر من المسطحات المائية، وتشارك فيه عمليات بيولوجية مثل النتح في النبات والإخراج في الحيوان.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 24,
+   "type": "draw_arrow",
+   "from": {
+    "x": 880,
+    "y": 250
+   },
+   "to": {
+    "x": 880,
+    "y": 420
+   },
+   "label": "ترسيب",
+   "duration": 2,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "يبدأ التبخر من المسطحات المائية، وتشارك فيه عمليات بيولوجية مثل النتح في النبات والإخراج في الحيوان.",
+   "learningGoal": "يوضح العلاقة بين فكرتين"
+  },
+  {
+   "time": 29,
+   "type": "write_text",
+   "text": "ترسيب: أمطار أو ثلج",
+   "position": {
+    "x": 520,
+    "y": 450
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "ثم يصعد البخار ويتكثف مكونًا السحب.",
+   "learningGoal": "يوصل الفكرة: ترسيب: أمطار أو ثلج"
+  },
+  {
+   "time": 35,
+   "type": "draw_arrow",
+   "from": {
+    "x": 760,
+    "y": 470
+   },
+   "to": {
+    "x": 600,
+    "y": 560
+   },
+   "label": "تسرب",
+   "duration": 2,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "ثم يصعد البخار ويتكثف مكونًا السحب.",
+   "learningGoal": "يوضح العلاقة بين فكرتين"
+  },
+  {
+   "time": 40,
+   "type": "write_text",
+   "text": "مياه جوفية",
+   "position": {
+    "x": 380,
+    "y": 560
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "وبعد التكثف يأتي الترسيب: سقوط الأمطار أو الثلج.",
+   "learningGoal": "يسمّي الجزء المرسوم"
+  },
+  {
+   "time": 46,
+   "type": "highlight",
+   "target": "نظام مغلق تقريبًا",
+   "color": "#F59E0B",
+   "duration": 2,
+   "text": "نظام مغلق تقريبًا",
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "وبعد التكثف يأتي الترسيب: سقوط الأمطار أو الثلج.",
+   "learningGoal": "يبرز النقطة الأهم في الشرح"
+  },
+  {
+   "time": 50,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "ثم تتسرب المياه خلال مسام التربة والصخور الرسوبية لتكوين المياه الجوفية، ويعود جزء منها إلى البحر.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 54,
+   "type": "show_question",
+   "questionId": "q-u01-l01-p02-01",
+   "text": "رتب العمليات الآتية حسب تسلسل دورة الماء: الترسيب، التكثف، التبخر.",
+   "duration": 8,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "ثم تتسرب المياه خلال مسام التربة والصخور الرسوبية لتكوين المياه الجوفية، ويعود جزء منها إلى البحر.",
+   "learningGoal": "يتحقق من فهم الطالب للسؤال المطروح"
+  },
+  {
+   "time": 64,
+   "type": "pause_for_thinking",
+   "text": "فكر في الترتيب",
+   "duration": 5,
+   "scriptSentenceIndex": 6,
+   "scriptSentence": "فكر معي: هل هذه الدورة نظام مفتوح أم مغلق؟",
+   "learningGoal": "يتيح وقتًا للطالب للتفكير قبل الإجابة"
+  },
+  {
+   "time": 70,
+   "type": "reveal_answer",
+   "text": "تبخر ← تكثف ← ترسيب",
+   "duration": 3,
+   "scriptSentenceIndex": 7,
+   "scriptSentence": "الكتاب يصفها بأنها نظام مغلق تقريبًا، لأن الماء يبقى داخل نظام الأرض.",
+   "learningGoal": "يثبت الإجابة الصحيحة بعد المحاولة"
+  },
+  {
+   "time": 76,
+   "type": "write_text",
+   "left": "نظام مفتوح",
+   "right": "نظام مغلق تقريبًا",
+   "text": "نظام مفتوح مقابل نظام مغلق تقريبًا — الماء يبقى داخل نظام الأرض",
+   "duration": 6,
+   "scriptSentenceIndex": 8,
+   "scriptSentence": "وهي أيضًا قادرة على تغيير سطح الأرض فيزيائيًا وكيميائيًا وبيولوجيًا.",
+   "learningGoal": "يقارن بين مفهومين: الماء يبقى داخل نظام الأرض"
+  },
+  {
+   "time": 84,
+   "type": "erase",
+   "text": "مسح",
+   "duration": 2,
+   "scriptSentenceIndex": 8,
+   "scriptSentence": "وهي أيضًا قادرة على تغيير سطح الأرض فيزيائيًا وكيميائيًا وبيولوجيًا.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  }
+ ]
+}

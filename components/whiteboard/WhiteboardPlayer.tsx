@@ -10,7 +10,6 @@ import { clampTime, getCrossedPause, getNextEventTime, getPausePoints, getPrevio
 import { clampSpeed, nextResumeTime, type SyncStatus } from "@/lib/whiteboard/sync";
 import type { PausePoint, WhiteboardTimeline } from "@/lib/whiteboard/types";
 import { BoardCanvas } from "./BoardCanvas";
-import { SectionDiagram } from "@/components/whiteboard/SectionDiagram";
 import { TimelineRenderer } from "./TimelineRenderer";
 import { AudioSyncController } from "./AudioSyncController";
 import { InteractivePause } from "./InteractivePause";
@@ -169,11 +168,8 @@ export function WhiteboardPlayer({ timeline, initialTime = 0, autoPlay = false, 
         </div>
       </div>
 
-      <div className="grid gap-2 bg-muted/30 p-2 sm:p-3 lg:grid-cols-[minmax(0,1fr)_320px]">
-        <div className="relative min-w-0">
-          <BoardCanvas state={boardState} boardStyle={boardStyle} label={timeline.title} />
-        </div>
-        <SectionDiagram timeline={timeline} className="lg:max-h-[420px] lg:overflow-y-auto" />
+      <div className="relative bg-muted/30 p-2 sm:p-3">
+        <BoardCanvas state={boardState} boardStyle={boardStyle} label={timeline.title} />
       </div>
 
       <div className="space-y-3 border-t p-3 sm:p-4">

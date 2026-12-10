@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="الكائنات المائية في بحيرة متجمدة: 0°C سطح، 1°C، 2°C، 3°C، 4°C قاع.">
+<rect width="560" height="380" fill="#ffffff"/>
+<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الكائنات المائية في بحيرة متجمدة: 0°C سطح، 1°C، 2°C، 3°C،</text>
+<text x="536" y="40" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">4°C قاع.</text>
+<rect x="70" y="78" width="420" height="48" rx="6" fill="#1E40AF" opacity="0.14" stroke="#1E40AF" stroke-width="1.6"/>
+<text x="280" y="105.8" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">0°C سطح</text>
+<rect x="70" y="136" width="420" height="48" rx="6" fill="#F59E0B" opacity="0.14" stroke="#F59E0B" stroke-width="1.6"/>
+<text x="280" y="163.4" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">1°C</text>
+<rect x="70" y="193" width="420" height="48" rx="6" fill="#1E40AF" opacity="0.14" stroke="#1E40AF" stroke-width="1.6"/>
+<text x="280" y="221.0" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">2°C</text>
+<rect x="70" y="251" width="420" height="48" rx="6" fill="#F59E0B" opacity="0.14" stroke="#F59E0B" stroke-width="1.6"/>
+<text x="280" y="278.59999999999997" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">3°C</text>
+<rect x="70" y="308" width="420" height="48" rx="6" fill="#1E40AF" opacity="0.14" stroke="#1E40AF" stroke-width="1.6"/>
+<text x="280" y="336.2" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">4°C قاع</text>
+</svg>

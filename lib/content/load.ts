@@ -1,4 +1,5 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { composeBoardTimeline } from "@/lib/whiteboard/compose";
 import path from "node:path";
 
 import type { Experiment, ResearchActivity } from "@/lib/experiments/types";
@@ -189,6 +190,7 @@ export function loadContent(): ContentBundle {
   const figures = adaptFigures(readJson(path.join(FIGURES_ROOT, "figures.json"), warnings));
   attachSectionFigures(timelines, figures);
   attachSectionDetails(timelines, sections);
+  const scriptedTimelines = timelines.map((timeline) => composeBoardTimeline(timeline));
 
   /* review cards kept outside experiments.json */
   const reviewCards = adaptReviewCards(readJson(path.join(CONTENT_ROOT, "_review", "experiment-cards.json"), warnings));
@@ -267,7 +269,7 @@ export function loadContent(): ContentBundle {
     researchActivities,
     questions: examQuestions,
     exams: linkedExams,
-    timelines,
+    timelines: scriptedTimelines,
     audioFiles,
     figures,
     reviewCards,

@@ -1,0 +1,181 @@
+{
+ "videoId": "u01_l02_p02_whiteboard",
+ "lessonId": "2-1",
+ "sectionId": "2-1-s2",
+ "title": "الرابطة الهيدروجينية",
+ "estimatedDuration": 95,
+ "audioFile": "/audio/u01_l02_p02.mp3",
+ "learningGoal": "يفسر الرابطة الهيدروجينية وأثرها في الغليان والإذابة",
+ "boardStyle": {
+  "background": "white",
+  "penColor": "#1E40AF",
+  "accentColor": "#F59E0B",
+  "font": "Cairo",
+  "rtl": true
+ },
+ "timeline": [
+  {
+   "time": 0,
+   "type": "write_text",
+   "text": "الرابطة الهيدروجينية",
+   "position": {
+    "x": 80,
+    "y": 60
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "جزيئات الماء لا تسبح منفردة… كل جزيء يمسك بجيرانه.",
+   "learningGoal": "يوصل الفكرة: الرابطة الهيدروجينية"
+  },
+  {
+   "time": 5,
+   "type": "draw_shape",
+   "shape": "circle",
+   "position": {
+    "x": 300,
+    "y": 200
+   },
+   "size": {
+    "w": 100,
+    "h": 100
+   },
+   "label": "H2O",
+   "duration": 3,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "جزيئات الماء لا تسبح منفردة… كل جزيء يمسك بجيرانه.",
+   "learningGoal": "يرسم الفكرة بصريًا على السبورة"
+  },
+  {
+   "time": 11,
+   "type": "draw_shape",
+   "shape": "circle",
+   "position": {
+    "x": 560,
+    "y": 200
+   },
+   "size": {
+    "w": 100,
+    "h": 100
+   },
+   "label": "H2O",
+   "duration": 3,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "هذا الإمساك يسمى الرابطة الهيدروجينية.",
+   "learningGoal": "يرسم الفكرة بصريًا على السبورة"
+  },
+  {
+   "time": 17,
+   "type": "draw_arrow",
+   "from": {
+    "x": 400,
+    "y": 250
+   },
+   "to": {
+    "x": 560,
+    "y": 250
+   },
+   "label": "δ+ … δ−",
+   "duration": 3,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "هذا الإمساك يسمى الرابطة الهيدروجينية.",
+   "learningGoal": "يوضح العلاقة بين فكرتين"
+  },
+  {
+   "time": 21,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "هذا الإمساك يسمى الرابطة الهيدروجينية.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 25,
+   "type": "write_text",
+   "text": "حتى 4 روابط لكل جزيء",
+   "position": {
+    "x": 80,
+    "y": 330
+   },
+   "duration": 3,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "تعريفها: تجاذب كهروستاتيكي بين ذرة الهيدروجين الموجبة جزئيًا في جزيء ماء، وذرة الأكسجين السالبة جزئيًا في جزيء ماء مجاور.",
+   "learningGoal": "يوصل الفكرة: حتى 4 روابط لكل جزيء"
+  },
+  {
+   "time": 31,
+   "type": "draw_table",
+   "text": "ماء 100°C | H2S −61°C",
+   "duration": 6,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "تعريفها: تجاذب كهروستاتيكي بين ذرة الهيدروجين الموجبة جزئيًا في جزيء ماء، وذرة الأكسجين السالبة جزئيًا في جزيء ماء مجاور.",
+   "learningGoal": "يعرض البيانات في جدول بسيط: ماء 100°C | H2S −61°C"
+  },
+  {
+   "time": 39,
+   "type": "highlight",
+   "target": "H2S −61°C",
+   "color": "#F59E0B",
+   "duration": 2,
+   "text": "H2S −61°C",
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "ويمكن لكل جزيء ماء أن يحاط بما يصل إلى أربع روابط هيدروجينية، فتتكون شبكة من الروابط.",
+   "learningGoal": "يبرز النقطة الأهم في الشرح"
+  },
+  {
+   "time": 44,
+   "type": "show_result",
+   "text": "كسر شبكة الروابط يحتاج طاقة كبيرة ⇒ غليان أعلى",
+   "duration": 5,
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "وهذه الشبكة هي التي تمنح الماء القدرة على إذابة الكثير من الأملاح وتفكيكها إلى أيونات متهدرتة.",
+   "learningGoal": "يعرض نتيجة أو استنتاجًا: كسر شبكة الروابط يحتاج طاقة كبيرة ⇒ غليان أعلى"
+  },
+  {
+   "time": 50,
+   "type": "show_question",
+   "questionId": "q-u01-l02-p02-01",
+   "text": "ما نوع الرابطة بين ذرتي الهيدروجين وذرة الأكسجين داخل الجزيء الواحد، وما نوع الرابطة بين جزيء ماء وجزيء ماء مجاور؟",
+   "duration": 8,
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "وهذه الشبكة هي التي تمنح الماء القدرة على إذابة الكثير من الأملاح وتفكيكها إلى أيونات متهدرتة.",
+   "learningGoal": "يتحقق من فهم الطالب للسؤال المطروح"
+  },
+  {
+   "time": 58,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "ولها أثر واضح في درجة الغليان: الماء النقي يغلي عند مئة درجة مئوية، بينما كبريتيد الهيدروجين يغلي عند واحد وستين تحت الصفر، رغم أن الكتلة الجزيئية للماء أقل.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 62,
+   "type": "reveal_answer",
+   "text": "داخل الجزيء: تساهمية — بين الجزيئات: هيدروجينية",
+   "duration": 4,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "ولها أثر واضح في درجة الغليان: الماء النقي يغلي عند مئة درجة مئوية، بينما كبريتيد الهيدروجين يغلي عند واحد وستين تحت الصفر، رغم أن الكتلة الجزيئية للماء أقل.",
+   "learningGoal": "يثبت الإجابة الصحيحة بعد المحاولة"
+  },
+  {
+   "time": 69,
+   "type": "zoom",
+   "text": "تكبير موضع الرابطة بين جزيئين",
+   "duration": 3,
+   "scriptSentenceIndex": 6,
+   "scriptSentence": "فكر: لماذا؟",
+   "learningGoal": "يكبّر الجزء المهم من الرسم"
+  },
+  {
+   "time": 74,
+   "type": "erase",
+   "text": "مسح",
+   "duration": 2,
+   "scriptSentenceIndex": 7,
+   "scriptSentence": "لأن كسر شبكة الروابط الهيدروجينية يحتاج طاقة كبيرة.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  }
+ ]
+}

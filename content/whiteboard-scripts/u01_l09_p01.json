@@ -1,0 +1,281 @@
+{
+ "videoId": "u01_l09_p01_whiteboard",
+ "lessonId": "9-1",
+ "sectionId": "9-1-s1",
+ "title": "الموائع والضغط عند نقطة في سائل ساكن",
+ "estimatedDuration": 114,
+ "audioFile": "/audio/u01_l09_p01.mp3",
+ "learningGoal": "أن يعرّف الطالب الموائع ويحسب القوة الضاغطة من العلاقة F = P × A.",
+ "boardStyle": {
+  "background": "white",
+  "penColor": "#1E40AF",
+  "accentColor": "#F59E0B",
+  "font": "Cairo",
+  "rtl": true
+ },
+ "eventTypes": [
+  "write_text",
+  "draw_shape",
+  "draw_arrow",
+  "highlight",
+  "show_question",
+  "pause_for_thinking",
+  "reveal_answer"
+ ],
+ "note": "نسخة المشغل: الأنواع السبعة التي تنفذها المنصة فقط، مع حدث erase لمسح اللوحة. المخطط الكامل بأنواعه الـ15 في content/whiteboard-videos بنفس الاسم.",
+ "timeline": [
+  {
+   "time": 0,
+   "type": "write_text",
+   "text": "الموائع والضغط عند نقطة في سائل ساكن",
+   "position": {
+    "x": 80,
+    "y": 60
+   },
+   "duration": 4,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "لماذا تتحمل الأسماك ضغطًا هائلًا في الأعماق ولا تنسحق؟",
+   "learningGoal": "يوصل الفكرة: الموائع والضغط عند نقطة في سائل ساكن"
+  },
+  {
+   "time": 4,
+   "type": "write_text",
+   "text": "لماذا تتحمل الأسماك ضغطًا هائلًا في الأعماق ولا تنسحق؟ نبدأ من فهم الضغط نفسه.",
+   "position": {
+    "x": 80,
+    "y": 140
+   },
+   "duration": 6,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "لماذا تتحمل الأسماك ضغطًا هائلًا في الأعماق ولا تنسحق؟",
+   "learningGoal": "يوصل الفكرة: لماذا تتحمل الأسماك ضغطًا هائلًا في الأعماق ولا تنسحق؟ نبدأ "
+  },
+  {
+   "time": 10,
+   "type": "write_text",
+   "text": "تعريف الموائع : الموائع هي المواد التي تتميز بقدرتها على الإنسياب، وتشمل المواد السائلة والغازية",
+   "position": {
+    "x": 80,
+    "y": 250
+   },
+   "duration": 6,
+   "scriptSentenceIndex": 0,
+   "scriptSentence": "لماذا تتحمل الأسماك ضغطًا هائلًا في الأعماق ولا تنسحق؟",
+   "learningGoal": "يوصل الفكرة: تعريف الموائع : الموائع هي المواد التي تتميز بقدرتها على الإ"
+  },
+  {
+   "time": 16,
+   "type": "highlight",
+   "target": "تعريف الموائع",
+   "color": "#F59E0B",
+   "duration": 2,
+   "text": "تعريف الموائع",
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "نبدأ من فهم الضغط نفسه.",
+   "learningGoal": "يبرز النقطة الأهم في الشرح"
+  },
+  {
+   "time": 18,
+   "type": "erase",
+   "text": "مسح لمساحة جديدة",
+   "duration": 2,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "نبدأ من فهم الضغط نفسه.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 20,
+   "type": "write_text",
+   "text": "الفرق في الانضغاط : تتميز الغازات بقابليتها للإنضغاط بسهولة وشغل أي حيز توجد فيه، بينما تقاوم السوائل الإنضغاط وبالتالي تحتفظ بحجمها ثابتًا تقريبًا",
+   "position": {
+    "x": 80,
+    "y": 370
+   },
+   "duration": 6,
+   "scriptSentenceIndex": 1,
+   "scriptSentence": "نبدأ من فهم الضغط نفسه.",
+   "learningGoal": "يوصل الفكرة: الفرق في الانضغاط : تتميز الغازات بقابليتها للإنضغاط بسهولة "
+  },
+  {
+   "time": 26,
+   "type": "write_text",
+   "text": "الضغط في باطن سائل ساكن : يوجد للسائل ضغط عند أي نقطة في باطنه يعادل وزن عمود السائل الذي يعلو تلك النقطة والمؤثر على وحدة المساحات حول تلك النقطة",
+   "position": {
+    "x": 80,
+    "y": 480
+   },
+   "duration": 6,
+   "scriptSentenceIndex": 2,
+   "scriptSentence": "الموائع هي المواد التي تتميز بقدرتها على الإنسياب، وتشمل السوائل والغازات.",
+   "learningGoal": "يوصل الفكرة: الضغط في باطن سائل ساكن : يوجد للسائل ضغط عند أي نقطة في باط"
+  },
+  {
+   "time": 32,
+   "type": "write_text",
+   "text": "اتجاه القوة : إذا وُجد جسم عند تلك النقطة فإنه يتأثر بقوة نتيجة هذا الضغط وتكون عمودية على سطحه",
+   "position": {
+    "x": 520,
+    "y": 250
+   },
+   "duration": 6,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "والغازات تنضغط بسهولة وتشغل أي حيز، بينما تقاوم السوائل الانضغاط فتحتفظ بحجمها ثابتًا تقريبًا.",
+   "learningGoal": "يوصل الفكرة: اتجاه القوة : إذا وُجد جسم عند تلك النقطة فإنه يتأثر بقوة نت"
+  },
+  {
+   "time": 38,
+   "type": "erase",
+   "text": "مسح لمساحة جديدة",
+   "duration": 2,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "والغازات تنضغط بسهولة وتشغل أي حيز، بينما تقاوم السوائل الانضغاط فتحتفظ بحجمها ثابتًا تقريبًا.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 40,
+   "type": "write_text",
+   "text": "العلاقة الحسابية : تحسب القوة الضاغطة على جسم ووحدتها النيوتن من العلاقة F = P × A، حيث P الضغط عند النقطة بوحدة N/m² و A مساحة السطح المعرضة لذلك الضغط بوحدة m²",
+   "position": {
+    "x": 520,
+    "y": 370
+   },
+   "duration": 6,
+   "scriptSentenceIndex": 3,
+   "scriptSentence": "والغازات تنضغط بسهولة وتشغل أي حيز، بينما تقاوم السوائل الانضغاط فتحتفظ بحجمها ثابتًا تقريبًا.",
+   "learningGoal": "يوصل الفكرة: العلاقة الحسابية : تحسب القوة الضاغطة على جسم ووحدتها النيوت"
+  },
+  {
+   "time": 46,
+   "type": "write_text",
+   "text": "جدول: الشكل 48-1 يوضح القوى الضاغطة على جسم في باطن سائل، وهي قوى عمودية على سطح الجسم",
+   "duration": 7,
+   "scriptSentenceIndex": 4,
+   "scriptSentence": "ويوجد للسائل ضغط عند أي نقطة في باطنه يعادل وزن عمود السائل الذي يعلو تلك النقطة والمؤثر على وحدة المساحات حولها.",
+   "learningGoal": "يعرض البيانات في جدول بسيط: الشكل 48-1 يوضح القوى الضاغطة على جسم في باطن سائل، وهي قوى "
+  },
+  {
+   "time": 53,
+   "type": "draw_shape",
+   "text": "القوى الضاغطة على جسم في باطن سائل",
+   "duration": 5,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "وإذا وُجد جسم عند تلك النقطة تأثر بقوة عمودية على سطحه.",
+   "learningGoal": "يعرض رسمًا توضيحيًا للفكرة",
+   "shape": "figure",
+   "label": "القوى الضاغطة على جسم في باطن سائل"
+  },
+  {
+   "time": 58,
+   "type": "erase",
+   "text": "مسح",
+   "duration": 2,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "وإذا وُجد جسم عند تلك النقطة تأثر بقوة عمودية على سطحه.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 60,
+   "type": "show_question",
+   "questionId": "q-u01-l09-p01-01",
+   "text": "ما العلاقة المستخدمة لحساب القوة الضاغطة على جسم في سائل؟",
+   "duration": 8,
+   "scriptSentenceIndex": 5,
+   "scriptSentence": "وإذا وُجد جسم عند تلك النقطة تأثر بقوة عمودية على سطحه.",
+   "learningGoal": "يتحقق من فهم الطالب للسؤال المطروح"
+  },
+  {
+   "time": 68,
+   "type": "pause_for_thinking",
+   "text": "فكر قبل الإجابة",
+   "duration": 5,
+   "scriptSentenceIndex": 6,
+   "scriptSentence": "وتحسب القوة الضاغطة بوحدة النيوتن من العلاقة: القوة تساوي الضغط في المساحة.",
+   "learningGoal": "يتيح وقتًا للطالب للتفكير قبل الإجابة"
+  },
+  {
+   "time": 73,
+   "type": "reveal_answer",
+   "text": "F = P × A",
+   "duration": 4,
+   "scriptSentenceIndex": 7,
+   "scriptSentence": "والضغط بوحدة نيوتن لكل متر مربع، والمساحة بالمتر المربع.",
+   "learningGoal": "يثبت الإجابة الصحيحة بعد المحاولة"
+  },
+  {
+   "time": 77,
+   "type": "show_question",
+   "questionId": "q-u01-l09-p01-02",
+   "text": "لماذا تحتفظ السوائل بحجمها ثابتًا تقريبًا؟",
+   "duration": 8,
+   "scriptSentenceIndex": 7,
+   "scriptSentence": "والضغط بوحدة نيوتن لكل متر مربع، والمساحة بالمتر المربع.",
+   "learningGoal": "يتحقق من فهم الطالب للسؤال المطروح"
+  },
+  {
+   "time": 85,
+   "type": "pause_for_thinking",
+   "text": "فكر قبل الإجابة",
+   "duration": 5,
+   "scriptSentenceIndex": 8,
+   "scriptSentence": "فكر: لماذا تكون القوة عمودية دائمًا؟",
+   "learningGoal": "يتيح وقتًا للطالب للتفكير قبل الإجابة"
+  },
+  {
+   "time": 90,
+   "type": "reveal_answer",
+   "text": "لأنها تقاوم الإنضغاط بخلاف الغازات التي تنضغط بسهولة (ص56).",
+   "duration": 4,
+   "scriptSentenceIndex": 8,
+   "scriptSentence": "فكر: لماذا تكون القوة عمودية دائمًا؟",
+   "learningGoal": "يثبت الإجابة الصحيحة بعد المحاولة"
+  },
+  {
+   "time": 94,
+   "type": "erase",
+   "text": "مسح جزء من السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 9,
+   "scriptSentence": "لأن الضغط يؤثر عموديًا على السطح.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  },
+  {
+   "time": 96,
+   "type": "write_text",
+   "left": "خطأ شائع",
+   "right": "الصواب",
+   "text": "خطأ شائع مقابل الصواب — {'wrong': 'يظن الطالب أن الغازات لا تضغط والسوائل تضغط', 'right': 'الغازات تنضغط بسهولة، والسوائل تقاوم الانضغاط وتحتفظ بحجمها تقريبًا', 'why': 'لأن هذا هو…",
+   "duration": 6,
+   "scriptSentenceIndex": 9,
+   "scriptSentence": "لأن الضغط يؤثر عموديًا على السطح.",
+   "learningGoal": "يقارن بين مفهومين: {'wrong': 'يظن الطالب أن الغازات لا تضغط والسوائل تضغط', 'ri"
+  },
+  {
+   "time": 102,
+   "type": "write_text",
+   "text": "سؤال تدريبات ص59 (1): ضغط السائل عند نقطة يعادل وزن عمود السائل الذي يعلوها — من ص56.",
+   "duration": 6,
+   "scriptSentenceIndex": 9,
+   "scriptSentence": "لأن الضغط يؤثر عموديًا على السطح.",
+   "learningGoal": "يعرض نتيجة أو استنتاجًا: سؤال تدريبات ص59 (1): ضغط السائل عند نقطة يعادل وزن عمود الس"
+  },
+  {
+   "time": 108,
+   "type": "highlight",
+   "text": "تكبير الخلاصة على السبورة",
+   "duration": 3,
+   "scriptSentenceIndex": 10,
+   "scriptSentence": "نقطة امتحان.",
+   "learningGoal": "يكبّر الجزء المهم من الرسم",
+   "target": "تكبير الخلاصة على السبورة"
+  },
+  {
+   "time": 111,
+   "type": "erase",
+   "text": "مسح السبورة",
+   "duration": 2,
+   "scriptSentenceIndex": 10,
+   "scriptSentence": "نقطة امتحان.",
+   "learningGoal": "يمسح اللوحة للانتقال إلى فكرة جديدة"
+  }
+ ]
+}

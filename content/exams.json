@@ -1,7 +1,7 @@
 {
  "meta": {
   "unit": "الوحدة الأولى — النظام البيئي المائي",
-  "totalQuestionsInBank": 300,
+  "totalQuestionsInBank": 340,
   "gradingScale": [
    {
     "min": 90,
@@ -82,6 +82,15 @@
     },
     {
      "order": 5,
+     "questionId": "q-1-1-n01",
+     "marks": 1,
+     "lessonId": "1-1",
+     "sectionId": "1-1-s1",
+     "difficulty": "easy",
+     "skill": "فهم"
+    },
+    {
+     "order": 6,
      "questionId": "q-1-1-x03",
      "marks": 1,
      "lessonId": "1-1",
@@ -90,7 +99,7 @@
      "skill": "فهم"
     },
     {
-     "order": 6,
+     "order": 7,
      "questionId": "q-1-1-x06",
      "marks": 1,
      "lessonId": "1-1",
@@ -99,22 +108,13 @@
      "skill": "فهم"
     },
     {
-     "order": 7,
+     "order": 8,
      "questionId": "q-u01-l01-p01-02",
      "marks": 1,
      "lessonId": "1-1",
      "sectionId": "1-1-s1",
      "difficulty": "medium",
      "skill": "فهم"
-    },
-    {
-     "order": 8,
-     "questionId": "q-1-1-x04",
-     "marks": 1,
-     "lessonId": "1-1",
-     "sectionId": "1-1-s1",
-     "difficulty": "hard",
-     "skill": "تطبيق"
     }
    ]
   },
@@ -163,6 +163,15 @@
     },
     {
      "order": 5,
+     "questionId": "q-1-1-n02",
+     "marks": 1,
+     "lessonId": "1-1",
+     "sectionId": "1-1-s2",
+     "difficulty": "easy",
+     "skill": "تحليل"
+    },
+    {
+     "order": 6,
      "questionId": "q-1-1-x12",
      "marks": 1,
      "lessonId": "1-1",
@@ -171,7 +180,7 @@
      "skill": "فهم"
     },
     {
-     "order": 6,
+     "order": 7,
      "questionId": "q-1-1-x13",
      "marks": 1,
      "lessonId": "1-1",
@@ -180,17 +189,8 @@
      "skill": "فهم"
     },
     {
-     "order": 7,
-     "questionId": "q-1-1-x14",
-     "marks": 1,
-     "lessonId": "1-1",
-     "sectionId": "1-1-s2",
-     "difficulty": "medium",
-     "skill": "فهم"
-    },
-    {
      "order": 8,
-     "questionId": "q-1-1-x15",
+     "questionId": "q-1-1-x14",
      "marks": 1,
      "lessonId": "1-1",
      "sectionId": "1-1-s2",
@@ -283,9 +283,9 @@
   {
    "title": "اختبار سريع — قسم 10-1-s1",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 12,
-   "questionCount": 6,
-   "totalMarks": 6,
+   "durationMinutes": 14,
+   "questionCount": 7,
+   "totalMarks": 7,
    "questions": [
     {
      "order": 1,
@@ -325,6 +325,15 @@
     },
     {
      "order": 5,
+     "questionId": "q-10-1-n37",
+     "marks": 1,
+     "lessonId": "10-1",
+     "sectionId": "10-1-s1",
+     "difficulty": "easy",
+     "skill": "فهم"
+    },
+    {
+     "order": 6,
      "questionId": "q-10-1-x03",
      "marks": 1,
      "lessonId": "10-1",
@@ -333,7 +342,7 @@
      "skill": "فهم"
     },
     {
-     "order": 6,
+     "order": 7,
      "questionId": "q-10-1-x04",
      "marks": 1,
      "lessonId": "10-1",
@@ -409,9 +418,9 @@
   {
    "title": "اختبار سريع — قسم 10-1-s3",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 6,
-   "questionCount": 3,
-   "totalMarks": 3,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -424,6 +433,15 @@
     },
     {
      "order": 2,
+     "questionId": "q-10-1-n40",
+     "marks": 1,
+     "lessonId": "10-1",
+     "sectionId": "10-1-s3",
+     "difficulty": "easy",
+     "skill": "تحليل"
+    },
+    {
+     "order": 3,
      "questionId": "q-10-1-x13",
      "marks": 1,
      "lessonId": "10-1",
@@ -432,22 +450,40 @@
      "skill": "فهم"
     },
     {
-     "order": 3,
+     "order": 4,
      "questionId": "q-10-1-x14",
      "marks": 1,
      "lessonId": "10-1",
      "sectionId": "10-1-s3",
      "difficulty": "medium",
      "skill": "فهم"
+    },
+    {
+     "order": 5,
+     "questionId": "q-10-1-x01",
+     "marks": 1,
+     "lessonId": "10-1",
+     "sectionId": "10-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
+    },
+    {
+     "order": 6,
+     "questionId": "q-10-1-x02",
+     "marks": 1,
+     "lessonId": "10-1",
+     "sectionId": "10-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 10-1-s4",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 8,
-   "questionCount": 4,
-   "totalMarks": 4,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -484,15 +520,33 @@
      "sectionId": "10-1-s4",
      "difficulty": "medium",
      "skill": "فهم"
+    },
+    {
+     "order": 5,
+     "questionId": "q-10-1-n38",
+     "marks": 1,
+     "lessonId": "10-1",
+     "sectionId": "10-1-s4",
+     "difficulty": "medium",
+     "skill": "تحليل"
+    },
+    {
+     "order": 6,
+     "questionId": "q-10-1-x01",
+     "marks": 1,
+     "lessonId": "10-1",
+     "sectionId": "10-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 10-1-s5",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 12,
-   "questionCount": 6,
-   "totalMarks": 6,
+   "durationMinutes": 14,
+   "questionCount": 7,
+   "totalMarks": 7,
    "questions": [
     {
      "order": 1,
@@ -547,15 +601,24 @@
      "sectionId": "10-1-s5",
      "difficulty": "medium",
      "skill": "تطبيق"
+    },
+    {
+     "order": 7,
+     "questionId": "q-10-1-n39",
+     "marks": 1,
+     "lessonId": "10-1",
+     "sectionId": "10-1-s5",
+     "difficulty": "medium",
+     "skill": "تحليل"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 10-1-s6",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 10,
-   "questionCount": 5,
-   "totalMarks": 5,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -601,6 +664,15 @@
      "sectionId": "10-1-s6",
      "difficulty": "hard",
      "skill": "تحليل"
+    },
+    {
+     "order": 6,
+     "questionId": "q-10-1-x01",
+     "marks": 1,
+     "lessonId": "10-1",
+     "sectionId": "10-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
@@ -658,6 +730,15 @@
     },
     {
      "order": 6,
+     "questionId": "q-2-1-n05",
+     "marks": 1,
+     "lessonId": "2-1",
+     "sectionId": "2-1-s1",
+     "difficulty": "easy",
+     "skill": "فهم"
+    },
+    {
+     "order": 7,
      "questionId": "q-2-1-x03",
      "marks": 1,
      "lessonId": "2-1",
@@ -666,17 +747,8 @@
      "skill": "فهم"
     },
     {
-     "order": 7,
-     "questionId": "q-2-1-x04",
-     "marks": 1,
-     "lessonId": "2-1",
-     "sectionId": "2-1-s1",
-     "difficulty": "medium",
-     "skill": "فهم"
-    },
-    {
      "order": 8,
-     "questionId": "q-2-1-x06",
+     "questionId": "q-2-1-x04",
      "marks": 1,
      "lessonId": "2-1",
      "sectionId": "2-1-s1",
@@ -760,9 +832,9 @@
   {
    "title": "اختبار سريع — قسم 2-1-s3",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 14,
-   "questionCount": 7,
-   "totalMarks": 7,
+   "durationMinutes": 16,
+   "questionCount": 8,
+   "totalMarks": 8,
    "questions": [
     {
      "order": 1,
@@ -826,15 +898,24 @@
      "sectionId": "2-1-s3",
      "difficulty": "hard",
      "skill": "تطبيق"
+    },
+    {
+     "order": 8,
+     "questionId": "q-2-1-n06",
+     "marks": 1,
+     "lessonId": "2-1",
+     "sectionId": "2-1-s3",
+     "difficulty": "hard",
+     "skill": "تحليل"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 2-1-s4",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 12,
-   "questionCount": 6,
-   "totalMarks": 6,
+   "durationMinutes": 14,
+   "questionCount": 7,
+   "totalMarks": 7,
    "questions": [
     {
      "order": 1,
@@ -889,15 +970,24 @@
      "sectionId": "2-1-s4",
      "difficulty": "hard",
      "skill": "تحليل"
+    },
+    {
+     "order": 7,
+     "questionId": "q-2-1-n07",
+     "marks": 1,
+     "lessonId": "2-1",
+     "sectionId": "2-1-s4",
+     "difficulty": "hard",
+     "skill": "تحليل"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 2-1-s5",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 5,
-   "questionCount": 2,
-   "totalMarks": 2,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -916,15 +1006,51 @@
      "sectionId": "2-1-s5",
      "difficulty": "hard",
      "skill": "تحليل"
+    },
+    {
+     "order": 3,
+     "questionId": "q-2-1-n08",
+     "marks": 1,
+     "lessonId": "2-1",
+     "sectionId": "2-1-s5",
+     "difficulty": "hard",
+     "skill": "تحليل"
+    },
+    {
+     "order": 4,
+     "questionId": "q-2-1-x01",
+     "marks": 1,
+     "lessonId": "2-1",
+     "sectionId": "2-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
+    },
+    {
+     "order": 5,
+     "questionId": "q-2-1-x02",
+     "marks": 1,
+     "lessonId": "2-1",
+     "sectionId": "2-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
+    },
+    {
+     "order": 6,
+     "questionId": "q-2-1-x05",
+     "marks": 1,
+     "lessonId": "2-1",
+     "sectionId": "2-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 3-1-s1",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 14,
-   "questionCount": 7,
-   "totalMarks": 7,
+   "durationMinutes": 16,
+   "questionCount": 8,
+   "totalMarks": 8,
    "questions": [
     {
      "order": 1,
@@ -973,6 +1099,15 @@
     },
     {
      "order": 6,
+     "questionId": "q-3-1-n09",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s1",
+     "difficulty": "easy",
+     "skill": "فهم"
+    },
+    {
+     "order": 7,
      "questionId": "q-3-1-x03",
      "marks": 1,
      "lessonId": "3-1",
@@ -981,7 +1116,7 @@
      "skill": "فهم"
     },
     {
-     "order": 7,
+     "order": 8,
      "questionId": "q-3-1-x04",
      "marks": 1,
      "lessonId": "3-1",
@@ -994,9 +1129,9 @@
   {
    "title": "اختبار سريع — قسم 3-1-s2",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 8,
-   "questionCount": 4,
-   "totalMarks": 4,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -1033,15 +1168,33 @@
      "sectionId": "3-1-s2",
      "difficulty": "medium",
      "skill": "فهم"
+    },
+    {
+     "order": 5,
+     "questionId": "q-3-1-x01",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
+    },
+    {
+     "order": 6,
+     "questionId": "q-3-1-x02",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 3-1-s3",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 10,
-   "questionCount": 5,
-   "totalMarks": 5,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -1087,15 +1240,24 @@
      "sectionId": "3-1-s3",
      "difficulty": "hard",
      "skill": "تطبيق"
+    },
+    {
+     "order": 6,
+     "questionId": "q-3-1-n10",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s3",
+     "difficulty": "hard",
+     "skill": "تحليل"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 3-1-s4",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 8,
-   "questionCount": 4,
-   "totalMarks": 4,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -1132,15 +1294,33 @@
      "sectionId": "3-1-s4",
      "difficulty": "medium",
      "skill": "فهم"
+    },
+    {
+     "order": 5,
+     "questionId": "q-3-1-x01",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
+    },
+    {
+     "order": 6,
+     "questionId": "q-3-1-x02",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 3-1-s5",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 12,
-   "questionCount": 6,
-   "totalMarks": 6,
+   "durationMinutes": 14,
+   "questionCount": 7,
+   "totalMarks": 7,
    "questions": [
     {
      "order": 1,
@@ -1195,15 +1375,24 @@
      "sectionId": "3-1-s5",
      "difficulty": "hard",
      "skill": "تطبيق"
+    },
+    {
+     "order": 7,
+     "questionId": "q-3-1-n11",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s5",
+     "difficulty": "hard",
+     "skill": "تحليل"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 3-1-s6",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 5,
-   "questionCount": 2,
-   "totalMarks": 2,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -1222,15 +1411,51 @@
      "sectionId": "3-1-s6",
      "difficulty": "hard",
      "skill": "تحليل"
+    },
+    {
+     "order": 3,
+     "questionId": "q-3-1-n12",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s6",
+     "difficulty": "hard",
+     "skill": "تطبيق"
+    },
+    {
+     "order": 4,
+     "questionId": "q-3-1-x01",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
+    },
+    {
+     "order": 5,
+     "questionId": "q-3-1-x02",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
+    },
+    {
+     "order": 6,
+     "questionId": "q-3-1-x05",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 3-1-s7",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 5,
-   "questionCount": 2,
-   "totalMarks": 2,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -1249,15 +1474,51 @@
      "sectionId": "3-1-s7",
      "difficulty": "hard",
      "skill": "تحليل"
+    },
+    {
+     "order": 3,
+     "questionId": "q-3-1-x01",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
+    },
+    {
+     "order": 4,
+     "questionId": "q-3-1-x02",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
+    },
+    {
+     "order": 5,
+     "questionId": "q-3-1-x05",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
+    },
+    {
+     "order": 6,
+     "questionId": "q-u01-l03-p01-01",
+     "marks": 1,
+     "lessonId": "3-1",
+     "sectionId": "3-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 4-1-s1",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 14,
-   "questionCount": 7,
-   "totalMarks": 7,
+   "durationMinutes": 16,
+   "questionCount": 8,
+   "totalMarks": 8,
    "questions": [
     {
      "order": 1,
@@ -1306,6 +1567,15 @@
     },
     {
      "order": 6,
+     "questionId": "q-4-1-n13",
+     "marks": 1,
+     "lessonId": "4-1",
+     "sectionId": "4-1-s1",
+     "difficulty": "easy",
+     "skill": "فهم"
+    },
+    {
+     "order": 7,
      "questionId": "q-4-1-x03",
      "marks": 1,
      "lessonId": "4-1",
@@ -1314,7 +1584,7 @@
      "skill": "فهم"
     },
     {
-     "order": 7,
+     "order": 8,
      "questionId": "q-4-1-x05",
      "marks": 1,
      "lessonId": "4-1",
@@ -1327,9 +1597,9 @@
   {
    "title": "اختبار سريع — قسم 4-1-s2",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 12,
-   "questionCount": 6,
-   "totalMarks": 6,
+   "durationMinutes": 14,
+   "questionCount": 7,
+   "totalMarks": 7,
    "questions": [
     {
      "order": 1,
@@ -1384,15 +1654,24 @@
      "sectionId": "4-1-s2",
      "difficulty": "medium",
      "skill": "فهم"
+    },
+    {
+     "order": 7,
+     "questionId": "q-4-1-n14",
+     "marks": 1,
+     "lessonId": "4-1",
+     "sectionId": "4-1-s2",
+     "difficulty": "hard",
+     "skill": "تحليل"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 4-1-s3",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 12,
-   "questionCount": 6,
-   "totalMarks": 6,
+   "durationMinutes": 14,
+   "questionCount": 7,
+   "totalMarks": 7,
    "questions": [
     {
      "order": 1,
@@ -1441,6 +1720,15 @@
     },
     {
      "order": 6,
+     "questionId": "q-4-1-n15",
+     "marks": 1,
+     "lessonId": "4-1",
+     "sectionId": "4-1-s3",
+     "difficulty": "medium",
+     "skill": "تحليل"
+    },
+    {
+     "order": 7,
      "questionId": "q-4-1-x16",
      "marks": 1,
      "lessonId": "4-1",
@@ -1453,9 +1741,9 @@
   {
    "title": "اختبار سريع — قسم 4-1-s4",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 10,
-   "questionCount": 5,
-   "totalMarks": 5,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -1501,15 +1789,24 @@
      "sectionId": "4-1-s4",
      "difficulty": "hard",
      "skill": "تطبيق"
+    },
+    {
+     "order": 6,
+     "questionId": "q-4-1-x01",
+     "marks": 1,
+     "lessonId": "4-1",
+     "sectionId": "4-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 4-1-s5",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 12,
-   "questionCount": 6,
-   "totalMarks": 6,
+   "durationMinutes": 14,
+   "questionCount": 7,
+   "totalMarks": 7,
    "questions": [
     {
      "order": 1,
@@ -1522,6 +1819,15 @@
     },
     {
      "order": 2,
+     "questionId": "q-4-1-n16",
+     "marks": 1,
+     "lessonId": "4-1",
+     "sectionId": "4-1-s5",
+     "difficulty": "easy",
+     "skill": "تطبيق"
+    },
+    {
+     "order": 3,
      "questionId": "q-4-1-x26",
      "marks": 1,
      "lessonId": "4-1",
@@ -1530,7 +1836,7 @@
      "skill": "تطبيق"
     },
     {
-     "order": 3,
+     "order": 4,
      "questionId": "q-4-1-x27",
      "marks": 1,
      "lessonId": "4-1",
@@ -1539,7 +1845,7 @@
      "skill": "تطبيق"
     },
     {
-     "order": 4,
+     "order": 5,
      "questionId": "q-4-1-x28",
      "marks": 1,
      "lessonId": "4-1",
@@ -1548,7 +1854,7 @@
      "skill": "تحليل"
     },
     {
-     "order": 5,
+     "order": 6,
      "questionId": "q-u01-l04-p05-01",
      "marks": 1,
      "lessonId": "4-1",
@@ -1557,7 +1863,7 @@
      "skill": "تحليل"
     },
     {
-     "order": 6,
+     "order": 7,
      "questionId": "q-u01-l04-p05-02",
      "marks": 1,
      "lessonId": "4-1",
@@ -1570,9 +1876,9 @@
   {
    "title": "اختبار سريع — قسم 5-1-s1",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 10,
-   "questionCount": 5,
-   "totalMarks": 5,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -1618,15 +1924,24 @@
      "sectionId": "5-1-s1",
      "difficulty": "easy",
      "skill": "تذكر"
+    },
+    {
+     "order": 6,
+     "questionId": "q-5-1-x06",
+     "marks": 1,
+     "lessonId": "5-1",
+     "sectionId": "5-1-s2",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 5-1-s2",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 14,
-   "questionCount": 7,
-   "totalMarks": 7,
+   "durationMinutes": 16,
+   "questionCount": 8,
+   "totalMarks": 8,
    "questions": [
     {
      "order": 1,
@@ -1657,6 +1972,15 @@
     },
     {
      "order": 4,
+     "questionId": "q-5-1-n17",
+     "marks": 1,
+     "lessonId": "5-1",
+     "sectionId": "5-1-s2",
+     "difficulty": "easy",
+     "skill": "فهم"
+    },
+    {
+     "order": 5,
      "questionId": "q-5-1-x07",
      "marks": 1,
      "lessonId": "5-1",
@@ -1665,7 +1989,7 @@
      "skill": "فهم"
     },
     {
-     "order": 5,
+     "order": 6,
      "questionId": "q-5-1-x08",
      "marks": 1,
      "lessonId": "5-1",
@@ -1674,7 +1998,7 @@
      "skill": "فهم"
     },
     {
-     "order": 6,
+     "order": 7,
      "questionId": "q-5-1-x09",
      "marks": 1,
      "lessonId": "5-1",
@@ -1683,7 +2007,7 @@
      "skill": "فهم"
     },
     {
-     "order": 7,
+     "order": 8,
      "questionId": "q-5-1-x10",
      "marks": 1,
      "lessonId": "5-1",
@@ -1777,9 +2101,9 @@
   {
    "title": "اختبار سريع — قسم 5-1-s4",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 8,
-   "questionCount": 4,
-   "totalMarks": 4,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -1810,21 +2134,39 @@
     },
     {
      "order": 4,
+     "questionId": "q-5-1-n20",
+     "marks": 1,
+     "lessonId": "5-1",
+     "sectionId": "5-1-s4",
+     "difficulty": "medium",
+     "skill": "تطبيق"
+    },
+    {
+     "order": 5,
      "questionId": "q-u01-l05-p04-02",
      "marks": 1,
      "lessonId": "5-1",
      "sectionId": "5-1-s4",
      "difficulty": "hard",
      "skill": "تطبيق"
+    },
+    {
+     "order": 6,
+     "questionId": "q-5-1-x01",
+     "marks": 1,
+     "lessonId": "5-1",
+     "sectionId": "5-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 5-1-s5",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 12,
-   "questionCount": 6,
-   "totalMarks": 6,
+   "durationMinutes": 14,
+   "questionCount": 7,
+   "totalMarks": 7,
    "questions": [
     {
      "order": 1,
@@ -1837,6 +2179,15 @@
     },
     {
      "order": 2,
+     "questionId": "q-5-1-n19",
+     "marks": 1,
+     "lessonId": "5-1",
+     "sectionId": "5-1-s5",
+     "difficulty": "medium",
+     "skill": "تحليل"
+    },
+    {
+     "order": 3,
      "questionId": "q-5-1-x26",
      "marks": 1,
      "lessonId": "5-1",
@@ -1845,7 +2196,7 @@
      "skill": "تطبيق"
     },
     {
-     "order": 3,
+     "order": 4,
      "questionId": "q-5-1-x27",
      "marks": 1,
      "lessonId": "5-1",
@@ -1854,7 +2205,7 @@
      "skill": "تطبيق"
     },
     {
-     "order": 4,
+     "order": 5,
      "questionId": "q-u01-l05-p05-01",
      "marks": 1,
      "lessonId": "5-1",
@@ -1863,7 +2214,7 @@
      "skill": "تحليل"
     },
     {
-     "order": 5,
+     "order": 6,
      "questionId": "q-u01-l05-p05-02",
      "marks": 1,
      "lessonId": "5-1",
@@ -1872,7 +2223,7 @@
      "skill": "تحليل"
     },
     {
-     "order": 6,
+     "order": 7,
      "questionId": "q-u01-l05-p05-03",
      "marks": 1,
      "lessonId": "5-1",
@@ -1936,6 +2287,15 @@
     },
     {
      "order": 6,
+     "questionId": "q-6-1-n21",
+     "marks": 1,
+     "lessonId": "6-1",
+     "sectionId": "6-1-s1",
+     "difficulty": "easy",
+     "skill": "فهم"
+    },
+    {
+     "order": 7,
      "questionId": "q-6-1-x03",
      "marks": 1,
      "lessonId": "6-1",
@@ -1944,17 +2304,8 @@
      "skill": "فهم"
     },
     {
-     "order": 7,
-     "questionId": "q-6-1-x04",
-     "marks": 1,
-     "lessonId": "6-1",
-     "sectionId": "6-1-s1",
-     "difficulty": "medium",
-     "skill": "فهم"
-    },
-    {
      "order": 8,
-     "questionId": "q-6-1-x06",
+     "questionId": "q-6-1-x04",
      "marks": 1,
      "lessonId": "6-1",
      "sectionId": "6-1-s1",
@@ -1966,9 +2317,9 @@
   {
    "title": "اختبار سريع — قسم 6-1-s2",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 14,
-   "questionCount": 7,
-   "totalMarks": 7,
+   "durationMinutes": 16,
+   "questionCount": 8,
+   "totalMarks": 8,
    "questions": [
     {
      "order": 1,
@@ -2026,6 +2377,15 @@
     },
     {
      "order": 7,
+     "questionId": "q-6-1-n22",
+     "marks": 1,
+     "lessonId": "6-1",
+     "sectionId": "6-1-s2",
+     "difficulty": "medium",
+     "skill": "تحليل"
+    },
+    {
+     "order": 8,
      "questionId": "q-6-1-x12",
      "marks": 1,
      "lessonId": "6-1",
@@ -2038,9 +2398,9 @@
   {
    "title": "اختبار سريع — قسم 6-1-s3",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 10,
-   "questionCount": 5,
-   "totalMarks": 5,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -2086,15 +2446,24 @@
      "sectionId": "6-1-s3",
      "difficulty": "hard",
      "skill": "تطبيق"
+    },
+    {
+     "order": 6,
+     "questionId": "q-6-1-x01",
+     "marks": 1,
+     "lessonId": "6-1",
+     "sectionId": "6-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 6-1-s4",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 10,
-   "questionCount": 5,
-   "totalMarks": 5,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -2140,15 +2509,24 @@
      "sectionId": "6-1-s4",
      "difficulty": "medium",
      "skill": "تطبيق"
+    },
+    {
+     "order": 6,
+     "questionId": "q-6-1-n23",
+     "marks": 1,
+     "lessonId": "6-1",
+     "sectionId": "6-1-s4",
+     "difficulty": "medium",
+     "skill": "تحليل"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 6-1-s5",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 10,
-   "questionCount": 5,
-   "totalMarks": 5,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -2161,6 +2539,15 @@
     },
     {
      "order": 2,
+     "questionId": "q-6-1-n24",
+     "marks": 1,
+     "lessonId": "6-1",
+     "sectionId": "6-1-s5",
+     "difficulty": "medium",
+     "skill": "تطبيق"
+    },
+    {
+     "order": 3,
      "questionId": "q-6-1-x27",
      "marks": 1,
      "lessonId": "6-1",
@@ -2169,7 +2556,7 @@
      "skill": "تطبيق"
     },
     {
-     "order": 3,
+     "order": 4,
      "questionId": "q-6-1-x28",
      "marks": 1,
      "lessonId": "6-1",
@@ -2178,7 +2565,7 @@
      "skill": "تحليل"
     },
     {
-     "order": 4,
+     "order": 5,
      "questionId": "q-u01-l06-p05-01",
      "marks": 1,
      "lessonId": "6-1",
@@ -2187,7 +2574,7 @@
      "skill": "تحليل"
     },
     {
-     "order": 5,
+     "order": 6,
      "questionId": "q-u01-l06-p05-02",
      "marks": 1,
      "lessonId": "6-1",
@@ -2200,9 +2587,9 @@
   {
    "title": "اختبار سريع — قسم 7-1-s1",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 8,
-   "questionCount": 4,
-   "totalMarks": 4,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -2239,15 +2626,33 @@
      "sectionId": "7-1-s1",
      "difficulty": "easy",
      "skill": "تذكر"
+    },
+    {
+     "order": 5,
+     "questionId": "q-7-1-n25",
+     "marks": 1,
+     "lessonId": "7-1",
+     "sectionId": "7-1-s1",
+     "difficulty": "easy",
+     "skill": "فهم"
+    },
+    {
+     "order": 6,
+     "questionId": "q-u01-l07-p02-01",
+     "marks": 1,
+     "lessonId": "7-1",
+     "sectionId": "7-1-s2",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 7-1-s2",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 8,
-   "questionCount": 4,
-   "totalMarks": 4,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -2284,15 +2689,33 @@
      "sectionId": "7-1-s2",
      "difficulty": "medium",
      "skill": "فهم"
+    },
+    {
+     "order": 5,
+     "questionId": "q-7-1-x01",
+     "marks": 1,
+     "lessonId": "7-1",
+     "sectionId": "7-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
+    },
+    {
+     "order": 6,
+     "questionId": "q-7-1-x02",
+     "marks": 1,
+     "lessonId": "7-1",
+     "sectionId": "7-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 7-1-s3",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 10,
-   "questionCount": 5,
-   "totalMarks": 5,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -2332,6 +2755,15 @@
     },
     {
      "order": 5,
+     "questionId": "q-7-1-n26",
+     "marks": 1,
+     "lessonId": "7-1",
+     "sectionId": "7-1-s3",
+     "difficulty": "medium",
+     "skill": "تحليل"
+    },
+    {
+     "order": 6,
      "questionId": "q-7-1-x11",
      "marks": 1,
      "lessonId": "7-1",
@@ -2344,9 +2776,9 @@
   {
    "title": "اختبار سريع — قسم 7-1-s4",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 8,
-   "questionCount": 4,
-   "totalMarks": 4,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -2368,6 +2800,15 @@
     },
     {
      "order": 3,
+     "questionId": "q-7-1-n28",
+     "marks": 1,
+     "lessonId": "7-1",
+     "sectionId": "7-1-s4",
+     "difficulty": "easy",
+     "skill": "تحليل"
+    },
+    {
+     "order": 4,
      "questionId": "q-7-1-x14",
      "marks": 1,
      "lessonId": "7-1",
@@ -2376,13 +2817,22 @@
      "skill": "فهم"
     },
     {
-     "order": 4,
+     "order": 5,
      "questionId": "q-7-1-x15",
      "marks": 1,
      "lessonId": "7-1",
      "sectionId": "7-1-s4",
      "difficulty": "medium",
      "skill": "فهم"
+    },
+    {
+     "order": 6,
+     "questionId": "q-7-1-x01",
+     "marks": 1,
+     "lessonId": "7-1",
+     "sectionId": "7-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
@@ -2449,16 +2899,16 @@
     },
     {
      "order": 7,
-     "questionId": "q-7-1-x21",
+     "questionId": "q-7-1-n27",
      "marks": 1,
      "lessonId": "7-1",
      "sectionId": "7-1-s5",
-     "difficulty": "hard",
-     "skill": "تطبيق"
+     "difficulty": "medium",
+     "skill": "تحليل"
     },
     {
      "order": 8,
-     "questionId": "q-u01-l07-p05-03",
+     "questionId": "q-7-1-x21",
      "marks": 1,
      "lessonId": "7-1",
      "sectionId": "7-1-s5",
@@ -2470,9 +2920,9 @@
   {
    "title": "اختبار سريع — قسم 7-1-s6",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 10,
-   "questionCount": 5,
-   "totalMarks": 5,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -2518,15 +2968,24 @@
      "sectionId": "7-1-s6",
      "difficulty": "hard",
      "skill": "تحليل"
+    },
+    {
+     "order": 6,
+     "questionId": "q-7-1-x01",
+     "marks": 1,
+     "lessonId": "7-1",
+     "sectionId": "7-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 8-1-s1",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 10,
-   "questionCount": 5,
-   "totalMarks": 5,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -2572,15 +3031,24 @@
      "sectionId": "8-1-s1",
      "difficulty": "easy",
      "skill": "تذكر"
+    },
+    {
+     "order": 6,
+     "questionId": "q-8-1-n29",
+     "marks": 1,
+     "lessonId": "8-1",
+     "sectionId": "8-1-s1",
+     "difficulty": "easy",
+     "skill": "فهم"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 8-1-s2",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 10,
-   "questionCount": 5,
-   "totalMarks": 5,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -2626,15 +3094,24 @@
      "sectionId": "8-1-s2",
      "difficulty": "medium",
      "skill": "فهم"
+    },
+    {
+     "order": 6,
+     "questionId": "q-8-1-x01",
+     "marks": 1,
+     "lessonId": "8-1",
+     "sectionId": "8-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 8-1-s3",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 8,
-   "questionCount": 4,
-   "totalMarks": 4,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -2665,21 +3142,39 @@
     },
     {
      "order": 4,
+     "questionId": "q-8-1-n31",
+     "marks": 1,
+     "lessonId": "8-1",
+     "sectionId": "8-1-s3",
+     "difficulty": "medium",
+     "skill": "تحليل"
+    },
+    {
+     "order": 5,
      "questionId": "q-8-1-x12",
      "marks": 1,
      "lessonId": "8-1",
      "sectionId": "8-1-s3",
      "difficulty": "hard",
      "skill": "تطبيق"
+    },
+    {
+     "order": 6,
+     "questionId": "q-8-1-x01",
+     "marks": 1,
+     "lessonId": "8-1",
+     "sectionId": "8-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 8-1-s4",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 12,
-   "questionCount": 6,
-   "totalMarks": 6,
+   "durationMinutes": 14,
+   "questionCount": 7,
+   "totalMarks": 7,
    "questions": [
     {
      "order": 1,
@@ -2728,6 +3223,15 @@
     },
     {
      "order": 6,
+     "questionId": "q-8-1-n30",
+     "marks": 1,
+     "lessonId": "8-1",
+     "sectionId": "8-1-s4",
+     "difficulty": "medium",
+     "skill": "تحليل"
+    },
+    {
+     "order": 7,
      "questionId": "q-8-1-x17",
      "marks": 1,
      "lessonId": "8-1",
@@ -2740,12 +3244,21 @@
   {
    "title": "اختبار سريع — قسم 8-1-s5",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 10,
-   "questionCount": 5,
-   "totalMarks": 5,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
+     "questionId": "q-8-1-n32",
+     "marks": 1,
+     "lessonId": "8-1",
+     "sectionId": "8-1-s5",
+     "difficulty": "easy",
+     "skill": "تطبيق"
+    },
+    {
+     "order": 2,
      "questionId": "q-8-1-x21",
      "marks": 1,
      "lessonId": "8-1",
@@ -2754,7 +3267,7 @@
      "skill": "فهم"
     },
     {
-     "order": 2,
+     "order": 3,
      "questionId": "q-8-1-x22",
      "marks": 1,
      "lessonId": "8-1",
@@ -2763,7 +3276,7 @@
      "skill": "فهم"
     },
     {
-     "order": 3,
+     "order": 4,
      "questionId": "q-8-1-x23",
      "marks": 1,
      "lessonId": "8-1",
@@ -2772,7 +3285,7 @@
      "skill": "فهم"
     },
     {
-     "order": 4,
+     "order": 5,
      "questionId": "q-u01-l08-p05-01",
      "marks": 1,
      "lessonId": "8-1",
@@ -2781,7 +3294,7 @@
      "skill": "تطبيق"
     },
     {
-     "order": 5,
+     "order": 6,
      "questionId": "q-u01-l08-p05-02",
      "marks": 1,
      "lessonId": "8-1",
@@ -2794,9 +3307,9 @@
   {
    "title": "اختبار سريع — قسم 8-1-s6",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 10,
-   "questionCount": 5,
-   "totalMarks": 5,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -2842,15 +3355,24 @@
      "sectionId": "8-1-s6",
      "difficulty": "hard",
      "skill": "تحليل"
+    },
+    {
+     "order": 6,
+     "questionId": "q-8-1-x01",
+     "marks": 1,
+     "lessonId": "8-1",
+     "sectionId": "8-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   },
   {
    "title": "اختبار سريع — قسم 9-1-s1",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 14,
-   "questionCount": 7,
-   "totalMarks": 7,
+   "durationMinutes": 16,
+   "questionCount": 8,
+   "totalMarks": 8,
    "questions": [
     {
      "order": 1,
@@ -2890,6 +3412,15 @@
     },
     {
      "order": 5,
+     "questionId": "q-9-1-n33",
+     "marks": 1,
+     "lessonId": "9-1",
+     "sectionId": "9-1-s1",
+     "difficulty": "easy",
+     "skill": "فهم"
+    },
+    {
+     "order": 6,
      "questionId": "q-9-1-x03",
      "marks": 1,
      "lessonId": "9-1",
@@ -2898,7 +3429,7 @@
      "skill": "فهم"
     },
     {
-     "order": 6,
+     "order": 7,
      "questionId": "q-9-1-x04",
      "marks": 1,
      "lessonId": "9-1",
@@ -2907,7 +3438,7 @@
      "skill": "فهم"
     },
     {
-     "order": 7,
+     "order": 8,
      "questionId": "q-9-1-x05",
      "marks": 1,
      "lessonId": "9-1",
@@ -2920,9 +3451,9 @@
   {
    "title": "اختبار سريع — قسم 9-1-s2",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 14,
-   "questionCount": 7,
-   "totalMarks": 7,
+   "durationMinutes": 16,
+   "questionCount": 8,
+   "totalMarks": 8,
    "questions": [
     {
      "order": 1,
@@ -2980,6 +3511,15 @@
     },
     {
      "order": 7,
+     "questionId": "q-9-1-n34",
+     "marks": 1,
+     "lessonId": "9-1",
+     "sectionId": "9-1-s2",
+     "difficulty": "medium",
+     "skill": "تحليل"
+    },
+    {
+     "order": 8,
      "questionId": "q-9-1-x10",
      "marks": 1,
      "lessonId": "9-1",
@@ -2992,9 +3532,9 @@
   {
    "title": "اختبار سريع — قسم 9-1-s3",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 14,
-   "questionCount": 7,
-   "totalMarks": 7,
+   "durationMinutes": 16,
+   "questionCount": 8,
+   "totalMarks": 8,
    "questions": [
     {
      "order": 1,
@@ -3025,6 +3565,15 @@
     },
     {
      "order": 4,
+     "questionId": "q-9-1-n36",
+     "marks": 1,
+     "lessonId": "9-1",
+     "sectionId": "9-1-s3",
+     "difficulty": "easy",
+     "skill": "تطبيق"
+    },
+    {
+     "order": 5,
      "questionId": "q-9-1-x16",
      "marks": 1,
      "lessonId": "9-1",
@@ -3033,7 +3582,7 @@
      "skill": "فهم"
     },
     {
-     "order": 5,
+     "order": 6,
      "questionId": "q-9-1-x17",
      "marks": 1,
      "lessonId": "9-1",
@@ -3042,7 +3591,7 @@
      "skill": "فهم"
     },
     {
-     "order": 6,
+     "order": 7,
      "questionId": "q-9-1-x19",
      "marks": 1,
      "lessonId": "9-1",
@@ -3051,7 +3600,7 @@
      "skill": "فهم"
     },
     {
-     "order": 7,
+     "order": 8,
      "questionId": "q-9-1-x18",
      "marks": 1,
      "lessonId": "9-1",
@@ -3064,9 +3613,9 @@
   {
    "title": "اختبار سريع — قسم 9-1-s4",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 10,
-   "questionCount": 5,
-   "totalMarks": 5,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -3106,6 +3655,15 @@
     },
     {
      "order": 5,
+     "questionId": "q-9-1-n35",
+     "marks": 1,
+     "lessonId": "9-1",
+     "sectionId": "9-1-s4",
+     "difficulty": "medium",
+     "skill": "تحليل"
+    },
+    {
+     "order": 6,
      "questionId": "q-u01-l09-p04-02",
      "marks": 1,
      "lessonId": "9-1",
@@ -3118,9 +3676,9 @@
   {
    "title": "اختبار سريع — قسم 9-1-s5",
    "description": "اختبار قصير بعد القسم، تصحيح فوري وتغذية راجعة.",
-   "durationMinutes": 8,
-   "questionCount": 4,
-   "totalMarks": 4,
+   "durationMinutes": 12,
+   "questionCount": 6,
+   "totalMarks": 6,
    "questions": [
     {
      "order": 1,
@@ -3157,6 +3715,24 @@
      "sectionId": "9-1-s5",
      "difficulty": "hard",
      "skill": "تحليل"
+    },
+    {
+     "order": 5,
+     "questionId": "q-9-1-x01",
+     "marks": 1,
+     "lessonId": "9-1",
+     "sectionId": "9-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
+    },
+    {
+     "order": 6,
+     "questionId": "q-9-1-x02",
+     "marks": 1,
+     "lessonId": "9-1",
+     "sectionId": "9-1-s1",
+     "difficulty": "easy",
+     "skill": "تذكر"
     }
    ]
   }
@@ -4639,6 +5215,15 @@
    },
    {
     "order": 13,
+    "questionId": "q-1-1-n04",
+    "marks": 1,
+    "lessonId": "1-1",
+    "sectionId": "1-1-s2",
+    "difficulty": "medium",
+    "skill": "تطبيق"
+   },
+   {
+    "order": 14,
     "questionId": "q-1-1-x04",
     "marks": 1,
     "lessonId": "1-1",
@@ -4647,7 +5232,7 @@
     "skill": "تطبيق"
    },
    {
-    "order": 14,
+    "order": 15,
     "questionId": "q-1-1-x07",
     "marks": 1,
     "lessonId": "1-1",
@@ -4656,7 +5241,7 @@
     "skill": "تطبيق"
    },
    {
-    "order": 15,
+    "order": 16,
     "questionId": "q-u01-l01-p02-02",
     "marks": 1,
     "lessonId": "1-1",
@@ -4665,7 +5250,7 @@
     "skill": "تطبيق"
    },
    {
-    "order": 16,
+    "order": 17,
     "questionId": "q-1-1-x24",
     "marks": 1,
     "lessonId": "1-1",
@@ -4674,7 +5259,7 @@
     "skill": "تحليل"
    },
    {
-    "order": 17,
+    "order": 18,
     "questionId": "q-u01-l01-p03-01",
     "marks": 1,
     "lessonId": "1-1",
@@ -4683,7 +5268,7 @@
     "skill": "تحليل"
    },
    {
-    "order": 18,
+    "order": 19,
     "questionId": "q-u01-l01-p03-02",
     "marks": 1,
     "lessonId": "1-1",
@@ -4692,7 +5277,16 @@
     "skill": "تحليل"
    },
    {
-    "order": 19,
+    "order": 20,
+    "questionId": "q-1-1-n03",
+    "marks": 1,
+    "lessonId": "1-1",
+    "sectionId": "1-1-s3",
+    "difficulty": "hard",
+    "skill": "تحليل"
+   },
+   {
+    "order": 21,
     "questionId": "q-1-1-x01",
     "marks": 1,
     "lessonId": "1-1",
@@ -4701,7 +5295,7 @@
     "skill": "تذكر"
    },
    {
-    "order": 20,
+    "order": 22,
     "questionId": "q-1-1-x02",
     "marks": 1,
     "lessonId": "1-1",
@@ -4710,7 +5304,7 @@
     "skill": "تذكر"
    },
    {
-    "order": 21,
+    "order": 23,
     "questionId": "q-1-1-x05",
     "marks": 1,
     "lessonId": "1-1",
@@ -4719,7 +5313,7 @@
     "skill": "تذكر"
    },
    {
-    "order": 22,
+    "order": 24,
     "questionId": "q-u01-l01-p01-01",
     "marks": 1,
     "lessonId": "1-1",
@@ -4728,7 +5322,7 @@
     "skill": "تذكر"
    },
    {
-    "order": 23,
+    "order": 25,
     "questionId": "q-1-1-x10",
     "marks": 1,
     "lessonId": "1-1",
@@ -4737,7 +5331,7 @@
     "skill": "تذكر"
    },
    {
-    "order": 24,
+    "order": 26,
     "questionId": "q-1-1-x11",
     "marks": 1,
     "lessonId": "1-1",
@@ -4746,7 +5340,7 @@
     "skill": "تذكر"
    },
    {
-    "order": 25,
+    "order": 27,
     "questionId": "q-1-1-x16",
     "marks": 1,
     "lessonId": "1-1",
@@ -4755,7 +5349,7 @@
     "skill": "تذكر"
    },
    {
-    "order": 26,
+    "order": 28,
     "questionId": "q-1-1-x18",
     "marks": 1,
     "lessonId": "1-1",
@@ -4764,7 +5358,7 @@
     "skill": "تذكر"
    },
    {
-    "order": 27,
+    "order": 29,
     "questionId": "q-1-1-x21",
     "marks": 1,
     "lessonId": "1-1",
@@ -4773,7 +5367,7 @@
     "skill": "تذكر"
    },
    {
-    "order": 28,
+    "order": 30,
     "questionId": "q-1-1-x25",
     "marks": 1,
     "lessonId": "1-1",
@@ -4782,7 +5376,7 @@
     "skill": "فهم"
    },
    {
-    "order": 29,
+    "order": 31,
     "questionId": "q-1-1-x26",
     "marks": 1,
     "lessonId": "1-1",
@@ -4791,7 +5385,7 @@
     "skill": "فهم"
    },
    {
-    "order": 30,
+    "order": 32,
     "questionId": "q-1-1-x27",
     "marks": 1,
     "lessonId": "1-1",
@@ -4800,7 +5394,25 @@
     "skill": "فهم"
    },
    {
-    "order": 31,
+    "order": 33,
+    "questionId": "q-1-1-n01",
+    "marks": 1,
+    "lessonId": "1-1",
+    "sectionId": "1-1-s1",
+    "difficulty": "easy",
+    "skill": "فهم"
+   },
+   {
+    "order": 34,
+    "questionId": "q-1-1-n02",
+    "marks": 1,
+    "lessonId": "1-1",
+    "sectionId": "1-1-s2",
+    "difficulty": "easy",
+    "skill": "تحليل"
+   },
+   {
+    "order": 35,
     "questionId": "q-10-1-x03",
     "marks": 1,
     "lessonId": "10-1",
@@ -4809,7 +5421,7 @@
     "skill": "فهم"
    },
    {
-    "order": 32,
+    "order": 36,
     "questionId": "q-10-1-x07",
     "marks": 1,
     "lessonId": "10-1",
@@ -4818,7 +5430,7 @@
     "skill": "فهم"
    },
    {
-    "order": 33,
+    "order": 37,
     "questionId": "q-10-1-x08",
     "marks": 1,
     "lessonId": "10-1",
@@ -4827,7 +5439,7 @@
     "skill": "فهم"
    },
    {
-    "order": 34,
+    "order": 38,
     "questionId": "q-10-1-x10",
     "marks": 1,
     "lessonId": "10-1",
@@ -4836,7 +5448,7 @@
     "skill": "فهم"
    },
    {
-    "order": 35,
+    "order": 39,
     "questionId": "q-10-1-x13",
     "marks": 1,
     "lessonId": "10-1",
@@ -4845,49 +5457,13 @@
     "skill": "فهم"
    },
    {
-    "order": 36,
+    "order": 40,
     "questionId": "q-10-1-x14",
     "marks": 1,
     "lessonId": "10-1",
     "sectionId": "10-1-s3",
     "difficulty": "medium",
     "skill": "فهم"
-   },
-   {
-    "order": 37,
-    "questionId": "q-10-1-x17",
-    "marks": 1,
-    "lessonId": "10-1",
-    "sectionId": "10-1-s4",
-    "difficulty": "medium",
-    "skill": "فهم"
-   },
-   {
-    "order": 38,
-    "questionId": "q-10-1-x20",
-    "marks": 1,
-    "lessonId": "10-1",
-    "sectionId": "10-1-s5",
-    "difficulty": "medium",
-    "skill": "فهم"
-   },
-   {
-    "order": 39,
-    "questionId": "q-10-1-x21",
-    "marks": 1,
-    "lessonId": "10-1",
-    "sectionId": "10-1-s5",
-    "difficulty": "medium",
-    "skill": "فهم"
-   },
-   {
-    "order": 40,
-    "questionId": "q-10-1-x22",
-    "marks": 1,
-    "lessonId": "10-1",
-    "sectionId": "10-1-s5",
-    "difficulty": "medium",
-    "skill": "تطبيق"
    }
   ],
   "revealAnswersAfterSubmit": true
