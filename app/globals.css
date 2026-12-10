@@ -154,9 +154,44 @@ input[type="range"].scrubber::-moz-range-thumb {
   width: var(--board-fw);
   height: var(--board-fh);
 }
+.board-text-band {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
 @media (max-width: 640px) {
+  /* A phone gets a taller board, one written line stacked above the figure, and
+     no absolute placement for the text, so lines can never collide. */
+  .board-stage {
+    aspect-ratio: 5 / 4;
+  }
+  .board-text-band {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    max-height: 42%;
+    overflow: hidden;
+    padding: 8px 3% 0;
+  }
+  .board-text-band .board-text {
+    position: static !important;
+    transform: none !important;
+    max-width: 100% !important;
+    text-align: center;
+  }
+  .board-text-band .board-text:not(:last-child) {
+    display: none;
+  }
+  .board-figure {
+    top: 45% !important;
+    height: 50% !important;
+  }
   .board-text {
     font-size: calc(var(--board-fs) * 1.7);
+  }
+  .board-flow-label {
+    font-size: calc(var(--board-fs) * 1.2);
   }
   .board-label {
     font-size: calc(var(--board-label-fs) * 1.8);

@@ -282,8 +282,8 @@ export function composeBoardTimeline(timeline: WhiteboardTimeline): WhiteboardTi
     if (figureSvg && listLabels.length >= 2) {
       // A numbered-list SVG is drawn as the flow it describes: boxes, labels, arrows.
       const labels = listLabels.slice(0, 3);
-      const boxHeight = 92;
-      const gap = 36;
+      const boxHeight = 104;
+      const gap = 34;
       const total = labels.length * boxHeight + (labels.length - 1) * gap;
       let y = Math.round((BOARD_HEIGHT - total) / 2 + 20);
       labels.forEach((label, index) => {

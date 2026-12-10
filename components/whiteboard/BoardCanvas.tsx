@@ -65,6 +65,7 @@ export function BoardCanvas({ state, boardStyle = "paper", className, zoomDurati
       >
         <svg
           viewBox={`0 0 ${BOARD_WIDTH} ${BOARD_HEIGHT}`}
+          preserveAspectRatio="none"
           className="pointer-events-none absolute inset-0 size-full"
           aria-hidden="true"
         >
@@ -82,10 +83,23 @@ export function BoardCanvas({ state, boardStyle = "paper", className, zoomDurati
 
         <div className="absolute inset-0">
           {visible
-            .filter((element) => element.kind !== "shape" && element.kind !== "arrow" && element.kind !== "highlight")
+            .filter(
+              (element) =>
+                element.kind !== "shape" &&
+                element.kind !== "arrow" &&
+                element.kind !== "highlight" &&
+                !(element.kind === "text" && !element.id.startsWith("flow-")),
+            )
             .map((element) => (
               <ElementNode key={element.id} element={element} onZoom={setZoomed} />
             ))}
+          <div className="board-text-band">
+            {visible
+              .filter((element) => element.kind === "text" && !element.id.startsWith("flow-"))
+              .map((element) => (
+                <ElementNode key={element.id} element={element} onZoom={setZoomed} />
+              ))}
+          </div>
         </div>
       </div>
 
@@ -224,7 +238,7 @@ function TextNode({ element }: { element: RenderedText }) {
   const visibleText = element.text.slice(0, Math.max(0, Math.ceil(element.text.length * element.progress)));
   return (
     <div
-      className="board-text absolute whitespace-pre-wrap leading-snug"
+      className={`board-text absolute whitespace-pre-wrap leading-snug${element.id.startsWith("flow-") ? " board-flow-label" : ""}`}
       style={{
         left: pctX(element.x),
         top: pctY(element.y),
