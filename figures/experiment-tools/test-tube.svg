@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="360" viewBox="0 0 160 360" role="img" aria-label="أنبوبة اختبار">
+  <rect width="160" height="360" fill="#ffffff"/>
+  <path d="M60 30 v240 a20 20 0 0 0 40 0 V30" fill="none" stroke="#1E40AF" stroke-width="4"/>
+  <path d="M62 180 v90 a18 18 0 0 0 36 0 v-90 z" fill="#93c5fd" opacity="0.55"/>
+  <line x1="60" y1="30" x2="100" y2="30" stroke="#1E40AF" stroke-width="4"/>
+  <text x="80" y="340" font-family="Cairo, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">أنبوبة اختبار</text>
+</svg>

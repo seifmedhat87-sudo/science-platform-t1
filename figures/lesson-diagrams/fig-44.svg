@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="الطيف الكهرومغناطيسي.">
+<rect width="560" height="380" fill="#ffffff"/>
+<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الطيف الكهرومغناطيسي.</text>
+<rect x="70" y="150" width="66" height="70" rx="4" fill="#7c3aed" opacity="0.75"/>
+<text x="103.0" y="240" direction="rtl" font-family="Cairo, sans-serif" font-size="11" fill="#0f172a" text-anchor="middle">جاما</text>
+<rect x="140" y="150" width="66" height="70" rx="4" fill="#4f46e5" opacity="0.75"/>
+<text x="173.0" y="240" direction="rtl" font-family="Cairo, sans-serif" font-size="11" fill="#0f172a" text-anchor="middle">سينية</text>
+<rect x="210" y="150" width="66" height="70" rx="4" fill="#0ea5e9" opacity="0.75"/>
+<text x="243.0" y="240" direction="rtl" font-family="Cairo, sans-serif" font-size="11" fill="#0f172a" text-anchor="middle">فوق</text>
+<text x="243.0" y="256" direction="rtl" font-family="Cairo, sans-serif" font-size="11" fill="#0f172a" text-anchor="middle">بنفسجية</text>
+<rect x="280" y="150" width="66" height="70" rx="4" fill="#22c55e" opacity="0.75"/>
+<text x="313.0" y="240" direction="rtl" font-family="Cairo, sans-serif" font-size="11" fill="#0f172a" text-anchor="middle">مرئي</text>
+<rect x="350" y="150" width="66" height="70" rx="4" fill="#eab308" opacity="0.75"/>
+<text x="383.0" y="240" direction="rtl" font-family="Cairo, sans-serif" font-size="11" fill="#0f172a" text-anchor="middle">تحت حمراء</text>
+<rect x="420" y="150" width="66" height="70" rx="4" fill="#f97316" opacity="0.75"/>
+<text x="453.0" y="240" direction="rtl" font-family="Cairo, sans-serif" font-size="11" fill="#0f172a" text-anchor="middle">راديوية</text>
+<text x="280" y="110" direction="rtl" font-family="Cairo, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">الطيف الكهرومغناطيسي</text>
+</svg>

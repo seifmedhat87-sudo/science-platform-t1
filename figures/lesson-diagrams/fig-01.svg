@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="دائرة نسبية تقارن الغلاف المائي باليابس على سطح الأرض: الماء 70% من سطح الكوكب واليابس 30%.">
+<rect width="560" height="380" fill="#ffffff"/>
+<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">دائرة نسبية تقارن الغلاف المائي باليابس على سطح الأرض:</text>
+<text x="536" y="40" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">الماء 70% من سطح الكوكب واليابس 30%.</text>
+<path d="M280.0,114.0 A108,108 0 1 1 177.3,255.4 L222.9,240.5 A60,60 0 1 0 280.0,162.0 Z" fill="#1E40AF" opacity="0.75"/>
+<text x="388.40827724624296" y="304.76322380719137" direction="rtl" font-family="Cairo, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">ماء 70٪</text>
+<path d="M177.3,255.4 A108,108 0 0 1 280.0,114.0 L280.0,162.0 A60,60 0 0 0 222.9,240.5 Z" fill="#F59E0B" opacity="0.75"/>
+<text x="171.59172275375704" y="147.23677619280863" direction="rtl" font-family="Cairo, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">يابس 30٪</text>
+</svg>

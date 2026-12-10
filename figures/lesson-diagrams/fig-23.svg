@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="يقل ضغط بخار السائل بقل إضافة مادة ذائبة: الضغط الجوي، نقي/مذاب.">
+<rect width="560" height="380" fill="#ffffff"/>
+<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">يقل ضغط بخار السائل بقل إضافة مادة ذائبة: الضغط الجوي،</text>
+<text x="536" y="40" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">نقي/مذاب.</text>
+<line x1="110" y1="290" x2="500" y2="290" stroke="#0f172a" stroke-width="2"/>
+<line x1="110" y1="290" x2="110" y2="96" stroke="#0f172a" stroke-width="2"/>
+<text x="104" y="88" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="start">ضغط البخار</text>
+<text x="540" y="312" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="start">درجة الحرارة</text>
+<path d="M120 132 C 220 146, 250 238, 492 270" fill="none" stroke="#1E40AF" stroke-width="3"/>
+<path d="M120 162 C 226 176, 258 252, 492 282" fill="none" stroke="#F59E0B" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="280" y="348" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">المذيب النقي والمحلول</text>
+</svg>

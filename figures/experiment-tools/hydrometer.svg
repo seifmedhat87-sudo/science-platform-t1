@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="420" viewBox="0 0 260 420" role="img" aria-label="الهيدروميتر داخل أنبوبة اختبار">
+  <rect width="260" height="420" fill="#ffffff"/>
+  <rect x="80" y="40" width="100" height="320" rx="48" fill="#93c5fd" opacity="0.35" stroke="#1E40AF" stroke-width="3"/>
+  <rect x="122" y="60" width="16" height="240" rx="8" fill="#ffffff" stroke="#1E40AF" stroke-width="2"/>
+  <circle cx="130" cy="310" r="22" fill="#F59E0B"/>
+  <g stroke="#1E40AF" stroke-width="1.5">
+    <line x1="138" y1="80" x2="150" y2="80"/><line x1="138" y1="110" x2="156" y2="110"/>
+    <line x1="138" y1="140" x2="150" y2="140"/><line x1="138" y1="170" x2="156" y2="170"/>
+    <line x1="138" y1="200" x2="150" y2="200"/>
+  </g>
+  <path d="M84 210 q46 14 92 0" fill="none" stroke="#1E40AF" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="130" y="395" font-family="Cairo, sans-serif" font-size="15" fill="#0f172a" text-anchor="middle">الهيدروميتر في أنبوبة الاختبار</text>
+</svg>

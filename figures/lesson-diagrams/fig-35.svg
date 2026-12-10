@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="سمكة الأفعى.">
+<rect width="560" height="380" fill="#ffffff"/>
+<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">سمكة الأفعى.</text>
+<path d="M120 210 q60 -90 170 -80 q80 8 120 60 q30 40 -10 60 q-60 26 -160 20 q-90 -6 -120 -60 z" fill="#1E40AF" opacity="0.12" stroke="#1E40AF" stroke-width="2.5"/>
+<circle cx="410" cy="185" r="6" fill="#0f172a"/>
+<path d="M300 150 l40 -40 l10 44 z" fill="#F59E0B" opacity="0.6"/>
+<path d="M300 230 l40 40 l10 -44 z" fill="#F59E0B" opacity="0.6"/>
+<text x="280" y="300" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">سمكة الأفعى</text>
+<text x="280" y="322" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="middle">أعماق المحيطات</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="نسيم البحر: النهار، الهواء الساخن، الأرض دافئة، البحر بارد، نسيم البحر.">
+<rect width="560" height="380" fill="#ffffff"/>
+<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">نسيم البحر: النهار، الهواء الساخن، الأرض دافئة، البحر</text>
+<text x="536" y="40" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">بارد، نسيم البحر.</text>
+<line x1="308" y1="153" x2="339" y2="207" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 4"/>
+<line x1="311" y1="255" x2="249" y2="255" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 4"/>
+<line x1="221" y1="207" x2="252" y2="153" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="280" cy="105" r="52" fill="#ffffff" stroke="#1E40AF" stroke-width="2"/>
+<text x="280.0" y="109.0" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">هواء بارد من البحر</text>
+<circle cx="367" cy="255" r="52" fill="#ffffff" stroke="#1E40AF" stroke-width="2"/>
+<text x="366.6025403784439" y="259.0" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">هواء ساخن يرتفع</text>
+<circle cx="193" cy="255" r="52" fill="#ffffff" stroke="#1E40AF" stroke-width="2"/>
+<text x="193.39745962155615" y="259.0" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">نسيم البحر</text>
+</svg>

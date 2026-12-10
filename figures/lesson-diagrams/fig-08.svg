@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="380" viewBox="0 0 560 380" role="img" aria-label="«أيوني الكلور والصوديوم في الماء» — أيون الصوديوم موجب محاط بالشحنة السالبة (الأكسجين) وأيون الكلوريد سالب محاط بالشحنة الموجبة (الهيدروجين).">
+<rect width="560" height="380" fill="#ffffff"/>
+<text x="536" y="22" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">«أيوني الكلور والصوديوم في الماء» — أيون الصوديوم موجب</text>
+<text x="536" y="40" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">محاط بالشحنة السالبة (الأكسجين) وأيون الكلوريد سالب محاط</text>
+<text x="536" y="58" direction="rtl" font-family="Cairo, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">بالشحنة الموجبة (الهيدروجين).</text>
+<circle cx="200" cy="190" r="54" fill="#F59E0B" opacity="0.25" stroke="#F59E0B" stroke-width="3"/>
+<text x="200" y="198" direction="ltr" font-family="Cairo, sans-serif" font-size="20" fill="#b45309" text-anchor="middle">Na⁺</text>
+<circle cx="380" cy="190" r="54" fill="#1E40AF" opacity="0.18" stroke="#1E40AF" stroke-width="3"/>
+<text x="380" y="198" direction="ltr" font-family="Cairo, sans-serif" font-size="20" fill="#1E40AF" text-anchor="middle">Cl⁻</text>
+<text x="200" y="280" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">محاط بالأكسجين السالب</text>
+<text x="380" y="280" direction="rtl" font-family="Cairo, sans-serif" font-size="12" fill="#0f172a" text-anchor="middle">محاط بالهيدروجين الموجب</text>
+</svg>
