@@ -11,8 +11,6 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { SAMPLE_EXPERIMENT, SAMPLE_EXPERIMENT_ID } from "@/lib/content";
 import { loadContent } from "@/lib/content/load";
 
-export const dynamic = "force-dynamic";
-
 export default function ExperimentsPage() {
   const content = loadContent();
   const stated = content.experiments.filter((experiment) => experiment.safetyLevelStated);

@@ -10,7 +10,12 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { SAMPLE_NOT_CONTENT_TIMELINE, SAMPLE_VIDEO_ID } from "@/lib/content";
 import { findTimelineIn, loadContent } from "@/lib/content/load";
 
-export const dynamic = "force-dynamic";
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  const content = loadContent();
+  return [...content.timelines.map((timeline) => ({ videoId: timeline.videoId })), { videoId: SAMPLE_VIDEO_ID }];
+}
 
 export const metadata: Metadata = {
   title: "لوحة الشرح",

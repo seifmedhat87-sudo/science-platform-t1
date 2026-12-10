@@ -10,8 +10,6 @@ import { Progress } from "@/components/ui/progress";
 import { SAMPLE_LESSON, SAMPLE_QUESTION } from "@/lib/content";
 import { extractWeakPoints, recommendReview } from "@/lib/learning/progress";
 
-export const dynamic = "force-dynamic";
-
 export default function ReviewPage() {
   const sampleAnswers = [{ questionId: SAMPLE_QUESTION.id, value: 2 }];
   const sampleWeak = extractWeakPoints(sampleAnswers, [SAMPLE_QUESTION]);

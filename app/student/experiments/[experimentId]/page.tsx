@@ -14,7 +14,12 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { SAMPLE_EXPERIMENT, SAMPLE_EXPERIMENT_ID } from "@/lib/content";
 import { findExperimentIn, findTimelineIn, loadContent } from "@/lib/content/load";
 
-export const dynamic = "force-dynamic";
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  const content = loadContent();
+  return [...content.experiments.map((experiment) => ({ experimentId: experiment.id })), { experimentId: SAMPLE_EXPERIMENT_ID }];
+}
 
 export const metadata: Metadata = {
   title: "تجربة",

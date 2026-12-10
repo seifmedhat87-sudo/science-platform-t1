@@ -41,6 +41,15 @@ import type {
 } from "@/lib/experiments/types";
 import type { BoardStyle, TimelineEvent, WhiteboardTimeline } from "@/lib/whiteboard/types";
 
+/** Prefix for public asset URLs when the site is built under a base path (static export). */
+const ASSET_BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+function publicAsset(pathOrUrl: string, folder: string): string {
+  const raw = pathOrUrl.startsWith("/") ? pathOrUrl : `/${folder}/${pathOrUrl.replace(/^\.?\//, "")}`;
+  return ASSET_BASE && !raw.startsWith(ASSET_BASE) ? `${ASSET_BASE}${raw}` : raw;
+}
+
+
 /* ---------- primitives ---------- */
 
 export function asRecord(value: unknown): Record<string, unknown> | null {
@@ -714,7 +723,7 @@ export function adaptAudioManifest(raw: unknown): {
         lessonId,
         sectionId,
         fileName,
-        url: url.startsWith("/") ? url : `/audio/${url}`,
+        url: publicAsset(url, "audio"),
         durationSeconds: asNumber(row.durationSeconds),
         engine: asString(row.engine),
         voice: asString(row.voice),
@@ -999,7 +1008,7 @@ export function adaptTimelines(raw: unknown, fileBase?: string): WhiteboardTimel
       sectionId: asString(row.sectionId),
       title: asString(row.title),
       estimatedDuration: Math.max(asNumber(row.estimatedDuration), lastEnd),
-      audioFile: asString(row.audioFile) || null,
+      audioFile: row.audioFile ? publicAsset(asString(row.audioFile), "audio") : null,
       learningGoal: asString(row.learningGoal),
       boardStyle: style,
       boardColors: colors,
@@ -1053,7 +1062,7 @@ export function adaptFigures(raw: unknown): Figure[] {
         description: asString(row.description),
         needsTeacherReview: Boolean(reviewReason) || asBoolean(flag, false),
         reviewReason,
-        svg: svg ? (svg.startsWith("/") ? svg : `/figures/${svg.replace(/^\.?\//, "")}`) : null,
+        svg: svg ? publicAsset(svg, "figures") : null,
         note: asString(row.note) || null,
       };
     })

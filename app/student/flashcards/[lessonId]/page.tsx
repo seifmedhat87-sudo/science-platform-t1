@@ -10,7 +10,12 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { SAMPLE_LESSON, SAMPLE_QUESTION } from "@/lib/content";
 import { findLessonIn, loadContent } from "@/lib/content/load";
 
-export const dynamic = "force-dynamic";
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  const content = loadContent();
+  return content.lessons.map((lesson) => ({ lessonId: lesson.id }));
+}
 
 export const metadata: Metadata = {
   title: "بطاقات المراجعة",

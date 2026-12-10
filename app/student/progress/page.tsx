@@ -13,8 +13,6 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@
 import { loadContent } from "@/lib/content/load";
 import { calculateProgress } from "@/lib/learning/progress";
 
-export const dynamic = "force-dynamic";
-
 const demoSeries = [
   { label: "أسبوع 1", percent: 0 },
   { label: "أسبوع 2", percent: 0 },

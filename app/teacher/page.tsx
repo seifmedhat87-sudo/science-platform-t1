@@ -10,8 +10,6 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { loadContent } from "@/lib/content/load";
 
-export const dynamic = "force-dynamic";
-
 export default function TeacherHomePage() {
   const content = loadContent();
   const pendingReview = content.experiments.filter((experiment) => experiment.status !== "published").length;

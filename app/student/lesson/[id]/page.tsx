@@ -16,7 +16,12 @@ import {
   sectionsForLesson,
 } from "@/lib/content/load";
 
-export const dynamic = "force-dynamic";
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  const content = loadContent();
+  return content.lessons.map((lesson) => ({ id: lesson.id }));
+}
 
 export const metadata: Metadata = {
   title: "الدرس",

@@ -75,7 +75,7 @@ export function QuizRunner({ exam, questions, studentId = "demo-student-1" }: Qu
       maxScore: result.maxScore,
       percent: result.percent,
     });
-    router.push(`/student/results/${id}`);
+    router.push(`/student/results?attempt=${encodeURIComponent(id)}`);
   }, [answers, exam, questions, router, saveAttempt, startedAt, studentId, submitting]);
 
   React.useEffect(() => {

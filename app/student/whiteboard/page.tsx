@@ -8,8 +8,6 @@ import { EmptyState } from "@/components/shared/EmptyState";
 import { formatClock } from "@/lib/utils";
 import { loadContent } from "@/lib/content/load";
 
-export const dynamic = "force-dynamic";
-
 export const metadata: Metadata = { title: "لوحات الشرح" };
 
 export default async function WhiteboardIndexPage() {

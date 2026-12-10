@@ -26,8 +26,6 @@ import { SAMPLE_EXPERIMENT_ID, SAMPLE_EXAM_ID, SAMPLE_VIDEO_ID } from "@/lib/con
 import { loadContent } from "@/lib/content/load";
 import { calculateProgress } from "@/lib/learning/progress";
 
-export const dynamic = "force-dynamic";
-
 export default function StudentHomePage() {
   const content = loadContent();
   const progress = calculateProgress(

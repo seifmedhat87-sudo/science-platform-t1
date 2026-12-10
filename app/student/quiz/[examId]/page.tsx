@@ -10,7 +10,12 @@ import { Button } from "@/components/ui/button";
 import { SAMPLE_EXAM, SAMPLE_EXAM_ID, SAMPLE_QUESTION } from "@/lib/content";
 import { findExamIn, loadContent, questionsForExam } from "@/lib/content/load";
 
-export const dynamic = "force-dynamic";
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  const content = loadContent();
+  return [...content.exams.map((exam) => ({ examId: exam.id })), { examId: SAMPLE_EXAM_ID }];
+}
 
 export const metadata: Metadata = {
   title: "اختبار",

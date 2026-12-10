@@ -8,7 +8,12 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { EmptyState } from "@/components/shared/EmptyState";
 import { findUnitIn, loadContent, sectionsForLesson, examsForLesson } from "@/lib/content/load";
 
-export const dynamic = "force-dynamic";
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  const content = loadContent();
+  return content.units.map((unit) => ({ unitId: unit.id }));
+}
 
 export const metadata: Metadata = { title: "الوحدة" };
 

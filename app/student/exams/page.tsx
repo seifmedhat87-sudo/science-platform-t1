@@ -7,8 +7,6 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { EmptyState } from "@/components/shared/EmptyState";
 import { loadContent } from "@/lib/content/load";
 
-export const dynamic = "force-dynamic";
-
 export const metadata: Metadata = { title: "الاختبارات" };
 
 const GROUPS: { key: string; title: string }[] = [

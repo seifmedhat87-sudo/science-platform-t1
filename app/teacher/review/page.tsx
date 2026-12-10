@@ -7,8 +7,6 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { loadContent } from "@/lib/content/load";
 
-export const dynamic = "force-dynamic";
-
 export const metadata: Metadata = { title: "قائمة المراجعة" };
 
 const DERIVED = "يحتاج مراجعة المعلم";

@@ -20,8 +20,6 @@ import { Separator } from "@/components/ui/separator";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { loadContent } from "@/lib/content/load";
 
-export const dynamic = "force-dynamic";
-
 const migrations = [
   "0001_extensions_and_types.sql",
   "0002_profiles_and_classes.sql",

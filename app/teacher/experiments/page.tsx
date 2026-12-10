@@ -12,8 +12,6 @@ import { SAMPLE_EXPERIMENT } from "@/lib/content";
 import { getExperimentReadiness } from "@/lib/experiments/validation";
 import { loadContent } from "@/lib/content/load";
 
-export const dynamic = "force-dynamic";
-
 export default function TeacherExperimentsPage() {
   const content = loadContent();
   const samplePending = getExperimentReadiness(SAMPLE_EXPERIMENT);
