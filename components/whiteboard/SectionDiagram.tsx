@@ -1,18 +1,20 @@
 import * as React from "react";
-import { BookOpen, ImageOff } from "lucide-react";
+import { BookOpen } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import type { WhiteboardTimeline } from "@/lib/whiteboard/types";
 import { cn } from "@/lib/utils";
 
-interface TextLine {
+interface Line {
   text: string;
   percent: number | null;
 }
 
-/** Pulls the lines the board already writes, in order, and any percentage in them. */
-function boardLines(timeline: WhiteboardTimeline): TextLine[] {
-  const lines: TextLine[] = [];
+const PALETTE = ["#0F766E", "#14B8A6", "#F59E0B", "#E11D48", "#6366F1"];
+
+/** Lines the board itself writes, with any percentage they state. */
+function boardLines(timeline: WhiteboardTimeline): Line[] {
+  const lines: Line[] = [];
   for (const event of timeline.timeline) {
     if (event.type !== "write_text") continue;
     const text = event.text.trim();
@@ -24,46 +26,50 @@ function boardLines(timeline: WhiteboardTimeline): TextLine[] {
   return lines;
 }
 
-function PercentBars({ lines }: { lines: TextLine[] }) {
-  const rows = lines.filter((line) => line.percent !== null).slice(0, 5);
-  const max = Math.max(100, ...rows.map((row) => row.percent as number));
-
-  return (
-    <div className="space-y-2.5">
-      {rows.map((row, index) => {
-        const width = Math.max(6, ((row.percent as number) / max) * 100);
-        return (
-          <div key={`${row.text}-${index}`} className="space-y-1">
-            <p className="truncate text-[11px] font-semibold leading-tight">{row.text}</p>
-            <div className="h-3 w-full overflow-hidden rounded-full bg-muted">
-              <div
-                className="h-full rounded-full bg-primary/80"
-                style={{ width: `${width}%` }}
-                aria-hidden
-              />
-            </div>
-          </div>
-        );
-      })}
-    </div>
-  );
+function shorten(text: string, max = 34): string {
+  return text.length > max ? `${text.slice(0, max - 1)}…` : text;
 }
 
-function ConceptMap({ lines }: { lines: TextLine[] }) {
-  const rows = lines.slice(0, 4);
+/** Proportional bar for the percentages the section states, plus its key lines. */
+function GeneratedDiagram({ lines }: { lines: Line[] }) {
+  const percents = lines.filter((line) => line.percent !== null);
+  const rest = lines.filter((line) => line.percent === null);
+  const rows = [...percents, ...rest].slice(0, 5);
+  const max = Math.max(1, ...percents.map((line) => line.percent as number));
+
+  if (rows.length === 0) {
+    return <p className="text-[11px] text-muted-foreground">لا توجد بنود لهذا القسم بعد.</p>;
+  }
+
   return (
-    <ol className="space-y-1.5">
-      {rows.map((row, index) => (
-        <li key={`${row.text}-${index}`} className="relative">
-          <div className="rounded-lg border border-primary/25 bg-primary/5 px-2.5 py-1.5 text-[11px] font-semibold leading-snug">
-            {row.text}
-          </div>
-          {index < rows.length - 1 ? (
-            <span className="mx-auto block h-2.5 w-px bg-primary/30" aria-hidden />
-          ) : null}
-        </li>
-      ))}
-    </ol>
+    <ul className="space-y-2">
+      {rows.map((row, index) => {
+        const color = PALETTE[index % PALETTE.length];
+        const width = row.percent === null ? 0 : Math.max(8, ((row.percent as number) / max) * 100);
+        return (
+          <li key={`${row.text}-${index}`} className="space-y-1">
+            <div className="flex items-baseline justify-between gap-2">
+              <span className="flex min-w-0 items-center gap-1.5">
+                <span className="size-1.5 shrink-0 rounded-full" style={{ backgroundColor: color }} />
+                <span className="truncate text-[11px] font-semibold leading-tight" title={row.text}>
+                  {shorten(row.text, 44)}
+                </span>
+              </span>
+              {row.percent !== null ? (
+                <span className="num shrink-0 text-[10px] font-bold" style={{ color }}>
+                  {row.percent}%
+                </span>
+              ) : null}
+            </div>
+            {row.percent !== null ? (
+              <div className="h-2.5 w-full overflow-hidden rounded-full bg-muted">
+                <div className="h-full rounded-full" style={{ width: `${width}%`, backgroundColor: color }} />
+              </div>
+            ) : null}
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 
@@ -75,27 +81,23 @@ interface SectionDiagramProps {
 /**
  * The drawing panel beside the board.
  *
- * It shows the section's printed figure when the package has one. Sections
- * without a drawing get a diagram built only from lines the board already
- * writes, so nothing new is stated.
+ * Shows the section's printed figure when the package carries one. Otherwise it
+ * draws a diagram from the lines the board already writes (their stated
+ * percentages and key statements), so nothing new is said.
  */
 export function SectionDiagram({ timeline, className }: SectionDiagramProps) {
   const figure = timeline.figure ?? null;
   const lines = React.useMemo(() => boardLines(timeline), [timeline]);
-  const withPercent = lines.filter((line) => line.percent !== null);
 
   return (
     <aside
-      className={cn(
-        "flex min-h-0 flex-col gap-2 rounded-xl border bg-card/70 p-2.5",
-        className,
-      )}
+      className={cn("flex min-h-0 flex-col gap-2 rounded-xl border bg-card/70 p-2.5", className)}
       aria-label="رسمة القسم"
     >
       <div className="flex items-center justify-between gap-2">
         <p className="flex items-center gap-1.5 text-[11px] font-bold text-muted-foreground">
           <BookOpen className="size-3.5" />
-          رسمة القسم
+          {figure ? "رسمة القسم من الكتاب" : "رسمة القسم"}
         </p>
         {figure?.page ? (
           <Badge variant="outline" className="num text-[10px]">
@@ -115,15 +117,8 @@ export function SectionDiagram({ timeline, className }: SectionDiagramProps) {
             loading="lazy"
           />
         </div>
-      ) : withPercent.length >= 2 ? (
-        <PercentBars lines={lines} />
-      ) : lines.length > 0 ? (
-        <ConceptMap lines={lines} />
       ) : (
-        <p className="flex items-center gap-1.5 text-[11px] text-muted-foreground">
-          <ImageOff className="size-3.5" />
-          لا توجد رسمة لهذا القسم بعد.
-        </p>
+        <GeneratedDiagram lines={lines} />
       )}
 
       {figure?.caption ? (
