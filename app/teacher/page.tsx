@@ -30,7 +30,7 @@ export default function TeacherHomePage() {
       <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h1 className="text-xl font-extrabold sm:text-2xl">نظرة عامة للمعلّم</h1>
-          <p className="mt-1 text-sm text-muted-foreground">حالة المحتوى والفصول قبل بداية الوحدة الأولى.</p>
+          <p className="mt-1 text-sm text-muted-foreground">حالة المحتوى وملفات الوحدة الأولى.</p>
         </div>
         <Button asChild>
           <Link href="/teacher/experiments">

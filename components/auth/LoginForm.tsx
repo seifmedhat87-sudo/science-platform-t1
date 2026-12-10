@@ -101,7 +101,7 @@ export function LoginForm() {
         </div>
 
         <p className="relative text-[11px] text-primary-foreground/60">
-          نسخة ما قبل المحتوى — لا توجد دروس أو أسئلة حتى يصل كتاب المصدر.
+          الوحدة الأولى جاهزة: ١٠ دروس · ٥٣ قسمًا · ٣٠٠ سؤال · ٥٤ شكلًا · ٥٣ ملف صوت.
         </p>
       </section>
 
@@ -113,7 +113,7 @@ export function LoginForm() {
             </span>
             <div>
               <p className="text-sm font-extrabold">منصة العلوم</p>
-              <p className="text-[11px] text-muted-foreground">نسخة ما قبل المحتوى</p>
+              <p className="text-[11px] text-muted-foreground">الوحدة الأولى</p>
             </div>
           </div>
 

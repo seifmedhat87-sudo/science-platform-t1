@@ -78,10 +78,10 @@ export function AppShell({ role, children }: AppShellProps) {
             <div className="rounded-lg bg-muted/60 p-2.5">
               <p className="text-[11px] font-semibold">حالة المحتوى</p>
               <p className="mt-0.5 text-[11px] leading-relaxed text-muted-foreground">
-                الوحدة الأولى بانتظار كتاب المصدر. المنصة تعرض حالة فارغة واضحة.
+                الوحدة الأولى مدمجة: ١٠ دروس · ٥٣ قسمًا · ٣٠٠ سؤال · ٥٤ شكلًا · ٥٣ ملف صوت.
               </p>
             </div>
-            <p className="num mt-2 px-1 text-[10px] text-muted-foreground">v0.1.0 — pre-content</p>
+            <p className="num mt-2 px-1 text-[10px] text-muted-foreground">v0.1.0</p>
           </div>
         </aside>
 
@@ -116,7 +116,7 @@ export function AppShell({ role, children }: AppShellProps) {
           <main className="flex-1 p-3 sm:p-5 lg:p-6">{children}</main>
 
           <footer className="flex flex-wrap items-center justify-between gap-2 border-t px-4 py-3 text-[11px] text-muted-foreground">
-            <span>منصة العلوم — نسخة ما قبل المحتوى. لا يوجد محتوى علمي في هذه النسخة.</span>
+            <span>منصة العلوم — الوحدة الأولى: النظام البيئي المائي.</span>
             <span className="num">Next.js · RTL · v0.1.0</span>
           </footer>
         </div>
@@ -174,7 +174,7 @@ function Brand({ compact = false }: { compact?: boolean }) {
       </span>
       <span className="min-w-0">
         <span className="block truncate text-sm font-extrabold">منصة العلوم</span>
-        <span className="block truncate text-[10px] text-muted-foreground">نسخة ما قبل المحتوى</span>
+        <span className="block truncate text-[10px] text-muted-foreground">الوحدة الأولى</span>
       </span>
     </Link>
   );
