@@ -47,6 +47,14 @@ interface BoardCanvasProps {
 export function BoardCanvas({ state, boardStyle = "paper", className, zoomDuration = 0.6, label }: BoardCanvasProps) {
   const visible = state.elements.filter((element) => element.progress > 0);
   const [zoomed, setZoomed] = React.useState<RenderedImage | null>(null);
+  const [compact, setCompact] = React.useState(false);
+  React.useEffect(() => {
+    const mq = window.matchMedia("(max-width: 640px)");
+    const sync = () => setCompact(mq.matches);
+    sync();
+    mq.addEventListener("change", sync);
+    return () => mq.removeEventListener("change", sync);
+  }, []);
 
   return (
     <div
@@ -97,7 +105,7 @@ export function BoardCanvas({ state, boardStyle = "paper", className, zoomDurati
             {visible
               .filter((element) => element.kind === "text" && !element.id.startsWith("flow-"))
               .map((element) => (
-                <ElementNode key={element.id} element={element} onZoom={setZoomed} />
+                <ElementNode key={element.id} element={element} onZoom={setZoomed} compact={compact} />
               ))}
           </div>
         </div>
@@ -211,10 +219,18 @@ function HighlightNode({ element }: { element: RenderedHighlight }) {
   );
 }
 
-function ElementNode({ element, onZoom }: { element: BoardElement; onZoom?: (element: RenderedImage) => void }) {
+function ElementNode({
+  element,
+  onZoom,
+  compact,
+}: {
+  element: BoardElement;
+  onZoom?: (element: RenderedImage) => void;
+  compact?: boolean;
+}) {
   switch (element.kind) {
     case "text":
-      return <TextNode element={element} />;
+      return <TextNode element={element} compact={compact} />;
     case "image":
       return <ImageNode element={element} onZoom={onZoom} />;
     case "table":
@@ -234,8 +250,19 @@ function ElementNode({ element, onZoom }: { element: BoardElement; onZoom?: (ele
   }
 }
 
-function TextNode({ element }: { element: RenderedText }) {
-  const visibleText = element.text.slice(0, Math.max(0, Math.ceil(element.text.length * element.progress)));
+/** Phone band: RTL line-clamp cuts mid-word without an ellipsis, so shorten in
+ * the string instead. Nothing here adds or rewrites content, it only trims. */
+const PHONE_MAX_CHARS = 86;
+function shortenForPhone(text: string) {
+  if (text.length <= PHONE_MAX_CHARS) return text;
+  const cut = text.slice(0, PHONE_MAX_CHARS);
+  const space = cut.lastIndexOf(" ");
+  return `${(space > 40 ? cut.slice(0, space) : cut).trimEnd()} …`;
+}
+
+function TextNode({ element, compact }: { element: RenderedText; compact?: boolean }) {
+  const fullText = compact && !element.id.startsWith("flow-") ? shortenForPhone(element.text) : element.text;
+  const visibleText = fullText.slice(0, Math.max(0, Math.ceil(fullText.length * element.progress)));
   return (
     <div
       className={`board-text absolute whitespace-pre-wrap leading-snug${element.id.startsWith("flow-") ? " board-flow-label" : ""}`}
