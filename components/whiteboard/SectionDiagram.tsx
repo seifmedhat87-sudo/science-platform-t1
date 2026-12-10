@@ -155,7 +155,7 @@ export function SectionDiagram({ timeline, className }: SectionDiagramProps) {
         <GeneratedDiagram lines={lines} />
       )}
 
-      {figure?.caption ? (
+      {figure?.svg && figure.caption ? (
         <p className="text-[11px] leading-relaxed text-muted-foreground">{figure.caption}</p>
       ) : null}
     </aside>
