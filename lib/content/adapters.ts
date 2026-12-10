@@ -1073,6 +1073,24 @@ export function attachSectionFigures(timelines: WhiteboardTimeline[], figures: F
   }
 }
 
+/** Gives each timeline its section's printed page, steps and diagram brief. */
+export function attachSectionDetails(timelines: WhiteboardTimeline[], sections: Section[]): void {
+  const byId = new Map(sections.map((section) => [section.id, section]));
+  for (const timeline of timelines) {
+    const section = byId.get(timeline.sectionId) ?? null;
+    timeline.section = section
+      ? {
+          pageRef: section.pageRef,
+          objective: section.objective,
+          steps: section.steps.map((step) => step.title).filter(Boolean),
+          diagramTitle: section.diagram?.title ?? "",
+          diagramDescription: section.diagram?.description ?? "",
+          diagramLabels: section.diagram?.labels ?? [],
+        }
+      : null;
+  }
+}
+
 /* ---------- figures, review cards ---------- */
 
 export function adaptFigures(raw: unknown): Figure[] {

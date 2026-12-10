@@ -235,6 +235,16 @@ export interface SectionFigureRef {
   needsTeacherReview: boolean;
 }
 
+/** The book's own drawing brief for the section, when the package has one. */
+export interface SectionDrawingRef {
+  pageRef: string | null;
+  objective: string;
+  steps: string[];
+  diagramTitle: string;
+  diagramDescription: string;
+  diagramLabels: string[];
+}
+
 export interface WhiteboardTimeline {
   videoId: string;
   lessonId: string;
@@ -252,6 +262,8 @@ export interface WhiteboardTimeline {
   direction?: "rtl" | "ltr";
   /** Filled by `attachSectionFigures` from `public/figures/figures.json`. */
   figure?: SectionFigureRef | null;
+  /** Filled by `attachSectionDetails` from the lesson package. */
+  section?: SectionDrawingRef | null;
   timeline: TimelineEvent[];
 }
 

@@ -1,6 +1,7 @@
 import * as React from "react";
 import { BookOpen } from "lucide-react";
 
+import { SectionDrawing, pickDrawingKind, type DrawingInput } from "@/components/whiteboard/SectionDrawing";
 import { Badge } from "@/components/ui/badge";
 import type { WhiteboardTimeline } from "@/lib/whiteboard/types";
 import { cn } from "@/lib/utils";
@@ -73,6 +74,36 @@ function GeneratedDiagram({ lines }: { lines: Line[] }) {
   );
 }
 
+function drawingInput(timeline: WhiteboardTimeline, lines: Line[]): DrawingInput {
+  const section = timeline.section ?? null;
+  const numbers = lines
+    .filter((line) => line.percent !== null)
+    .map((line) => ({ label: line.text, percent: line.percent as number }));
+  return {
+    title: section?.diagramTitle || timeline.title,
+    page: section?.pageRef ?? timeline.figure?.page ?? null,
+    description: section?.diagramDescription || "",
+    labels: (section?.diagramLabels?.length ? section.diagramLabels : lines.map((line) => line.text)).filter(Boolean),
+    steps: section?.steps ?? [],
+    numbers,
+  };
+}
+
+/**
+ * A drawing is only shown when its shape is backed by the section's own words:
+ * stated numbers, a named container, a named structure, a named animal, or a
+ * described process. Otherwise the panel keeps the key-points list.
+ */
+function hasConfidentDrawing(input: DrawingInput): boolean {
+  const kind = pickDrawingKind(input);
+  const hay = `${input.title} ${input.description} ${input.labels.join(" ")}`;
+  if (kind === "organism") return /سمكة|قرش|دلفين|سلمون|كلية|خياشيم/.test(hay);
+  if (kind === "vessel") return /كأس|دورق|إناء|أسطوانة|حوض|بحيرة|دورق/.test(hay);
+  if (kind === "particles") return /جزيء|ذرة|أيون|خلية|بلورة|غشاء/.test(hay);
+  if (kind === "compare") return input.labels.length >= 2;
+  return input.labels.length >= 2 || input.numbers.length >= 2;
+}
+
 interface SectionDiagramProps {
   timeline: WhiteboardTimeline;
   className?: string;
@@ -88,6 +119,7 @@ interface SectionDiagramProps {
 export function SectionDiagram({ timeline, className }: SectionDiagramProps) {
   const figure = timeline.figure ?? null;
   const lines = React.useMemo(() => boardLines(timeline), [timeline]);
+  const drawing = React.useMemo(() => drawingInput(timeline, lines), [timeline, lines]);
 
   return (
     <aside
@@ -97,7 +129,7 @@ export function SectionDiagram({ timeline, className }: SectionDiagramProps) {
       <div className="flex items-center justify-between gap-2">
         <p className="flex items-center gap-1.5 text-[11px] font-bold text-muted-foreground">
           <BookOpen className="size-3.5" />
-          {figure?.svg ? "رسمة القسم من الكتاب" : "نقاط القسم الأساسية"}
+          {figure?.svg ? "رسمة القسم من الكتاب" : "رسمة توضيحية للقسم"}
         </p>
         {figure?.svg && figure.page ? (
           <Badge variant="outline" className="num text-[10px]">
@@ -117,6 +149,8 @@ export function SectionDiagram({ timeline, className }: SectionDiagramProps) {
             loading="lazy"
           />
         </div>
+      ) : hasConfidentDrawing(drawing) ? (
+        <SectionDrawing input={drawing} />
       ) : (
         <GeneratedDiagram lines={lines} />
       )}
