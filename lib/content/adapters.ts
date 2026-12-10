@@ -1043,6 +1043,36 @@ export function enrichTimelines(timelines: WhiteboardTimeline[], questions: Ques
   }));
 }
 
+/**
+ * Puts the section's book figure on its whiteboard timeline.
+ *
+ * The drawing, caption and printed page all come from `figures.json`; nothing
+ * is redrawn or reworded here.
+ */
+export function attachSectionFigures(timelines: WhiteboardTimeline[], figures: Figure[]): void {
+  const bySection = new Map<string, Figure>();
+  for (const figure of figures) {
+    if (!figure.sectionId) continue;
+    const current = bySection.get(figure.sectionId);
+    // Prefer a figure that actually has a drawing.
+    if (!current || (!current.svg && figure.svg)) bySection.set(figure.sectionId, figure);
+  }
+  for (const timeline of timelines) {
+    const figure = bySection.get(timeline.sectionId) ?? null;
+    timeline.figure = figure
+      ? {
+          figureId: figure.figureId,
+          bookLabel: figure.bookLabel,
+          page: figure.page,
+          caption: figure.caption,
+          description: figure.description,
+          svg: figure.svg,
+          needsTeacherReview: figure.needsTeacherReview,
+        }
+      : null;
+  }
+}
+
 /* ---------- figures, review cards ---------- */
 
 export function adaptFigures(raw: unknown): Figure[] {

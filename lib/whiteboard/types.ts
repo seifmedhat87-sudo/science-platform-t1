@@ -224,6 +224,17 @@ export type TimelineEvent =
   | DrawTableEvent
   | RevealAnswerEvent;
 
+/** The book figure that illustrates this section, when the package has one. */
+export interface SectionFigureRef {
+  figureId: string;
+  bookLabel: string;
+  page: string | null;
+  caption: string;
+  description: string;
+  svg: string | null;
+  needsTeacherReview: boolean;
+}
+
 export interface WhiteboardTimeline {
   videoId: string;
   lessonId: string;
@@ -239,6 +250,8 @@ export interface WhiteboardTimeline {
   boardColors?: { background: string; penColor: string; accentColor: string; font: string };
   /** Board text direction. RTL by default for Arabic. */
   direction?: "rtl" | "ltr";
+  /** Filled by `attachSectionFigures` from `public/figures/figures.json`. */
+  figure?: SectionFigureRef | null;
   timeline: TimelineEvent[];
 }
 

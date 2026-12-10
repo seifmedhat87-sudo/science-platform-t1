@@ -13,6 +13,7 @@ import {
   adaptReviewCards,
   adaptTimelines,
   adaptUnits,
+  attachSectionFigures,
   enrichTimelines,
 } from "./adapters";
 import type {
@@ -185,6 +186,7 @@ export function loadContent(): ContentBundle {
 
   /* figures */
   const figures = adaptFigures(readJson(path.join(FIGURES_ROOT, "figures.json"), warnings));
+  attachSectionFigures(timelines, figures);
 
   /* review cards kept outside experiments.json */
   const reviewCards = adaptReviewCards(readJson(path.join(CONTENT_ROOT, "_review", "experiment-cards.json"), warnings));
