@@ -184,7 +184,10 @@ export function loadContent(): ContentBundle {
     const base = path.basename(file, ".json");
     timelineRows.push(...adaptTimelines(readJson(file, warnings), base === "index" ? undefined : base));
   }
-  const timelines = enrichTimelines(uniqueBy(timelineRows, (row) => row.videoId), examQuestions);
+  // The package ships two files per section: a short player cut and the full
+  // timeline with the richer event set. Keep the fuller one.
+  const richestFirst = [...timelineRows].sort((a, b) => b.timeline.length - a.timeline.length);
+  const timelines = enrichTimelines(uniqueBy(richestFirst, (row) => row.videoId), examQuestions);
 
   /* figures */
   const figures = adaptFigures(readJson(path.join(FIGURES_ROOT, "figures.json"), warnings));

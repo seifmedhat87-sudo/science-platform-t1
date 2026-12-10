@@ -1,5 +1,6 @@
 import { BOARD_HEIGHT, BOARD_WIDTH, type TimelineEvent, type WhiteboardTimeline } from "./types";
 
+
 /**
  * Board composer.
  *
@@ -256,14 +257,44 @@ export function composeBoardTimeline(timeline: WhiteboardTimeline): WhiteboardTi
   const lines = boardLines(timeline);
   // A timeline that already draws its own figure keeps that figure; the composer
   // only lays out its written lines. Sections with no drawing get one built here.
-  const hasOwnDrawing = timeline.timeline.some((event) => event.type === "draw_shape" || event.type === "draw_arrow");
+  const hasOwnDrawing = timeline.timeline.some((event) =>
+    ["draw_shape", "draw_arrow", "show_image", "draw_table", "compare", "label"].includes(event.type),
+  );
   const kind = hasOwnDrawing ? null : pickKind(timeline, lines);
 
   if (hasOwnDrawing) {
     const cursorOwn = { y: TEXT_TOP };
-    const events: TimelineEvent[] = timeline.timeline.map((event) =>
+    const figureSvg = timeline.figure?.svg ?? null;
+    const own = timeline.timeline.filter((event) => {
+      if (!figureSvg) return true;
+      // The section's printed figure replaces the crude script shapes.
+      return !["draw_shape", "draw_arrow", "label", "show_image", "show_result"].includes(event.type);
+    });
+    const events: TimelineEvent[] = own.map((event) =>
       event.type === "write_text" ? placeText(event as TextEvent, cursorOwn) : event,
     );
+    if (figureSvg) {
+      const firstShape = timeline.timeline.find((event) => event.type === "draw_shape" || event.type === "show_image");
+      const anchors = [firstShape ? firstShape.at : Math.max(6, Math.round(timeline.estimatedDuration * 0.12))];
+      for (const event of timeline.timeline) {
+        if (event.type === "erase" && event.at + 1 < timeline.estimatedDuration) anchors.push(event.at + 0.8);
+      }
+      for (const at of anchors.slice(0, 6)) {
+        events.push({
+          id: nextId("figure"),
+          type: "show_image",
+          at,
+          duration: 1.2,
+          src: figureSvg,
+          alt: timeline.figure?.bookLabel ?? timeline.title,
+          caption: `${timeline.figure?.bookLabel ?? ""}${timeline.figure?.page ? ` — ص${timeline.figure.page}` : ""}`.trim(),
+          x: 590,
+          y: 120,
+          width: 360,
+          height: 360,
+        } as TimelineEvent);
+      }
+    }
     // Keep at most two written lines visible; the timeline's own erase events still clear the board.
     const erases: TimelineEvent[] = [];
     const live: string[] = [];
