@@ -1,0 +1,170 @@
+{
+  "videoId": "u01_l09_p04_whiteboard",
+  "lessonId": "9-1",
+  "sectionId": "9-1-s4",
+  "title": "الهيكل العظمي والهيكل الغضروفي",
+  "estimatedDuration": 100,
+  "audioFile": "/audio/u01_l09_p04.mp3",
+  "learningGoal": "أن يقارن الطالب بين الأسماك العظمية والغضروفية من حيث التركيب والفائدة.",
+  "boardStyle": {
+    "background": "white",
+    "penColor": "#1E40AF",
+    "accentColor": "#F59E0B",
+    "font": "Cairo",
+    "rtl": true
+  },
+  "timeline": [
+    {
+      "time": 0,
+      "type": "write_text",
+      "text": "الهيكل العظمي والهيكل الغضروفي",
+      "position": {
+        "x": 80,
+        "y": 60
+      },
+      "duration": 4
+    },
+    {
+      "time": 4,
+      "type": "write_text",
+      "text": "ليست كل الأسماك عظامًا: القرش كله غضروف، وهذا يمنحه مرونة ووزنًا أخف.",
+      "position": {
+        "x": 80,
+        "y": 140
+      },
+      "duration": 6
+    },
+    {
+      "time": 10,
+      "type": "write_text",
+      "text": "الأسماك العظمية : الأسماك العظمية (bony fish أو Osteichthyes) مثل سمك البلطي وسمك البوري تتميز بامتلاك هيكل عظمي مصنوع من العظام، يوفر دعمًا قويًا لجسم السمكة وثباتًا…",
+      "position": {
+        "x": 80,
+        "y": 250
+      },
+      "duration": 6
+    },
+    {
+      "time": 16,
+      "type": "highlight",
+      "target": "الأسماك العظمية",
+      "color": "#F59E0B",
+      "duration": 2,
+      "text": "الأسماك العظمية"
+    },
+    {
+      "time": 18,
+      "type": "erase",
+      "text": "مسح لمساحة جديدة",
+      "duration": 2
+    },
+    {
+      "time": 20,
+      "type": "write_text",
+      "text": "الأسماك الغضروفية : الأسماك الغضروفية (cartilaginous fish أو Chondrichthyes) مثل أسماك القرش والراي تتميز بامتلاكها هيكلًا غضروفيًا بدلًا من الهيكل العظمي",
+      "position": {
+        "x": 80,
+        "y": 370
+      },
+      "duration": 6
+    },
+    {
+      "time": 26,
+      "type": "write_text",
+      "text": "فائدة الغضروف : الغضروف نسيج أكثر مرونة وأخف وزنًا مقارنة بالعظام، مما يمنح الأسماك الغضروفية مرونة تميزها عن الأسماك العظمية",
+      "position": {
+        "x": 80,
+        "y": 480
+      },
+      "duration": 6
+    },
+    {
+      "time": 32,
+      "type": "draw_table",
+      "text": "أمثلة مطبوعة: البلطي والبوري من الأسماك العظمية، والقرش والراي من الأسماك الغضروفية",
+      "duration": 7
+    },
+    {
+      "time": 39,
+      "type": "erase",
+      "text": "مسح",
+      "duration": 2
+    },
+    {
+      "time": 41,
+      "type": "show_image",
+      "text": "سمكة القرش",
+      "duration": 5
+    },
+    {
+      "time": 46,
+      "type": "show_question",
+      "questionId": "q-u01-l09-p04-01",
+      "text": "أي مما يأتي من الأسماك الغضروفية؟",
+      "duration": 8
+    },
+    {
+      "time": 54,
+      "type": "pause_for_thinking",
+      "text": "فكر قبل الإجابة",
+      "duration": 5
+    },
+    {
+      "time": 59,
+      "type": "reveal_answer",
+      "text": "القرش والراي",
+      "duration": 4
+    },
+    {
+      "time": 63,
+      "type": "show_question",
+      "questionId": "q-u01-l09-p04-02",
+      "text": "ما ميزة الهيكل الغضروفي عن العظمي؟",
+      "duration": 8
+    },
+    {
+      "time": 71,
+      "type": "pause_for_thinking",
+      "text": "فكر قبل الإجابة",
+      "duration": 5
+    },
+    {
+      "time": 76,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 78,
+      "type": "reveal_answer",
+      "text": "الغضروف أكثر مرونة وأخف وزنًا من العظام، فيمنح السمكة مرونة أكبر (ص58).",
+      "duration": 4
+    },
+    {
+      "time": 82,
+      "type": "compare",
+      "left": "خطأ شائع",
+      "right": "الصواب",
+      "text": "{'wrong': 'يصنف الطالب القرش ضمن الأسماك العظمية لأنه كبير وقوي', 'right': 'القرش من الأسماك الغضروفية، هيكله غضروفي أكثر مرونة وأخف وزنًا', 'why': 'لأن…",
+      "duration": 6
+    },
+    {
+      "time": 88,
+      "type": "show_result",
+      "text": "المقارنة بين Osteichthyes وChondrichthyes وأمثلتهما مطلب مطبوع في ص58.",
+      "duration": 6
+    },
+    {
+      "time": 94,
+      "type": "zoom",
+      "text": "تكبير الخلاصة على السبورة",
+      "duration": 3
+    },
+    {
+      "time": 97,
+      "type": "erase",
+      "text": "مسح السبورة",
+      "duration": 2
+    }
+  ]
+}

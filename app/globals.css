@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 97%;
+    --foreground: 197 28% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 197 28% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 197 28% 12%;
+    --primary: 174 64% 25%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 40 28% 92%;
+    --secondary-foreground: 197 25% 18%;
+    --muted: 40 22% 93%;
+    --muted-foreground: 200 10% 38%;
+    --accent: 32 92% 52%;
+    --accent-foreground: 28 60% 12%;
+    --destructive: 0 70% 46%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 52% 32%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 46%;
+    --warning-foreground: 30 60% 12%;
+    --border: 40 16% 86%;
+    --input: 40 16% 84%;
+    --ring: 174 64% 30%;
+    --board: 42 38% 96%;
+    --board-ink: 200 28% 14%;
+    --radius: 0.9rem;
+  }
+
+  .dark {
+    --background: 200 32% 7%;
+    --foreground: 40 25% 94%;
+    --card: 200 26% 10%;
+    --card-foreground: 40 25% 94%;
+    --popover: 200 26% 10%;
+    --popover-foreground: 40 25% 94%;
+    --primary: 172 52% 44%;
+    --primary-foreground: 200 40% 8%;
+    --secondary: 200 18% 16%;
+    --secondary-foreground: 40 25% 94%;
+    --muted: 200 16% 15%;
+    --muted-foreground: 200 10% 66%;
+    --accent: 32 88% 56%;
+    --accent-foreground: 28 60% 10%;
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 45% 44%;
+    --success-foreground: 200 40% 8%;
+    --warning: 38 88% 55%;
+    --warning-foreground: 28 60% 10%;
+    --border: 200 14% 20%;
+    --input: 200 14% 22%;
+    --ring: 172 52% 44%;
+    --board: 205 24% 13%;
+    --board-ink: 40 25% 94%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "kern" 1;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    @apply bg-primary/20;
+  }
+}
+
+@layer components {
+  .surface {
+    @apply rounded-xl border bg-card text-card-foreground shadow-sm;
+  }
+
+  .board-surface {
+    background-color: hsl(var(--board));
+    background-image:
+      radial-gradient(hsl(var(--board-ink) / 0.07) 1px, transparent 1px),
+      linear-gradient(to bottom, hsl(var(--board-ink) / 0.03), transparent 40%);
+    background-size: 24px 24px, 100% 100%;
+  }
+
+  .board-stage {
+    position: relative;
+    container-type: inline-size;
+    aspect-ratio: 5 / 3;
+    overflow: hidden;
+    direction: rtl;
+  }
+
+  .num {
+    font-variant-numeric: tabular-nums;
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+}
+
+/* Range input used by the timeline scrubber */
+input[type="range"].scrubber {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 0.4rem;
+  border-radius: 999px;
+  background: hsl(var(--muted));
+  outline: none;
+}
+input[type="range"].scrubber::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 999px;
+  background: hsl(var(--primary));
+  border: 2px solid hsl(var(--background));
+  box-shadow: 0 1px 3px hsl(var(--foreground) / 0.25);
+  cursor: pointer;
+}
+input[type="range"].scrubber::-moz-range-thumb {
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid hsl(var(--background));
+  border-radius: 999px;
+  background: hsl(var(--primary));
+  cursor: pointer;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

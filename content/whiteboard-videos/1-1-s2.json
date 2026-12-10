@@ -1,0 +1,168 @@
+{
+  "videoId": "u01_l01_p02_whiteboard",
+  "lessonId": "1-1",
+  "sectionId": "1-1-s2",
+  "title": "دورة الماء في الطبيعة",
+  "estimatedDuration": 95,
+  "audioFile": "/audio/u01_l01_p02.mp3",
+  "learningGoal": "يرتب عمليات دورة الماء ويعرف النظام المغلق تقريبًا",
+  "boardStyle": {
+    "background": "white",
+    "penColor": "#1E40AF",
+    "accentColor": "#F59E0B",
+    "font": "Cairo",
+    "rtl": true
+  },
+  "timeline": [
+    {
+      "time": 0,
+      "type": "write_text",
+      "text": "دورة الماء",
+      "position": {
+        "x": 80,
+        "y": 60
+      },
+      "duration": 3
+    },
+    {
+      "time": 5,
+      "type": "draw_shape",
+      "shape": "rect",
+      "position": {
+        "x": 520,
+        "y": 150
+      },
+      "size": {
+        "w": 200,
+        "h": 100
+      },
+      "label": "تبخر",
+      "duration": 3
+    },
+    {
+      "time": 11,
+      "type": "draw_arrow",
+      "from": {
+        "x": 720,
+        "y": 200
+      },
+      "to": {
+        "x": 880,
+        "y": 200
+      },
+      "label": "تكثف",
+      "duration": 2
+    },
+    {
+      "time": 16,
+      "type": "write_text",
+      "text": "تكثف ⇒ سحب",
+      "position": {
+        "x": 520,
+        "y": 290
+      },
+      "duration": 3
+    },
+    {
+      "time": 20,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 24,
+      "type": "draw_arrow",
+      "from": {
+        "x": 880,
+        "y": 250
+      },
+      "to": {
+        "x": 880,
+        "y": 420
+      },
+      "label": "ترسيب",
+      "duration": 2
+    },
+    {
+      "time": 29,
+      "type": "write_text",
+      "text": "ترسيب: أمطار أو ثلج",
+      "position": {
+        "x": 520,
+        "y": 450
+      },
+      "duration": 3
+    },
+    {
+      "time": 35,
+      "type": "draw_arrow",
+      "from": {
+        "x": 760,
+        "y": 470
+      },
+      "to": {
+        "x": 600,
+        "y": 560
+      },
+      "label": "تسرب",
+      "duration": 2
+    },
+    {
+      "time": 40,
+      "type": "label",
+      "text": "مياه جوفية",
+      "position": {
+        "x": 380,
+        "y": 560
+      },
+      "duration": 3
+    },
+    {
+      "time": 46,
+      "type": "highlight",
+      "target": "نظام مغلق تقريبًا",
+      "color": "#F59E0B",
+      "duration": 2,
+      "text": "نظام مغلق تقريبًا"
+    },
+    {
+      "time": 50,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 54,
+      "type": "show_question",
+      "questionId": "q-u01-l01-p02-01",
+      "text": "رتب العمليات الآتية حسب تسلسل دورة الماء: الترسيب، التكثف، التبخر.",
+      "duration": 8
+    },
+    {
+      "time": 64,
+      "type": "pause_for_thinking",
+      "text": "فكر في الترتيب",
+      "duration": 5
+    },
+    {
+      "time": 70,
+      "type": "reveal_answer",
+      "text": "تبخر ← تكثف ← ترسيب",
+      "duration": 3
+    },
+    {
+      "time": 76,
+      "type": "compare",
+      "left": "نظام مفتوح",
+      "right": "نظام مغلق تقريبًا",
+      "text": "الماء يبقى داخل نظام الأرض",
+      "duration": 6
+    },
+    {
+      "time": 84,
+      "type": "erase",
+      "text": "مسح",
+      "duration": 2
+    }
+  ]
+}

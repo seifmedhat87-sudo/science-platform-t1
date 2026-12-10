@@ -1,0 +1,164 @@
+{
+  "videoId": "u01_l10_p04_whiteboard",
+  "lessonId": "10-1",
+  "sectionId": "10-1-s4",
+  "title": "أثر الأنشطة البشرية على الحياة المائية",
+  "estimatedDuration": 95,
+  "audioFile": "/audio/u01_l10_p04.mp3",
+  "learningGoal": "أن يصنف الطالب ثلاثة آثار سلبية للأنشطة البشرية على النظم المائية.",
+  "boardStyle": {
+    "background": "white",
+    "penColor": "#1E40AF",
+    "accentColor": "#F59E0B",
+    "font": "Cairo",
+    "rtl": true
+  },
+  "timeline": [
+    {
+      "time": 0,
+      "type": "write_text",
+      "text": "أثر الأنشطة البشرية على الحياة المائية",
+      "position": {
+        "x": 80,
+        "y": 60
+      },
+      "duration": 4
+    },
+    {
+      "time": 4,
+      "type": "write_text",
+      "text": "التلوث والصيد الجائر وتدمير الموائل: ثلاثة أشكال لضغط بشري واحد على النظام المائي.",
+      "position": {
+        "x": 80,
+        "y": 140
+      },
+      "duration": 6
+    },
+    {
+      "time": 10,
+      "type": "write_text",
+      "text": "التلوث : المواد الكيميائية مثل المبيدات الحشرية والمعادن الثقيلة التي تصب في المياه يمكن أن تؤثر على جودة المياه وتضر بصحة الكائنات الحية",
+      "position": {
+        "x": 80,
+        "y": 250
+      },
+      "duration": 6
+    },
+    {
+      "time": 16,
+      "type": "highlight",
+      "target": "التلوث",
+      "color": "#F59E0B",
+      "duration": 2,
+      "text": "التلوث"
+    },
+    {
+      "time": 18,
+      "type": "erase",
+      "text": "مسح لمساحة جديدة",
+      "duration": 2
+    },
+    {
+      "time": 20,
+      "type": "write_text",
+      "text": "الصيد الجائر : يمكن أن يؤدي إلى انخفاض أعداد بعض الأنواع ويؤثر على التوازن البيئي",
+      "position": {
+        "x": 80,
+        "y": 370
+      },
+      "duration": 6
+    },
+    {
+      "time": 26,
+      "type": "write_text",
+      "text": "التدمير البيئي : تدمير المواطن الطبيعية مثل الشعاب المرجانية والمستنقعات يسبب فقدان التنوع البيولوجي",
+      "position": {
+        "x": 80,
+        "y": 480
+      },
+      "duration": 6
+    },
+    {
+      "time": 32,
+      "type": "draw_table",
+      "text": "أمثلة مطبوعة: المبيدات الحشرية والمعادن الثقيلة، والصيد الجائر، وتدمير الشعاب المرجانية والمستنقعات",
+      "duration": 7
+    },
+    {
+      "time": 39,
+      "type": "erase",
+      "text": "مسح",
+      "duration": 2
+    },
+    {
+      "time": 41,
+      "type": "show_question",
+      "questionId": "q-u01-l10-p04-01",
+      "text": "أي مما يأتي يسبب فقدان التنوع البيولوجي مباشرة؟",
+      "duration": 8
+    },
+    {
+      "time": 49,
+      "type": "pause_for_thinking",
+      "text": "فكر قبل الإجابة",
+      "duration": 5
+    },
+    {
+      "time": 54,
+      "type": "reveal_answer",
+      "text": "تدمير المواطن الطبيعية",
+      "duration": 4
+    },
+    {
+      "time": 58,
+      "type": "show_question",
+      "questionId": "q-u01-l10-p04-02",
+      "text": "كيف يؤثر الصيد الجائر على التوازن البيئي؟",
+      "duration": 8
+    },
+    {
+      "time": 66,
+      "type": "pause_for_thinking",
+      "text": "فكر قبل الإجابة",
+      "duration": 5
+    },
+    {
+      "time": 71,
+      "type": "reveal_answer",
+      "text": "يؤدي إلى انخفاض أعداد بعض الأنواع فيؤثر على التوازن البيئي (ص61).",
+      "duration": 4
+    },
+    {
+      "time": 75,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 77,
+      "type": "compare",
+      "left": "خطأ شائع",
+      "right": "الصواب",
+      "text": "{'wrong': 'يظن الطالب أن تدمير الموائل يؤثر في الكائنات التي تعيش فيها فقط', 'right': 'تدمير الموائل يسبب فقدان التنوع البيولوجي كله في تلك المنطقة', 'why':…",
+      "duration": 6
+    },
+    {
+      "time": 83,
+      "type": "show_result",
+      "text": "سؤال تدريبات ص66 (16): أي الأنشطة يمكن أن يؤدي إلى اختلال التوازن؟ (التلوث والصيد الجائر وتدمير البيئة — كل ما سبق) من ص61.",
+      "duration": 6
+    },
+    {
+      "time": 89,
+      "type": "zoom",
+      "text": "تكبير الخلاصة على السبورة",
+      "duration": 3
+    },
+    {
+      "time": 92,
+      "type": "erase",
+      "text": "مسح السبورة",
+      "duration": 2
+    }
+  ]
+}

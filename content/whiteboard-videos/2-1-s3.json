@@ -1,0 +1,142 @@
+{
+  "videoId": "u01_l02_p03_whiteboard",
+  "lessonId": "2-1",
+  "sectionId": "2-1-s3",
+  "title": "الماء مذيب عام والاتزان الأيوني",
+  "estimatedDuration": 95,
+  "audioFile": "/audio/u01_l02_p03.mp3",
+  "learningGoal": "يشرح إذابة المركبات الأيونية ويميزها من التحلل المائي",
+  "boardStyle": {
+    "background": "white",
+    "penColor": "#1E40AF",
+    "accentColor": "#F59E0B",
+    "font": "Cairo",
+    "rtl": true
+  },
+  "timeline": [
+    {
+      "time": 0,
+      "type": "write_text",
+      "text": "الماء مذيب عام",
+      "position": {
+        "x": 80,
+        "y": 60
+      },
+      "duration": 3
+    },
+    {
+      "time": 5,
+      "type": "draw_shape",
+      "shape": "rect",
+      "position": {
+        "x": 520,
+        "y": 150
+      },
+      "size": {
+        "w": 180,
+        "h": 80
+      },
+      "label": "NaCl",
+      "duration": 3
+    },
+    {
+      "time": 11,
+      "type": "draw_arrow",
+      "from": {
+        "x": 700,
+        "y": 190
+      },
+      "to": {
+        "x": 880,
+        "y": 190
+      },
+      "label": "تفكك",
+      "duration": 2
+    },
+    {
+      "time": 16,
+      "type": "write_text",
+      "text": "Na+  و  Cl−  محاطة بجزيئات الماء",
+      "position": {
+        "x": 520,
+        "y": 260
+      },
+      "duration": 4
+    },
+    {
+      "time": 21,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 25,
+      "type": "label",
+      "text": "الموجب نحو الأكسجين",
+      "position": {
+        "x": 520,
+        "y": 340
+      },
+      "duration": 3
+    },
+    {
+      "time": 31,
+      "type": "label",
+      "text": "السالب نحو الهيدروجين",
+      "position": {
+        "x": 520,
+        "y": 440
+      },
+      "duration": 3
+    },
+    {
+      "time": 38,
+      "type": "write_text",
+      "text": "H2O ⇌ H+ + OH−",
+      "position": {
+        "x": 80,
+        "y": 470
+      },
+      "duration": 4
+    },
+    {
+      "time": 45,
+      "type": "highlight",
+      "target": "H+ + OH−",
+      "color": "#F59E0B",
+      "duration": 2,
+      "text": "H+ + OH−"
+    },
+    {
+      "time": 50,
+      "type": "show_question",
+      "questionId": "q-u01-l02-p03-01",
+      "text": "إلى أي قطب في جزيء الماء تنجذب أيونات الصوديوم الموجبة؟",
+      "duration": 8
+    },
+    {
+      "time": 58,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 62,
+      "type": "reveal_answer",
+      "text": "لا — لا تتكون أحماض أو قواعد جديدة (ص10)",
+      "duration": 4
+    },
+    {
+      "time": 69,
+      "type": "show_result",
+      "text": "الماء النقي متعادل لأن التركيزين متساويان",
+      "duration": 5
+    },
+    {
+      "time": 76,
+      "type": "erase",
+      "text": "مسح",
+      "duration": 2
+    }
+  ]
+}

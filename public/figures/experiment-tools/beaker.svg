@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="300" viewBox="0 0 220 300" role="img" aria-label="كأس عينات">
+  <rect width="220" height="300" fill="#ffffff"/>
+  <path d="M50 60 h120 v170 a20 20 0 0 1 -20 20 H70 a20 20 0 0 1 -20 -20 z" fill="none" stroke="#1E40AF" stroke-width="4"/>
+  <path d="M52 140 h116 v90 a18 18 0 0 1 -18 18 H70 a18 18 0 0 1 -18 -18 z" fill="#93c5fd" opacity="0.55"/>
+  <g stroke="#1E40AF" stroke-width="2"><line x1="150" y1="90" x2="170" y2="90"/><line x1="150" y1="120" x2="162" y2="120"/><line x1="150" y1="150" x2="170" y2="150"/></g>
+  <text x="110" y="285" font-family="Cairo, sans-serif" font-size="14" fill="#0f172a" text-anchor="middle">كأس عينة ماء</text>
+</svg>

@@ -1,0 +1,227 @@
+[
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "وحدة قياس الكثافة في النظام الدولي هي:",
+    "options": [
+      "g/cm³",
+      "kg/m³",
+      "J/kg.K",
+      "N/m²"
+    ],
+    "answer": "kg/m³",
+    "explanation": "الكثافة 1 g/cm³ تعادل 1000 kg/m³.",
+    "pageRef": "16",
+    "source": "مشتق من محتوى الكتاب"
+  },
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "كثافة الماء النقي عند 4°C تساوي:",
+    "options": [
+      "0.1 g/cm³",
+      "1 g/cm³",
+      "100 g/cm³",
+      "1000 g/cm³"
+    ],
+    "answer": "1 g/cm³",
+    "explanation": "كتلة 1cm³ عند 4°C = 1g.",
+    "pageRef": "16",
+    "source": "مشتق من محتوى الكتاب"
+  },
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s1",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "الكثافة النسبية لمادة هي النسبة بين:",
+    "options": [
+      "كتلة المادة وحجمها",
+      "كثافة المادة وكثافة الماء النقي عند 4°C",
+      "وزن المادة وكتلتها",
+      "حجم المادة وحجم الماء"
+    ],
+    "answer": "كثافة المادة وكثافة الماء النقي عند 4°C",
+    "explanation": "التعريف المطبوع ص16.",
+    "pageRef": "16",
+    "source": "مشتق من محتوى الكتاب"
+  },
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s1",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "الجزء السفلي من تدريج الهيدروميتر يشير إلى:",
+    "options": [
+      "أدنى كثافة يقيسها",
+      "أعلى كثافة يقيسها",
+      "درجة الحرارة",
+      "الضغط الجوي"
+    ],
+    "answer": "أعلى كثافة يقيسها",
+    "explanation": "الوصف المطبوع ص17.",
+    "pageRef": "17",
+    "source": "مشتق من محتوى الكتاب"
+  },
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s1",
+    "type": "fill_blank",
+    "difficulty": "easy",
+    "question": "الجهاز المستخدم لقياس كثافة السوائل يسمى ______.",
+    "options": "",
+    "answer": "الهيدروميتر",
+    "explanation": "مقياس كثافة السوائل.",
+    "pageRef": "17",
+    "source": "مشتق من محتوى الكتاب"
+  },
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s2",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "أي العوامل يزيد كثافة ماء المحيط؟",
+    "options": [
+      "ارتفاع درجة الحرارة",
+      "زيادة الملوحة",
+      "زيادة العمق فقط",
+      "زيادة الأكسجين المذاب"
+    ],
+    "answer": "زيادة الملوحة",
+    "explanation": "كثافة ماء المحيط تعتمد على الملوحة ودرجة الحرارة والعمق.",
+    "pageRef": "18",
+    "source": "مشتق من محتوى الكتاب"
+  },
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s2",
+    "type": "true_false",
+    "difficulty": "medium",
+    "question": "كلما انخفضت درجة حرارة الماء حتى 4°C ارتفعت كثافته.",
+    "options": "",
+    "answer": "صح",
+    "explanation": "اقتراب الجزيئات يقلل الحجم فترتفع الكثافة.",
+    "pageRef": "18",
+    "source": "مشتق من محتوى الكتاب"
+  },
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s3",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "أكبر قيمة لكثافة الماء تكون عند درجة حرارة:",
+    "options": [
+      "0°C",
+      "4°C",
+      "10°C",
+      "100°C"
+    ],
+    "answer": "4°C",
+    "explanation": "1000 kg/m³ عند 4°C.",
+    "pageRef": "19",
+    "source": "مشتق من محتوى الكتاب"
+  },
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s3",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "لماذا يتجمد سطح البحيرة أولًا في المناطق القطبية؟",
+    "options": [
+      "لأن السطح أكثر ملوحة",
+      "لأن الماء عند 0°C أقل كثافة من الماء عند 4°C فيبقى أعلى",
+      "لأن القاع أدفأ",
+      "لأن الجليد أثقل من الماء"
+    ],
+    "answer": "لأن الماء عند 0°C أقل كثافة من الماء عند 4°C فيبقى أعلى",
+    "explanation": "النص المطبوع ص19.",
+    "pageRef": "19",
+    "source": "مشتق من محتوى الكتاب"
+  },
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s3",
+    "type": "true_false",
+    "difficulty": "easy",
+    "question": "الجليد أقل كثافة من الماء السائل لذلك يطفو.",
+    "options": "",
+    "answer": "صح",
+    "explanation": "جزيئات الماء في الجليد أكثر تباعدًا.",
+    "pageRef": "19",
+    "source": "مشتق من محتوى الكتاب"
+  },
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s4",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "الوحدة الدولية لدرجة الحرارة هي:",
+    "options": [
+      "الدرجة المئوية",
+      "الكلفن",
+      "الفهرنهايت",
+      "الرانكن"
+    ],
+    "answer": "الكلفن",
+    "explanation": "ص20.",
+    "pageRef": "20",
+    "source": "مشتق من محتوى الكتاب"
+  },
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s4",
+    "type": "fill_blank",
+    "difficulty": "medium",
+    "question": "درجة الحرارة بالكلفن = الدرجة السيليزية + ______.",
+    "options": "",
+    "answer": "273",
+    "explanation": "العلاقة المطبوعة T K = t°C + 273.",
+    "pageRef": "20",
+    "source": "مشتق من محتوى الكتاب"
+  },
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s5",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "الحرارة النوعية للماء النقي حسب الجدول المطبوع:",
+    "options": [
+      "390 J/kg.K",
+      "2020 J/kg.K",
+      "4200 J/kg.K",
+      "2100 J/kg.K"
+    ],
+    "answer": "4200 J/kg.K",
+    "explanation": "جدول ص21.",
+    "pageRef": "21",
+    "source": "مشتق من محتوى الكتاب"
+  },
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s5",
+    "type": "calculation",
+    "difficulty": "hard",
+    "question": "احسب كمية الحرارة اللازمة لرفع درجة حرارة 0.3 kg من النحاس من 20°C إلى 70°C (c = 390 J/kg.K).",
+    "options": "",
+    "answer": "5850 J",
+    "explanation": "Q = mcΔt = 0.3 × 390 × 50 = 5850 J.",
+    "pageRef": "21",
+    "source": "مشتق من محتوى الكتاب"
+  },
+  {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s5",
+    "type": "calculation",
+    "difficulty": "hard",
+    "question": "قطعة ألومنيوم 0.2 kg بردت من 80°C إلى 40°C (c = 900 J/kg.K). ما كمية الحرارة التي فقدتها؟",
+    "options": "",
+    "answer": "7200 J",
+    "explanation": "Q = 0.2 × 900 × (−40) = −7200 J، والمقدار 7200 J.",
+    "pageRef": "22",
+    "source": "مشتق من محتوى الكتاب"
+  }
+]

@@ -1,0 +1,15 @@
+# Core
+# Piper: fast local Arabic voices (MIT). Recommended default.
+piper-tts>=1.2.0
+
+# Coqui XTTS v2 (optional, higher quality, needs a GPU to be practical).
+# XTTS weights are CPML (non-commercial). Uncomment only if you accept that.
+# TTS>=0.22.0
+
+# Audio helpers
+soundfile>=0.12.1
+numpy>=1.26
+
+# ffmpeg is a system binary, not a pip package:
+#   Windows: winget install Gyan.FFmpeg
+#   Ubuntu:  sudo apt install ffmpeg

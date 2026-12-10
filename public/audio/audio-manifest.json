@@ -1,0 +1,479 @@
+{
+  "u01_l01_p01_whiteboard": {
+    "lessonId": "1-1",
+    "sectionId": "1-1-s1",
+    "mp3": "/audio/u01_l01_p01.mp3",
+    "durationSeconds": 81.39,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l01_p02_whiteboard": {
+    "lessonId": "1-1",
+    "sectionId": "1-1-s2",
+    "mp3": "/audio/u01_l01_p02.mp3",
+    "durationSeconds": 85.47,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l01_p03_whiteboard": {
+    "lessonId": "1-1",
+    "sectionId": "1-1-s3",
+    "mp3": "/audio/u01_l01_p03.mp3",
+    "durationSeconds": 82.7,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l02_p01_whiteboard": {
+    "lessonId": "2-1",
+    "sectionId": "2-1-s1",
+    "mp3": "/audio/u01_l02_p01.mp3",
+    "durationSeconds": 80.2,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l02_p02_whiteboard": {
+    "lessonId": "2-1",
+    "sectionId": "2-1-s2",
+    "mp3": "/audio/u01_l02_p02.mp3",
+    "durationSeconds": 86.46,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l02_p03_whiteboard": {
+    "lessonId": "2-1",
+    "sectionId": "2-1-s3",
+    "mp3": "/audio/u01_l02_p03.mp3",
+    "durationSeconds": 86.26,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l02_p04_whiteboard": {
+    "lessonId": "2-1",
+    "sectionId": "2-1-s4",
+    "mp3": "/audio/u01_l02_p04.mp3",
+    "durationSeconds": 86.96,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l02_p05_whiteboard": {
+    "lessonId": "2-1",
+    "sectionId": "2-1-s5",
+    "mp3": "/audio/u01_l02_p05.mp3",
+    "durationSeconds": 104.08,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l03_p01_whiteboard": {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s1",
+    "mp3": "/audio/u01_l03_p01.mp3",
+    "durationSeconds": 84.87,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l03_p02_whiteboard": {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s2",
+    "mp3": "/audio/u01_l03_p02.mp3",
+    "durationSeconds": 91.99,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l03_p03_whiteboard": {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s3",
+    "mp3": "/audio/u01_l03_p03.mp3",
+    "durationSeconds": 95.64,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l03_p04_whiteboard": {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s4",
+    "mp3": "/audio/u01_l03_p04.mp3",
+    "durationSeconds": 95.35,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l03_p05_whiteboard": {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s5",
+    "mp3": "/audio/u01_l03_p05.mp3",
+    "durationSeconds": 97.72,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "plain"
+  },
+  "u01_l03_p06_whiteboard": {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s6",
+    "mp3": "/audio/u01_l03_p06.mp3",
+    "durationSeconds": 93.27,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l03_p07_whiteboard": {
+    "lessonId": "3-1",
+    "sectionId": "3-1-s7",
+    "mp3": "/audio/u01_l03_p07.mp3",
+    "durationSeconds": 104.76,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l04_p01_whiteboard": {
+    "lessonId": "4-1",
+    "sectionId": "4-1-s1",
+    "mp3": "/audio/u01_l04_p01.mp3",
+    "durationSeconds": 71.95,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l04_p02_whiteboard": {
+    "lessonId": "4-1",
+    "sectionId": "4-1-s2",
+    "mp3": "/audio/u01_l04_p02.mp3",
+    "durationSeconds": 81.71,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l04_p03_whiteboard": {
+    "lessonId": "4-1",
+    "sectionId": "4-1-s3",
+    "mp3": "/audio/u01_l04_p03.mp3",
+    "durationSeconds": 90.81,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l04_p04_whiteboard": {
+    "lessonId": "4-1",
+    "sectionId": "4-1-s4",
+    "mp3": "/audio/u01_l04_p04.mp3",
+    "durationSeconds": 72.21,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l04_p05_whiteboard": {
+    "lessonId": "4-1",
+    "sectionId": "4-1-s5",
+    "mp3": "/audio/u01_l04_p05.mp3",
+    "durationSeconds": 72.66,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l05_p01_whiteboard": {
+    "lessonId": "5-1",
+    "sectionId": "5-1-s1",
+    "mp3": "/audio/u01_l05_p01.mp3",
+    "durationSeconds": 83.97,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l05_p02_whiteboard": {
+    "lessonId": "5-1",
+    "sectionId": "5-1-s2",
+    "mp3": "/audio/u01_l05_p02.mp3",
+    "durationSeconds": 111.61,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l05_p03_whiteboard": {
+    "lessonId": "5-1",
+    "sectionId": "5-1-s3",
+    "mp3": "/audio/u01_l05_p03.mp3",
+    "durationSeconds": 102.71,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l05_p04_whiteboard": {
+    "lessonId": "5-1",
+    "sectionId": "5-1-s4",
+    "mp3": "/audio/u01_l05_p04.mp3",
+    "durationSeconds": 88.98,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l05_p05_whiteboard": {
+    "lessonId": "5-1",
+    "sectionId": "5-1-s5",
+    "mp3": "/audio/u01_l05_p05.mp3",
+    "durationSeconds": 104.26,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l06_p01_whiteboard": {
+    "lessonId": "6-1",
+    "sectionId": "6-1-s1",
+    "mp3": "/audio/u01_l06_p01.mp3",
+    "durationSeconds": 89.87,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l06_p02_whiteboard": {
+    "lessonId": "6-1",
+    "sectionId": "6-1-s2",
+    "mp3": "/audio/u01_l06_p02.mp3",
+    "durationSeconds": 85.82,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l06_p03_whiteboard": {
+    "lessonId": "6-1",
+    "sectionId": "6-1-s3",
+    "mp3": "/audio/u01_l06_p03.mp3",
+    "durationSeconds": 78.96,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l06_p04_whiteboard": {
+    "lessonId": "6-1",
+    "sectionId": "6-1-s4",
+    "mp3": "/audio/u01_l06_p04.mp3",
+    "durationSeconds": 85.87,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l06_p05_whiteboard": {
+    "lessonId": "6-1",
+    "sectionId": "6-1-s5",
+    "mp3": "/audio/u01_l06_p05.mp3",
+    "durationSeconds": 74.52,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l07_p01_whiteboard": {
+    "lessonId": "7-1",
+    "sectionId": "7-1-s1",
+    "mp3": "/audio/u01_l07_p01.mp3",
+    "durationSeconds": 78.75,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l07_p02_whiteboard": {
+    "lessonId": "7-1",
+    "sectionId": "7-1-s2",
+    "mp3": "/audio/u01_l07_p02.mp3",
+    "durationSeconds": 98.82,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l07_p03_whiteboard": {
+    "lessonId": "7-1",
+    "sectionId": "7-1-s3",
+    "mp3": "/audio/u01_l07_p03.mp3",
+    "durationSeconds": 95.69,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l07_p04_whiteboard": {
+    "lessonId": "7-1",
+    "sectionId": "7-1-s4",
+    "mp3": "/audio/u01_l07_p04.mp3",
+    "durationSeconds": 74.86,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l07_p05_whiteboard": {
+    "lessonId": "7-1",
+    "sectionId": "7-1-s5",
+    "mp3": "/audio/u01_l07_p05.mp3",
+    "durationSeconds": 110.05,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l07_p06_whiteboard": {
+    "lessonId": "7-1",
+    "sectionId": "7-1-s6",
+    "mp3": "/audio/u01_l07_p06.mp3",
+    "durationSeconds": 85.15,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l08_p01_whiteboard": {
+    "lessonId": "8-1",
+    "sectionId": "8-1-s1",
+    "mp3": "/audio/u01_l08_p01.mp3",
+    "durationSeconds": 75.45,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l08_p02_whiteboard": {
+    "lessonId": "8-1",
+    "sectionId": "8-1-s2",
+    "mp3": "/audio/u01_l08_p02.mp3",
+    "durationSeconds": 84.81,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l08_p03_whiteboard": {
+    "lessonId": "8-1",
+    "sectionId": "8-1-s3",
+    "mp3": "/audio/u01_l08_p03.mp3",
+    "durationSeconds": 80.65,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l08_p04_whiteboard": {
+    "lessonId": "8-1",
+    "sectionId": "8-1-s4",
+    "mp3": "/audio/u01_l08_p04.mp3",
+    "durationSeconds": 76.8,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l08_p05_whiteboard": {
+    "lessonId": "8-1",
+    "sectionId": "8-1-s5",
+    "mp3": "/audio/u01_l08_p05.mp3",
+    "durationSeconds": 98.79,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l08_p06_whiteboard": {
+    "lessonId": "8-1",
+    "sectionId": "8-1-s6",
+    "mp3": "/audio/u01_l08_p06.mp3",
+    "durationSeconds": 95.72,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l09_p01_whiteboard": {
+    "lessonId": "9-1",
+    "sectionId": "9-1-s1",
+    "mp3": "/audio/u01_l09_p01.mp3",
+    "durationSeconds": 84.1,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l09_p02_whiteboard": {
+    "lessonId": "9-1",
+    "sectionId": "9-1-s2",
+    "mp3": "/audio/u01_l09_p02.mp3",
+    "durationSeconds": 103.43,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l09_p03_whiteboard": {
+    "lessonId": "9-1",
+    "sectionId": "9-1-s3",
+    "mp3": "/audio/u01_l09_p03.mp3",
+    "durationSeconds": 95.4,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l09_p04_whiteboard": {
+    "lessonId": "9-1",
+    "sectionId": "9-1-s4",
+    "mp3": "/audio/u01_l09_p04.mp3",
+    "durationSeconds": 66.85,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l09_p05_whiteboard": {
+    "lessonId": "9-1",
+    "sectionId": "9-1-s5",
+    "mp3": "/audio/u01_l09_p05.mp3",
+    "durationSeconds": 81.17,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l10_p01_whiteboard": {
+    "lessonId": "10-1",
+    "sectionId": "10-1-s1",
+    "mp3": "/audio/u01_l10_p01.mp3",
+    "durationSeconds": 70.88,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l10_p02_whiteboard": {
+    "lessonId": "10-1",
+    "sectionId": "10-1-s2",
+    "mp3": "/audio/u01_l10_p02.mp3",
+    "durationSeconds": 106.14,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l10_p03_whiteboard": {
+    "lessonId": "10-1",
+    "sectionId": "10-1-s3",
+    "mp3": "/audio/u01_l10_p03.mp3",
+    "durationSeconds": 58.48,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l10_p04_whiteboard": {
+    "lessonId": "10-1",
+    "sectionId": "10-1-s4",
+    "mp3": "/audio/u01_l10_p04.mp3",
+    "durationSeconds": 79.75,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l10_p05_whiteboard": {
+    "lessonId": "10-1",
+    "sectionId": "10-1-s5",
+    "mp3": "/audio/u01_l10_p05.mp3",
+    "durationSeconds": 96.55,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  },
+  "u01_l10_p06_whiteboard": {
+    "lessonId": "10-1",
+    "sectionId": "10-1-s6",
+    "mp3": "/audio/u01_l10_p06.mp3",
+    "durationSeconds": 96.07,
+    "engine": "piper-tts 1.9.0 (onnxruntime CPU)",
+    "voice": "ar_JO-kareem-medium",
+    "textVariant": "diacritized"
+  }
+}

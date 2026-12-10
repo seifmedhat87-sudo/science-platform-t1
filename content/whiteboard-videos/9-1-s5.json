@@ -1,0 +1,170 @@
+{
+  "videoId": "u01_l09_p05_whiteboard",
+  "lessonId": "9-1",
+  "sectionId": "9-1-s5",
+  "title": "الأغشية الخلوية في الأعماق",
+  "estimatedDuration": 100,
+  "audioFile": "/audio/u01_l09_p05.mp3",
+  "learningGoal": "أن يفسر الطالب كيف تحافظ أغشية خلايا أسماك الأعماق على سلامتها تحت الضغط.",
+  "boardStyle": {
+    "background": "white",
+    "penColor": "#1E40AF",
+    "accentColor": "#F59E0B",
+    "font": "Cairo",
+    "rtl": true
+  },
+  "timeline": [
+    {
+      "time": 0,
+      "type": "write_text",
+      "text": "الأغشية الخلوية في الأعماق",
+      "position": {
+        "x": 80,
+        "y": 60
+      },
+      "duration": 4
+    },
+    {
+      "time": 4,
+      "type": "write_text",
+      "text": "الضغط العالي لا يهشم العظام فقط، بل يمكن أن يمزق أغشية الخلايا. فكيف تحميها الأسماك العميقة؟",
+      "position": {
+        "x": 80,
+        "y": 140
+      },
+      "duration": 6
+    },
+    {
+      "time": 10,
+      "type": "write_text",
+      "text": "تكيف فريد في الأغشية : طورت أسماك أعماق البحار تكيفات فريدة في أغشية خلاياها لتحمل الضغط الهائل في الأعماق السحيقة",
+      "position": {
+        "x": 80,
+        "y": 250
+      },
+      "duration": 6
+    },
+    {
+      "time": 16,
+      "type": "highlight",
+      "target": "تكيف فريد في الأغشية",
+      "color": "#F59E0B",
+      "duration": 2,
+      "text": "تكيف فريد في الأغشية"
+    },
+    {
+      "time": 18,
+      "type": "erase",
+      "text": "مسح لمساحة جديدة",
+      "duration": 2
+    },
+    {
+      "time": 20,
+      "type": "write_text",
+      "text": "آلية التكيف : تحقق ذلك من خلال زيادة مستويات الأحماض الدهنية غير المشبعة في تركيب أغشية خلاياها",
+      "position": {
+        "x": 80,
+        "y": 370
+      },
+      "duration": 6
+    },
+    {
+      "time": 26,
+      "type": "write_text",
+      "text": "الفائدة : تساعد هذه الأحماض الدهنية في الحفاظ على سيولة الأغشية واستقرارها تحت الضغط، مما يمنع تلف الخلايا",
+      "position": {
+        "x": 80,
+        "y": 480
+      },
+      "duration": 6
+    },
+    {
+      "time": 32,
+      "type": "draw_table",
+      "text": "الشكل 54-1 للاطلاع فقط: تركيب حمض دهني مشبع وحمض دهني غير مشبع",
+      "duration": 7
+    },
+    {
+      "time": 39,
+      "type": "erase",
+      "text": "مسح",
+      "duration": 2
+    },
+    {
+      "time": 41,
+      "type": "show_image",
+      "text": "حمض دهني مشبع وحمض دهني غير مشبع",
+      "duration": 5
+    },
+    {
+      "time": 46,
+      "type": "show_question",
+      "questionId": "q-u01-l09-p05-01",
+      "text": "كيف تحمي أسماك الأعماق أغشية خلاياها؟",
+      "duration": 8
+    },
+    {
+      "time": 54,
+      "type": "pause_for_thinking",
+      "text": "فكر قبل الإجابة",
+      "duration": 5
+    },
+    {
+      "time": 59,
+      "type": "reveal_answer",
+      "text": "بزيادة الأحماض الدهنية غير المشبعة في الأغشية",
+      "duration": 4
+    },
+    {
+      "time": 63,
+      "type": "show_question",
+      "questionId": "q-u01-l09-p05-02",
+      "text": "لماذا يمنع هذا التكيف تلف الخلايا؟",
+      "duration": 8
+    },
+    {
+      "time": 71,
+      "type": "pause_for_thinking",
+      "text": "فكر قبل الإجابة",
+      "duration": 5
+    },
+    {
+      "time": 76,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 78,
+      "type": "reveal_answer",
+      "text": "لأنه يحافظ على سيولة الأغشية واستقرارها تحت الضغط العالي، فيمنع تلف الخلايا (ص58).",
+      "duration": 4
+    },
+    {
+      "time": 82,
+      "type": "compare",
+      "left": "خطأ شائع",
+      "right": "الصواب",
+      "text": "{'wrong': 'يظن الطالب أن الأحماض الدهنية المشبعة هي التي تحمي الأغشية', 'right': 'زيادة مستويات الأحماض الدهنية غير المشبعة تحافظ على سيولة الأغشية…",
+      "duration": 6
+    },
+    {
+      "time": 88,
+      "type": "show_result",
+      "text": "سؤال تدريبات ص59 (5) يستخدم تعبير «البروتينات الدهنية Lipoproteins» بينما المتن يتحدث عن الأحماض الدهنية غير المشبعة — تعارض يحتاج مراجعة من المعلم.",
+      "duration": 6
+    },
+    {
+      "time": 94,
+      "type": "zoom",
+      "text": "تكبير الخلاصة على السبورة",
+      "duration": 3
+    },
+    {
+      "time": 97,
+      "type": "erase",
+      "text": "مسح السبورة",
+      "duration": 2
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "videoId": "u01_l02_p02_whiteboard",
+  "lessonId": "2-1",
+  "sectionId": "2-1-s2",
+  "title": "الرابطة الهيدروجينية",
+  "estimatedDuration": 95,
+  "audioFile": "/audio/u01_l02_p02.mp3",
+  "learningGoal": "يفسر الرابطة الهيدروجينية وأثرها في الغليان والإذابة",
+  "boardStyle": {
+    "background": "white",
+    "penColor": "#1E40AF",
+    "accentColor": "#F59E0B",
+    "font": "Cairo",
+    "rtl": true
+  },
+  "timeline": [
+    {
+      "time": 0,
+      "type": "write_text",
+      "text": "الرابطة الهيدروجينية",
+      "position": {
+        "x": 80,
+        "y": 60
+      },
+      "duration": 3
+    },
+    {
+      "time": 5,
+      "type": "draw_shape",
+      "shape": "circle",
+      "position": {
+        "x": 300,
+        "y": 200
+      },
+      "size": {
+        "w": 100,
+        "h": 100
+      },
+      "label": "H2O",
+      "duration": 3
+    },
+    {
+      "time": 11,
+      "type": "draw_shape",
+      "shape": "circle",
+      "position": {
+        "x": 560,
+        "y": 200
+      },
+      "size": {
+        "w": 100,
+        "h": 100
+      },
+      "label": "H2O",
+      "duration": 3
+    },
+    {
+      "time": 17,
+      "type": "draw_arrow",
+      "from": {
+        "x": 400,
+        "y": 250
+      },
+      "to": {
+        "x": 560,
+        "y": 250
+      },
+      "label": "δ+ … δ−",
+      "duration": 3
+    },
+    {
+      "time": 21,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 25,
+      "type": "write_text",
+      "text": "حتى 4 روابط لكل جزيء",
+      "position": {
+        "x": 80,
+        "y": 330
+      },
+      "duration": 3
+    },
+    {
+      "time": 31,
+      "type": "draw_table",
+      "text": "ماء 100°C | H2S −61°C",
+      "duration": 6
+    },
+    {
+      "time": 39,
+      "type": "highlight",
+      "target": "H2S −61°C",
+      "color": "#F59E0B",
+      "duration": 2,
+      "text": "H2S −61°C"
+    },
+    {
+      "time": 44,
+      "type": "show_result",
+      "text": "كسر شبكة الروابط يحتاج طاقة كبيرة ⇒ غليان أعلى",
+      "duration": 5
+    },
+    {
+      "time": 50,
+      "type": "show_question",
+      "questionId": "q-u01-l02-p02-01",
+      "text": "ما نوع الرابطة بين ذرتي الهيدروجين وذرة الأكسجين داخل الجزيء الواحد، وما نوع الرابطة بين جزيء ماء وجزيء ماء مجاور؟",
+      "duration": 8
+    },
+    {
+      "time": 58,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 62,
+      "type": "reveal_answer",
+      "text": "داخل الجزيء: تساهمية — بين الجزيئات: هيدروجينية",
+      "duration": 4
+    },
+    {
+      "time": 69,
+      "type": "zoom",
+      "text": "تكبير موضع الرابطة بين جزيئين",
+      "duration": 3
+    },
+    {
+      "time": 74,
+      "type": "erase",
+      "text": "مسح",
+      "duration": 2
+    }
+  ]
+}

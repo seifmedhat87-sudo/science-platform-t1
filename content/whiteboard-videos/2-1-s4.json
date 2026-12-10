@@ -1,0 +1,125 @@
+{
+  "videoId": "u01_l02_p04_whiteboard",
+  "lessonId": "2-1",
+  "sectionId": "2-1-s4",
+  "title": "التحلل المائي للأملاح",
+  "estimatedDuration": 100,
+  "audioFile": "/audio/u01_l02_p04.mp3",
+  "learningGoal": "يصنف الأملاح إلى حمضية وقاعدية ومتعادلة",
+  "boardStyle": {
+    "background": "white",
+    "penColor": "#1E40AF",
+    "accentColor": "#F59E0B",
+    "font": "Cairo",
+    "rtl": true
+  },
+  "timeline": [
+    {
+      "time": 0,
+      "type": "write_text",
+      "text": "التحلل المائي للأملاح",
+      "position": {
+        "x": 80,
+        "y": 60
+      },
+      "duration": 3
+    },
+    {
+      "time": 5,
+      "type": "write_text",
+      "text": "ملح + ماء ← حمض + قاعدة",
+      "position": {
+        "x": 80,
+        "y": 140
+      },
+      "duration": 3
+    },
+    {
+      "time": 11,
+      "type": "draw_table",
+      "text": "NH4Cl: حمضي | NaHCO3: قاعدي | NH4HCO3: متعادل",
+      "duration": 7
+    },
+    {
+      "time": 21,
+      "type": "highlight",
+      "target": "NH4Cl",
+      "color": "#F59E0B",
+      "duration": 2,
+      "text": "NH4Cl"
+    },
+    {
+      "time": 26,
+      "type": "write_text",
+      "text": "حمضي: يقل OH− ويزيد H+",
+      "position": {
+        "x": 80,
+        "y": 320
+      },
+      "duration": 3
+    },
+    {
+      "time": 31,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 35,
+      "type": "write_text",
+      "text": "قاعدي: يقل H+ ويزيد OH−",
+      "position": {
+        "x": 80,
+        "y": 390
+      },
+      "duration": 3
+    },
+    {
+      "time": 42,
+      "type": "write_text",
+      "text": "متعادل: لا يتأثر التركيزان",
+      "position": {
+        "x": 80,
+        "y": 460
+      },
+      "duration": 3
+    },
+    {
+      "time": 48,
+      "type": "show_question",
+      "questionId": "q-u01-l02-p04-01",
+      "text": "لماذا يكون محلول كلوريد الأمونيوم حمضيًا؟",
+      "duration": 8
+    },
+    {
+      "time": 58,
+      "type": "pause_for_thinking",
+      "text": "فكر قبل الإجابة",
+      "duration": 5
+    },
+    {
+      "time": 64,
+      "type": "reveal_answer",
+      "text": "لأن OH− يقل و H+ يزيد (ص11)",
+      "duration": 4
+    },
+    {
+      "time": 68,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 72,
+      "type": "show_result",
+      "text": "نقطة امتحان: اربط النوع بتركيز الأيونين",
+      "duration": 5
+    },
+    {
+      "time": 78,
+      "type": "erase",
+      "text": "مسح",
+      "duration": 2
+    }
+  ]
+}

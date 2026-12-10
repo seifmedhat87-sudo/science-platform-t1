@@ -1,0 +1,149 @@
+{
+  "videoId": "u01_l01_p01_whiteboard",
+  "lessonId": "1-1",
+  "sectionId": "1-1-s1",
+  "title": "الغلاف المائي وتوزيع الماء على الأرض",
+  "estimatedDuration": 85,
+  "audioFile": "/audio/u01_l01_p01.mp3",
+  "learningGoal": "يوضح معنى الغلاف المائي ونسب الماء واليابس والعذب",
+  "boardStyle": {
+    "background": "white",
+    "penColor": "#1E40AF",
+    "accentColor": "#F59E0B",
+    "font": "Cairo",
+    "rtl": true
+  },
+  "timeline": [
+    {
+      "time": 0,
+      "type": "write_text",
+      "text": "الغلاف المائي",
+      "position": {
+        "x": 80,
+        "y": 60
+      },
+      "duration": 3
+    },
+    {
+      "time": 4,
+      "type": "write_text",
+      "text": "الماء = 70% من سطح الأرض",
+      "position": {
+        "x": 80,
+        "y": 140
+      },
+      "duration": 3
+    },
+    {
+      "time": 9,
+      "type": "draw_shape",
+      "shape": "circle",
+      "position": {
+        "x": 620,
+        "y": 160
+      },
+      "size": {
+        "w": 160,
+        "h": 160
+      },
+      "label": "70% ماء",
+      "duration": 4
+    },
+    {
+      "time": 15,
+      "type": "draw_shape",
+      "shape": "circle",
+      "position": {
+        "x": 620,
+        "y": 160
+      },
+      "size": {
+        "w": 90,
+        "h": 90
+      },
+      "label": "30% يابس",
+      "duration": 4
+    },
+    {
+      "time": 20,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 24,
+      "type": "write_text",
+      "text": "97% مالح",
+      "position": {
+        "x": 80,
+        "y": 300
+      },
+      "duration": 3
+    },
+    {
+      "time": 29,
+      "type": "write_text",
+      "text": "2% متجمد",
+      "position": {
+        "x": 80,
+        "y": 370
+      },
+      "duration": 3
+    },
+    {
+      "time": 34,
+      "type": "write_text",
+      "text": "1% عذب متاح",
+      "position": {
+        "x": 80,
+        "y": 440
+      },
+      "duration": 3
+    },
+    {
+      "time": 40,
+      "type": "highlight",
+      "target": "1% عذب متاح",
+      "color": "#F59E0B",
+      "duration": 2,
+      "text": "1% عذب متاح"
+    },
+    {
+      "time": 45,
+      "type": "show_question",
+      "questionId": "q-u01-l01-p01-01",
+      "text": "إذا كانت المياه تغطي 70% من سطح الأرض، فما نسبة اليابس؟",
+      "duration": 8
+    },
+    {
+      "time": 55,
+      "type": "pause_for_thinking",
+      "text": "فكر قبل أن نكمل",
+      "duration": 5
+    },
+    {
+      "time": 60,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 63,
+      "type": "reveal_answer",
+      "text": "30% — من الشكل 1-1 ص5",
+      "duration": 4
+    },
+    {
+      "time": 69,
+      "type": "show_result",
+      "text": "نقطة امتحان: احفظ النسب الثلاث مع وصفها",
+      "duration": 5
+    },
+    {
+      "time": 76,
+      "type": "erase",
+      "text": "مسح الفراغ",
+      "duration": 2
+    }
+  ]
+}

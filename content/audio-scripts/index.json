@@ -1,0 +1,479 @@
+[
+ {
+  "videoId": "u01_l01_p01_whiteboard",
+  "lessonId": "1-1",
+  "sectionId": "1-1-s1",
+  "title": "الغلاف المائي وتوزيع الماء على الأرض — الدرس 1-1",
+  "audioFile": "/audio/u01_l01_p01.mp3",
+  "scriptFile": "content/audio-scripts/u01_l01_p01.txt",
+  "durationSeconds": 85
+ },
+ {
+  "videoId": "u01_l01_p02_whiteboard",
+  "lessonId": "1-1",
+  "sectionId": "1-1-s2",
+  "title": "دورة الماء في الطبيعة — الدرس 1-1",
+  "audioFile": "/audio/u01_l01_p02.mp3",
+  "scriptFile": "content/audio-scripts/u01_l01_p02.txt",
+  "durationSeconds": 95
+ },
+ {
+  "videoId": "u01_l01_p03_whiteboard",
+  "lessonId": "1-1",
+  "sectionId": "1-1-s3",
+  "title": "النتح والإخراج ودور الكائنات الحية في دورة الماء — الدرس 1-1",
+  "audioFile": "/audio/u01_l01_p03.mp3",
+  "scriptFile": "content/audio-scripts/u01_l01_p03.txt",
+  "durationSeconds": 90
+ },
+ {
+  "videoId": "u01_l02_p01_whiteboard",
+  "lessonId": "2-1",
+  "sectionId": "2-1-s1",
+  "title": "تركيب جزيء الماء وقطبيته — الدرس 2-1",
+  "audioFile": "/audio/u01_l02_p01.mp3",
+  "scriptFile": "content/audio-scripts/u01_l02_p01.txt",
+  "durationSeconds": 100
+ },
+ {
+  "videoId": "u01_l02_p02_whiteboard",
+  "lessonId": "2-1",
+  "sectionId": "2-1-s2",
+  "title": "الرابطة الهيدروجينية وأثرها — الدرس 2-1",
+  "audioFile": "/audio/u01_l02_p02.mp3",
+  "scriptFile": "content/audio-scripts/u01_l02_p02.txt",
+  "durationSeconds": 95
+ },
+ {
+  "videoId": "u01_l02_p03_whiteboard",
+  "lessonId": "2-1",
+  "sectionId": "2-1-s3",
+  "title": "الماء مذيب عام والاتزان الأيوني — الدرس 2-1",
+  "audioFile": "/audio/u01_l02_p03.mp3",
+  "scriptFile": "content/audio-scripts/u01_l02_p03.txt",
+  "durationSeconds": 95
+ },
+ {
+  "videoId": "u01_l02_p04_whiteboard",
+  "lessonId": "2-1",
+  "sectionId": "2-1-s4",
+  "title": "التحلل المائي للأملاح وأنواعها — الدرس 2-1",
+  "audioFile": "/audio/u01_l02_p04.mp3",
+  "scriptFile": "content/audio-scripts/u01_l02_p04.txt",
+  "durationSeconds": 100
+ },
+ {
+  "videoId": "u01_l02_p05_whiteboard",
+  "lessonId": "2-1",
+  "sectionId": "2-1-s5",
+  "title": "الرقم الهيدروجيني pH ونشاط قياسه — الدرس 2-1",
+  "audioFile": "/audio/u01_l02_p05.mp3",
+  "scriptFile": "content/audio-scripts/u01_l02_p05.txt",
+  "durationSeconds": 105
+ },
+ {
+  "videoId": "u01_l03_p01_whiteboard",
+  "lessonId": "3-1",
+  "sectionId": "3-1-s1",
+  "title": "الكثافة والكثافة النسبية والهيدروميتر — الدرس 3-1",
+  "audioFile": "/audio/u01_l03_p01.mp3",
+  "scriptFile": "content/audio-scripts/u01_l03_p01.txt",
+  "durationSeconds": 100
+ },
+ {
+  "videoId": "u01_l03_p02_whiteboard",
+  "lessonId": "3-1",
+  "sectionId": "3-1-s2",
+  "title": "كثافة مياه المحيطات والتيارات — الدرس 3-1",
+  "audioFile": "/audio/u01_l03_p02.mp3",
+  "scriptFile": "content/audio-scripts/u01_l03_p02.txt",
+  "durationSeconds": 95
+ },
+ {
+  "videoId": "u01_l03_p03_whiteboard",
+  "lessonId": "3-1",
+  "sectionId": "3-1-s3",
+  "title": "شذوذ الماء عند 4 درجات وتجمد البحيرات — الدرس 3-1",
+  "audioFile": "/audio/u01_l03_p03.mp3",
+  "scriptFile": "content/audio-scripts/u01_l03_p03.txt",
+  "durationSeconds": 100
+ },
+ {
+  "videoId": "u01_l03_p04_whiteboard",
+  "lessonId": "3-1",
+  "sectionId": "3-1-s4",
+  "title": "كمية الحرارة ودرجة الحرارة — الدرس 3-1",
+  "audioFile": "/audio/u01_l03_p04.mp3",
+  "scriptFile": "content/audio-scripts/u01_l03_p04.txt",
+  "durationSeconds": 90
+ },
+ {
+  "videoId": "u01_l03_p05_whiteboard",
+  "lessonId": "3-1",
+  "sectionId": "3-1-s5",
+  "title": "الحرارة النوعية وحساباتها — الدرس 3-1",
+  "audioFile": "/audio/u01_l03_p05.mp3",
+  "scriptFile": "content/audio-scripts/u01_l03_p05.txt",
+  "durationSeconds": 110
+ },
+ {
+  "videoId": "u01_l03_p06_whiteboard",
+  "lessonId": "3-1",
+  "sectionId": "3-1-s6",
+  "title": "الحرارة الكامنة للتصعيد — الدرس 3-1",
+  "audioFile": "/audio/u01_l03_p06.mp3",
+  "scriptFile": "content/audio-scripts/u01_l03_p06.txt",
+  "durationSeconds": 90
+ },
+ {
+  "videoId": "u01_l03_p07_whiteboard",
+  "lessonId": "3-1",
+  "sectionId": "3-1-s7",
+  "title": "أثر الحرارة في الكائنات البحرية — الدرس 3-1",
+  "audioFile": "/audio/u01_l03_p07.mp3",
+  "scriptFile": "content/audio-scripts/u01_l03_p07.txt",
+  "durationSeconds": 95
+ },
+ {
+  "videoId": "u01_l04_p01_whiteboard",
+  "lessonId": "4-1",
+  "sectionId": "4-1-s1",
+  "title": "المحلول والخواص الجامعية — الدرس 4-1",
+  "audioFile": "/audio/u01_l04_p01.mp3",
+  "scriptFile": "content/audio-scripts/u01_l04_p01.txt",
+  "durationSeconds": 85
+ },
+ {
+  "videoId": "u01_l04_p02_whiteboard",
+  "lessonId": "4-1",
+  "sectionId": "4-1-s2",
+  "title": "الانخفاض في ضغط البخار — الدرس 4-1",
+  "audioFile": "/audio/u01_l04_p02.mp3",
+  "scriptFile": "content/audio-scripts/u01_l04_p02.txt",
+  "durationSeconds": 95
+ },
+ {
+  "videoId": "u01_l04_p03_whiteboard",
+  "lessonId": "4-1",
+  "sectionId": "4-1-s3",
+  "title": "الارتفاع في درجة الغليان — الدرس 4-1",
+  "audioFile": "/audio/u01_l04_p03.mp3",
+  "scriptFile": "content/audio-scripts/u01_l04_p03.txt",
+  "durationSeconds": 95
+ },
+ {
+  "videoId": "u01_l04_p04_whiteboard",
+  "lessonId": "4-1",
+  "sectionId": "4-1-s4",
+  "title": "الانخفاض في درجة التجمد — الدرس 4-1",
+  "audioFile": "/audio/u01_l04_p04.mp3",
+  "scriptFile": "content/audio-scripts/u01_l04_p04.txt",
+  "durationSeconds": 85
+ },
+ {
+  "videoId": "u01_l04_p05_whiteboard",
+  "lessonId": "4-1",
+  "sectionId": "4-1-s5",
+  "title": "الأسموزية والضغط الأسموزي — الدرس 4-1",
+  "audioFile": "/audio/u01_l04_p05.mp3",
+  "scriptFile": "content/audio-scripts/u01_l04_p05.txt",
+  "durationSeconds": 85
+ },
+ {
+  "videoId": "u01_l05_p01_whiteboard",
+  "lessonId": "5-1",
+  "sectionId": "5-1-s1",
+  "title": "الماء في الكائنات الحية والخلايا — الدرس 5-1",
+  "audioFile": "/audio/u01_l05_p01.mp3",
+  "scriptFile": "content/audio-scripts/u01_l05_p01.txt",
+  "durationSeconds": 90
+ },
+ {
+  "videoId": "u01_l05_p02_whiteboard",
+  "lessonId": "5-1",
+  "sectionId": "5-1-s2",
+  "title": "بدائيات النواة وحقيقيات النواة والممالك — الدرس 5-1",
+  "audioFile": "/audio/u01_l05_p02.mp3",
+  "scriptFile": "content/audio-scripts/u01_l05_p02.txt",
+  "durationSeconds": 100
+ },
+ {
+  "videoId": "u01_l05_p03_whiteboard",
+  "lessonId": "5-1",
+  "sectionId": "5-1-s3",
+  "title": "مكونات الخلية الحية — الدرس 5-1",
+  "audioFile": "/audio/u01_l05_p03.mp3",
+  "scriptFile": "content/audio-scripts/u01_l05_p03.txt",
+  "durationSeconds": 105
+ },
+ {
+  "videoId": "u01_l05_p04_whiteboard",
+  "lessonId": "5-1",
+  "sectionId": "5-1-s4",
+  "title": "أهمية الماء للكائن الحي — الدرس 5-1",
+  "audioFile": "/audio/u01_l05_p04.mp3",
+  "scriptFile": "content/audio-scripts/u01_l05_p04.txt",
+  "durationSeconds": 90
+ },
+ {
+  "videoId": "u01_l05_p05_whiteboard",
+  "lessonId": "5-1",
+  "sectionId": "5-1-s5",
+  "title": "الماء والأيض والإنزيمات — الدرس 5-1",
+  "audioFile": "/audio/u01_l05_p05.mp3",
+  "scriptFile": "content/audio-scripts/u01_l05_p05.txt",
+  "durationSeconds": 110
+ },
+ {
+  "videoId": "u01_l06_p01_whiteboard",
+  "lessonId": "6-1",
+  "sectionId": "6-1-s1",
+  "title": "مفهوم التكيف والتكيفات التركيبية للأسماك — الدرس 6-1",
+  "audioFile": "/audio/u01_l06_p01.mp3",
+  "scriptFile": "content/audio-scripts/u01_l06_p01.txt",
+  "durationSeconds": 100
+ },
+ {
+  "videoId": "u01_l06_p02_whiteboard",
+  "lessonId": "6-1",
+  "sectionId": "6-1-s2",
+  "title": "تكيفات الدلفين والتكيفات السلوكية — الدرس 6-1",
+  "audioFile": "/audio/u01_l06_p02.mp3",
+  "scriptFile": "content/audio-scripts/u01_l06_p02.txt",
+  "durationSeconds": 95
+ },
+ {
+  "videoId": "u01_l06_p03_whiteboard",
+  "lessonId": "6-1",
+  "sectionId": "6-1-s3",
+  "title": "التكيفات الفسيولوجية وأسماك الأعماق — الدرس 6-1",
+  "audioFile": "/audio/u01_l06_p03.mp3",
+  "scriptFile": "content/audio-scripts/u01_l06_p03.txt",
+  "durationSeconds": 100
+ },
+ {
+  "videoId": "u01_l06_p04_whiteboard",
+  "lessonId": "6-1",
+  "sectionId": "6-1-s4",
+  "title": "الضغط الأسموزي وتكيف كائنات المياه العذبة — الدرس 6-1",
+  "audioFile": "/audio/u01_l06_p04.mp3",
+  "scriptFile": "content/audio-scripts/u01_l06_p04.txt",
+  "durationSeconds": 100
+ },
+ {
+  "videoId": "u01_l06_p05_whiteboard",
+  "lessonId": "6-1",
+  "sectionId": "6-1-s5",
+  "title": "تكيف كائنات المياه المالحة وأسماك القرش — الدرس 6-1",
+  "audioFile": "/audio/u01_l06_p05.mp3",
+  "scriptFile": "content/audio-scripts/u01_l06_p05.txt",
+  "durationSeconds": 90
+ },
+ {
+  "videoId": "u01_l07_p01_whiteboard",
+  "lessonId": "7-1",
+  "sectionId": "7-1-s1",
+  "title": "مصادر الأكسجين في البيئة المائية — الدرس 7-1",
+  "audioFile": "/audio/u01_l07_p01.mp3",
+  "scriptFile": "content/audio-scripts/u01_l07_p01.txt",
+  "durationSeconds": 90
+ },
+ {
+  "videoId": "u01_l07_p02_whiteboard",
+  "lessonId": "7-1",
+  "sectionId": "7-1-s2",
+  "title": "مصادر ثاني أكسيد الكربون والبناء الضوئي — الدرس 7-1",
+  "audioFile": "/audio/u01_l07_p02.mp3",
+  "scriptFile": "content/audio-scripts/u01_l07_p02.txt",
+  "durationSeconds": 95
+ },
+ {
+  "videoId": "u01_l07_p03_whiteboard",
+  "lessonId": "7-1",
+  "sectionId": "7-1-s3",
+  "title": "ذوبانية الغازين في الماء — الدرس 7-1",
+  "audioFile": "/audio/u01_l07_p03.mp3",
+  "scriptFile": "content/audio-scripts/u01_l07_p03.txt",
+  "durationSeconds": 105
+ },
+ {
+  "videoId": "u01_l07_p04_whiteboard",
+  "lessonId": "7-1",
+  "sectionId": "7-1-s4",
+  "title": "أثر زيادة الأكسجين المذاب — الدرس 7-1",
+  "audioFile": "/audio/u01_l07_p04.mp3",
+  "scriptFile": "content/audio-scripts/u01_l07_p04.txt",
+  "durationSeconds": 85
+ },
+ {
+  "videoId": "u01_l07_p05_whiteboard",
+  "lessonId": "7-1",
+  "sectionId": "7-1-s5",
+  "title": "أثر زيادة ثاني أكسيد الكربون — الدرس 7-1",
+  "audioFile": "/audio/u01_l07_p05.mp3",
+  "scriptFile": "content/audio-scripts/u01_l07_p05.txt",
+  "durationSeconds": 110
+ },
+ {
+  "videoId": "u01_l07_p06_whiteboard",
+  "lessonId": "7-1",
+  "sectionId": "7-1-s6",
+  "title": "أثر نقص ثاني أكسيد الكربون — الدرس 7-1",
+  "audioFile": "/audio/u01_l07_p06.mp3",
+  "scriptFile": "content/audio-scripts/u01_l07_p06.txt",
+  "durationSeconds": 85
+ },
+ {
+  "videoId": "u01_l08_p01_whiteboard",
+  "lessonId": "8-1",
+  "sectionId": "8-1-s1",
+  "title": "الضوء والطيف الكهرومغناطيسي — الدرس 8-1",
+  "audioFile": "/audio/u01_l08_p01.mp3",
+  "scriptFile": "content/audio-scripts/u01_l08_p01.txt",
+  "durationSeconds": 85
+ },
+ {
+  "videoId": "u01_l08_p02_whiteboard",
+  "lessonId": "8-1",
+  "sectionId": "8-1-s2",
+  "title": "الإشعاع الشمسي ونفاذه في الماء — الدرس 8-1",
+  "audioFile": "/audio/u01_l08_p02.mp3",
+  "scriptFile": "content/audio-scripts/u01_l08_p02.txt",
+  "durationSeconds": 90
+ },
+ {
+  "videoId": "u01_l08_p03_whiteboard",
+  "lessonId": "8-1",
+  "sectionId": "8-1-s3",
+  "title": "المناطق الضوئية في مياه المحيطات — الدرس 8-1",
+  "audioFile": "/audio/u01_l08_p03.mp3",
+  "scriptFile": "content/audio-scripts/u01_l08_p03.txt",
+  "durationSeconds": 85
+ },
+ {
+  "videoId": "u01_l08_p04_whiteboard",
+  "lessonId": "8-1",
+  "sectionId": "8-1-s4",
+  "title": "امتصاص الأشعة وألوان الطيف في الماء — الدرس 8-1",
+  "audioFile": "/audio/u01_l08_p04.mp3",
+  "scriptFile": "content/audio-scripts/u01_l08_p04.txt",
+  "durationSeconds": 95
+ },
+ {
+  "videoId": "u01_l08_p05_whiteboard",
+  "lessonId": "8-1",
+  "sectionId": "8-1-s5",
+  "title": "دور الإشعاع الشمسي في توزيع الكائنات البحرية — الدرس 8-1",
+  "audioFile": "/audio/u01_l08_p05.mp3",
+  "scriptFile": "content/audio-scripts/u01_l08_p05.txt",
+  "durationSeconds": 100
+ },
+ {
+  "videoId": "u01_l08_p06_whiteboard",
+  "lessonId": "8-1",
+  "sectionId": "8-1-s6",
+  "title": "الإشعاع الشمسي والحرارة والتيارات — الدرس 8-1",
+  "audioFile": "/audio/u01_l08_p06.mp3",
+  "scriptFile": "content/audio-scripts/u01_l08_p06.txt",
+  "durationSeconds": 95
+ },
+ {
+  "videoId": "u01_l09_p01_whiteboard",
+  "lessonId": "9-1",
+  "sectionId": "9-1-s1",
+  "title": "الموائع والضغط عند نقطة في سائل ساكن — الدرس 9-1",
+  "audioFile": "/audio/u01_l09_p01.mp3",
+  "scriptFile": "content/audio-scripts/u01_l09_p01.txt",
+  "durationSeconds": 95
+ },
+ {
+  "videoId": "u01_l09_p02_whiteboard",
+  "lessonId": "9-1",
+  "sectionId": "9-1-s2",
+  "title": "الضغط المائي وحساب الضغط الكلي — الدرس 9-1",
+  "audioFile": "/audio/u01_l09_p02.mp3",
+  "scriptFile": "content/audio-scripts/u01_l09_p02.txt",
+  "durationSeconds": 100
+ },
+ {
+  "videoId": "u01_l09_p03_whiteboard",
+  "lessonId": "9-1",
+  "sectionId": "9-1-s3",
+  "title": "المثانة الهوائية والتكيف مع العمق — الدرس 9-1",
+  "audioFile": "/audio/u01_l09_p03.mp3",
+  "scriptFile": "content/audio-scripts/u01_l09_p03.txt",
+  "durationSeconds": 95
+ },
+ {
+  "videoId": "u01_l09_p04_whiteboard",
+  "lessonId": "9-1",
+  "sectionId": "9-1-s4",
+  "title": "الهيكل العظمي والهيكل الغضروفي — الدرس 9-1",
+  "audioFile": "/audio/u01_l09_p04.mp3",
+  "scriptFile": "content/audio-scripts/u01_l09_p04.txt",
+  "durationSeconds": 80
+ },
+ {
+  "videoId": "u01_l09_p05_whiteboard",
+  "lessonId": "9-1",
+  "sectionId": "9-1-s5",
+  "title": "الأغشية الخلوية في الأعماق — الدرس 9-1",
+  "audioFile": "/audio/u01_l09_p05.mp3",
+  "scriptFile": "content/audio-scripts/u01_l09_p05.txt",
+  "durationSeconds": 85
+ },
+ {
+  "videoId": "u01_l10_p01_whiteboard",
+  "lessonId": "10-1",
+  "sectionId": "10-1-s1",
+  "title": "مفهوم التوازن البيئي — الدرس 10-1",
+  "audioFile": "/audio/u01_l10_p01.mp3",
+  "scriptFile": "content/audio-scripts/u01_l10_p01.txt",
+  "durationSeconds": 85
+ },
+ {
+  "videoId": "u01_l10_p02_whiteboard",
+  "lessonId": "10-1",
+  "sectionId": "10-1-s2",
+  "title": "توازن العناصر الغذائية وتدفق الطاقة — الدرس 10-1",
+  "audioFile": "/audio/u01_l10_p02.mp3",
+  "scriptFile": "content/audio-scripts/u01_l10_p02.txt",
+  "durationSeconds": 105
+ },
+ {
+  "videoId": "u01_l10_p03_whiteboard",
+  "lessonId": "10-1",
+  "sectionId": "10-1-s3",
+  "title": "مثال الشعاب المرجانية والنظام البيئي البحري — الدرس 10-1",
+  "audioFile": "/audio/u01_l10_p03.mp3",
+  "scriptFile": "content/audio-scripts/u01_l10_p03.txt",
+  "durationSeconds": 80
+ },
+ {
+  "videoId": "u01_l10_p04_whiteboard",
+  "lessonId": "10-1",
+  "sectionId": "10-1-s4",
+  "title": "أثر الأنشطة البشرية على الحياة المائية — الدرس 10-1",
+  "audioFile": "/audio/u01_l10_p04.mp3",
+  "scriptFile": "content/audio-scripts/u01_l10_p04.txt",
+  "durationSeconds": 85
+ },
+ {
+  "videoId": "u01_l10_p05_whiteboard",
+  "lessonId": "10-1",
+  "sectionId": "10-1-s5",
+  "title": "دور الإنسان في المحافظة على التوازن البيئي — الدرس 10-1",
+  "audioFile": "/audio/u01_l10_p05.mp3",
+  "scriptFile": "content/audio-scripts/u01_l10_p05.txt",
+  "durationSeconds": 100
+ },
+ {
+  "videoId": "u01_l10_p06_whiteboard",
+  "lessonId": "10-1",
+  "sectionId": "10-1-s6",
+  "title": "بحث واستقصاء: خطة حماية نهر النيل — الدرس 10-1",
+  "audioFile": "/audio/u01_l10_p06.mp3",
+  "scriptFile": "content/audio-scripts/u01_l10_p06.txt",
+  "durationSeconds": 95
+ }
+]

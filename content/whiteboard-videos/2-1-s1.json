@@ -1,0 +1,146 @@
+{
+  "videoId": "u01_l02_p01_whiteboard",
+  "lessonId": "2-1",
+  "sectionId": "2-1-s1",
+  "title": "تركيب جزيء الماء وقطبيته",
+  "estimatedDuration": 100,
+  "audioFile": "/audio/u01_l02_p01.mp3",
+  "learningGoal": "يصف التركيب والنسب والزاوية ويشرح القطبية",
+  "boardStyle": {
+    "background": "white",
+    "penColor": "#1E40AF",
+    "accentColor": "#F59E0B",
+    "font": "Cairo",
+    "rtl": true
+  },
+  "timeline": [
+    {
+      "time": 0,
+      "type": "write_text",
+      "text": "تركيب جزيء الماء",
+      "position": {
+        "x": 80,
+        "y": 60
+      },
+      "duration": 3
+    },
+    {
+      "time": 5,
+      "type": "draw_shape",
+      "shape": "circle",
+      "position": {
+        "x": 620,
+        "y": 160
+      },
+      "size": {
+        "w": 120,
+        "h": 120
+      },
+      "label": "O",
+      "duration": 3
+    },
+    {
+      "time": 11,
+      "type": "draw_shape",
+      "shape": "circle",
+      "position": {
+        "x": 540,
+        "y": 300
+      },
+      "size": {
+        "w": 70,
+        "h": 70
+      },
+      "label": "H",
+      "duration": 3
+    },
+    {
+      "time": 17,
+      "type": "draw_shape",
+      "shape": "circle",
+      "position": {
+        "x": 700,
+        "y": 300
+      },
+      "size": {
+        "w": 70,
+        "h": 70
+      },
+      "label": "H",
+      "duration": 3
+    },
+    {
+      "time": 21,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 25,
+      "type": "label",
+      "text": "104.5°",
+      "position": {
+        "x": 620,
+        "y": 360
+      },
+      "duration": 2
+    },
+    {
+      "time": 32,
+      "type": "write_text",
+      "text": "O = 88.89%  |  H = 11.11%",
+      "position": {
+        "x": 80,
+        "y": 430
+      },
+      "duration": 4
+    },
+    {
+      "time": 39,
+      "type": "highlight",
+      "target": "88.89%",
+      "color": "#F59E0B",
+      "duration": 2,
+      "text": "88.89%"
+    },
+    {
+      "time": 44,
+      "type": "compare",
+      "left": "δ− على O",
+      "right": "δ+ على H",
+      "text": "سبب القطبية: اختلاف السالبية الكهربية",
+      "duration": 6
+    },
+    {
+      "time": 52,
+      "type": "show_question",
+      "questionId": "q-u01-l02-p01-01",
+      "text": "ما نسبة كتلة الهيدروجين في جزيء الماء؟",
+      "duration": 8
+    },
+    {
+      "time": 60,
+      "type": "erase",
+      "text": "مسح جزء من السبورة",
+      "duration": 2
+    },
+    {
+      "time": 64,
+      "type": "reveal_answer",
+      "text": "11.11%",
+      "duration": 3
+    },
+    {
+      "time": 69,
+      "type": "show_result",
+      "text": "نقطة امتحان: القطبية سببها السالبية الكهربية (ص8)",
+      "duration": 5
+    },
+    {
+      "time": 76,
+      "type": "erase",
+      "text": "مسح",
+      "duration": 2
+    }
+  ]
+}
