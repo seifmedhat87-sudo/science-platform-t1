@@ -46,6 +46,7 @@ interface BoardCanvasProps {
 
 export function BoardCanvas({ state, boardStyle = "paper", className, zoomDuration = 0.6, label }: BoardCanvasProps) {
   const visible = state.elements.filter((element) => element.progress > 0);
+  const [zoomed, setZoomed] = React.useState<RenderedImage | null>(null);
 
   return (
     <div
@@ -83,10 +84,30 @@ export function BoardCanvas({ state, boardStyle = "paper", className, zoomDurati
           {visible
             .filter((element) => element.kind !== "shape" && element.kind !== "arrow" && element.kind !== "highlight")
             .map((element) => (
-              <ElementNode key={element.id} element={element} />
+              <ElementNode key={element.id} element={element} onZoom={setZoomed} />
             ))}
         </div>
       </div>
+
+      {zoomed ? (
+        <div
+          role="dialog"
+          aria-label={zoomed.caption ?? zoomed.alt}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-3"
+          onClick={() => setZoomed(null)}
+        >
+          <div className="max-h-full w-full max-w-3xl overflow-auto rounded-xl bg-background p-2 shadow-xl">
+            {zoomed.src ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={zoomed.src} alt={zoomed.alt} className="mx-auto max-h-[80vh] w-full object-contain" />
+            ) : null}
+            <div className="flex items-center justify-between gap-2 px-1 pt-2 text-xs text-muted-foreground">
+              <span>{zoomed.caption ?? zoomed.alt}</span>
+              <span className="rounded-full border px-2 py-0.5">إغلاق</span>
+            </div>
+          </div>
+        </div>
+      ) : null}
     </div>
   );
 }
@@ -176,12 +197,12 @@ function HighlightNode({ element }: { element: RenderedHighlight }) {
   );
 }
 
-function ElementNode({ element }: { element: BoardElement }) {
+function ElementNode({ element, onZoom }: { element: BoardElement; onZoom?: (element: RenderedImage) => void }) {
   switch (element.kind) {
     case "text":
       return <TextNode element={element} />;
     case "image":
-      return <ImageNode element={element} />;
+      return <ImageNode element={element} onZoom={onZoom} />;
     case "table":
       return <TableNode element={element} />;
     case "compare":
@@ -203,13 +224,13 @@ function TextNode({ element }: { element: RenderedText }) {
   const visibleText = element.text.slice(0, Math.max(0, Math.ceil(element.text.length * element.progress)));
   return (
     <div
-      className="absolute whitespace-pre-wrap leading-snug"
+      className="board-text absolute whitespace-pre-wrap leading-snug"
       style={{
         left: pctX(element.x),
         top: pctY(element.y),
         transform: `translate(${element.align === "center" ? "-50%" : element.align === "end" ? "-100%" : "0"}, -50%)`,
         maxWidth: element.maxWidth ? pctX(element.maxWidth) : "86%",
-        fontSize: cqw(element.size),
+        ["--board-fs" as string]: cqw(element.size),
         color: element.color,
         fontWeight: element.weight,
         textAlign: element.align,
@@ -222,18 +243,21 @@ function TextNode({ element }: { element: RenderedText }) {
   );
 }
 
-function ImageNode({ element }: { element: RenderedImage }) {
+function ImageNode({ element, onZoom }: { element: RenderedImage; onZoom?: (element: RenderedImage) => void }) {
   return (
     <figure
-      className="absolute overflow-hidden rounded-lg border bg-background/60 shadow-sm"
-      style={{
-        left: pctX(element.x),
-        top: pctY(element.y),
-        width: pctX(element.width),
-        height: pctY(element.height),
-        opacity: element.progress,
-        transform: `scale(${0.94 + element.progress * 0.06})`,
-      }}
+      className="board-figure absolute cursor-zoom-in overflow-hidden rounded-lg border bg-background/60 shadow-sm"
+      onClick={() => onZoom?.(element)}
+      style={
+        {
+          left: pctX(element.x),
+          top: pctY(element.y),
+          opacity: element.progress,
+          transform: `scale(${0.94 + element.progress * 0.06})`,
+          "--board-fw": pctX(element.width),
+          "--board-fh": pctY(element.height),
+        } as React.CSSProperties
+      }
     >
       {element.src ? (
         // eslint-disable-next-line @next/next/no-img-element
@@ -413,14 +437,14 @@ function ResultNode({ element }: { element: RenderedResult }) {
 function LabelNode({ element }: { element: RenderedLabel }) {
   return (
     <div
-      className="absolute flex items-center gap-1 rounded-full border bg-background/95 px-2 py-0.5 shadow-sm"
+      className="board-label absolute flex items-center gap-1 rounded-full border bg-background/95 px-2 py-0.5 shadow-sm"
       style={{
         left: pctX(element.x),
         top: pctY(element.y),
         transform: `translateY(-50%) scale(${0.9 + element.progress * 0.1})`,
         opacity: element.progress,
-        fontSize: cqw(12),
-      }}
+        "--board-label-fs": cqw(12),
+      } as React.CSSProperties}
     >
       <span className="size-1.5 rounded-full bg-accent" />
       {element.text}

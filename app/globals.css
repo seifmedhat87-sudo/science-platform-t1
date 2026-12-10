@@ -141,3 +141,28 @@ input[type="range"].scrubber::-moz-range-thumb {
     display: none !important;
   }
 }
+
+/* Board legibility: sizes are board units carried as CSS variables so a phone
+   can scale the written line and the figure without changing the board model. */
+.board-text {
+  font-size: var(--board-fs);
+}
+.board-label {
+  font-size: var(--board-label-fs);
+}
+.board-figure {
+  width: var(--board-fw);
+  height: var(--board-fh);
+}
+@media (max-width: 640px) {
+  .board-text {
+    font-size: calc(var(--board-fs) * 1.7);
+  }
+  .board-label {
+    font-size: calc(var(--board-label-fs) * 1.8);
+  }
+  .board-figure {
+    width: calc(var(--board-fw) * 1.08);
+    height: calc(var(--board-fh) * 1.08);
+  }
+}

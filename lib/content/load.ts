@@ -41,6 +41,45 @@ import type {
  * state instead of failing.
  */
 
+/**
+ * Some figure SVGs are a numbered text list rather than a drawing. Mark them so
+ * the board draws a flow from their own numbered lines instead of showing the list.
+ */
+function attachListFigures(timelines: { figure?: { svg: string | null; listLabels?: string[] } | null }[]): void {
+  for (const timeline of timelines) {
+    const svg = timeline.figure?.svg;
+    if (!svg || !timeline.figure) continue;
+    const relative = svg.slice(svg.indexOf("/figures/") + "/figures/".length);
+    const file = path.join(FIGURES_ROOT, relative);
+    if (!existsSync(file)) continue;
+    const raw = readFileSync(file, "utf8");
+    const texts = Array.from(raw.matchAll(/<text[^>]*>([\s\S]*?)<\/text>/g)).map((match) =>
+      match[1].replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim(),
+    );
+    const numbered: string[] = [];
+    for (let index = 0; index < texts.length; index += 1) {
+      const value = texts[index];
+      const inline = /^(\d+)\s*(.+)$/.exec(value);
+      if (inline && inline[2].trim().length > 2) {
+        numbered.push(inline[2].trim());
+        continue;
+      }
+      // Some SVGs put the number and its label in two separate <text> nodes.
+      if (/^\d+$/.test(value)) {
+        const next = texts[index + 1]?.trim() ?? "";
+        if (next && !/^\d+$/.test(next)) {
+          numbered.push(next);
+          index += 1;
+        }
+      }
+    }
+    const clean = Array.from(new Set(numbered))
+      .map((value) => value.replace(/^[\s،.:-]+|[\s،.:-]+$/g, ""))
+      .filter((value) => value.length >= 4 && value.length <= 34 && !/[،.]/.test(value));
+    if (clean.length >= 2) timeline.figure.listLabels = clean.slice(0, 3);
+  }
+}
+
 export const CONTENT_ROOT = path.join(process.cwd(), "content");
 export const AUDIO_ROOT = path.join(process.cwd(), "public", "audio");
 export const FIGURES_ROOT = path.join(process.cwd(), "public", "figures");
@@ -192,6 +231,7 @@ export function loadContent(): ContentBundle {
   /* figures */
   const figures = adaptFigures(readJson(path.join(FIGURES_ROOT, "figures.json"), warnings));
   attachSectionFigures(timelines, figures);
+  attachListFigures(timelines);
   attachSectionDetails(timelines, sections);
   const scriptedTimelines = timelines.map((timeline) => composeBoardTimeline(timeline));
 

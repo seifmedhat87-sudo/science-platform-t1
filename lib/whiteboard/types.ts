@@ -233,6 +233,8 @@ export interface SectionFigureRef {
   description: string;
   svg: string | null;
   needsTeacherReview: boolean;
+  /** Set when the SVG is really a numbered list: the board draws it as a flow instead. */
+  listLabels?: string[];
 }
 
 /** The book's own drawing brief for the section, when the package has one. */

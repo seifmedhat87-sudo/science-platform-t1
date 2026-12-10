@@ -22,10 +22,10 @@ const COLORS = ["#0F766E", "#0EA5E9", "#F59E0B", "#E11D48", "#6366F1"];
 const INK = "#0F172A";
 const MUTED = "#475569";
 
-const TEXT_X = 300;
-const TEXT_W = 520;
-const TEXT_SIZE = 26;
-const TEXT_TOP = 118;
+const TEXT_X = 500;
+const TEXT_W = 920;
+const TEXT_SIZE = 20;
+const TEXT_TOP = 40;
 const TEXT_BOTTOM = 520;
 
 const FIG = { left: 590, right: 950, top: 130, bottom: 500, cx: 770, cy: 310 };
@@ -233,14 +233,11 @@ function buildFigure(timeline: WhiteboardTimeline, kind: Kind, lines: Line[], st
 /** Places each narration line in the left column, one at a time. */
 type TextEvent = Extract<TimelineEvent, { type: "write_text" }>;
 
-function placeText(event: TextEvent, cursor: { y: number }): TimelineEvent {
+function placeText(event: TextEvent, cursor: { y: number; slot?: number }): TimelineEvent {
   const value = event.text;
-  const charsPerRow = Math.max(12, Math.floor(TEXT_W / (TEXT_SIZE * 0.56)));
-  const rows = Math.max(1, Math.ceil(value.length / charsPerRow));
-  const height = rows * TEXT_SIZE * 1.35;
-  if (cursor.y + height > TEXT_BOTTOM) cursor.y = TEXT_TOP;
-  const center = cursor.y + height / 2;
-  cursor.y += height + 18;
+  // Two fixed slots at the top of the board, so a line never drifts down over the figure.
+  const slot = (cursor.slot = ((cursor.slot ?? -1) + 1) % 2);
+  const center = TEXT_TOP + slot * 72;
   return {
     ...event,
     x: TEXT_X,
@@ -264,42 +261,60 @@ export function composeBoardTimeline(timeline: WhiteboardTimeline): WhiteboardTi
 
   if (hasOwnDrawing) {
     const cursorOwn = { y: TEXT_TOP };
-    const figureSvg = timeline.figure?.svg ?? null;
+    const figure = timeline.figure ?? null;
+    const listLabels = figure?.listLabels ?? [];
+    const figureSvg = figure?.svg ?? null;
+    // With a figure on the board the script's blanket erases are dropped: the
+    // figure stays, and written lines are replaced one at a time.
     const own = timeline.timeline.filter((event) => {
-      if (!figureSvg) return true;
-      // The section's printed figure replaces the crude script shapes.
-      return !["draw_shape", "draw_arrow", "label", "show_image", "show_result"].includes(event.type);
+      if (figureSvg && ["draw_shape", "draw_arrow", "label", "show_image", "show_result", "draw_table", "compare", "show_experiment_step"].includes(event.type)) return false;
+      if (figureSvg && event.type === "erase") return false;
+      return true;
     });
     const events: TimelineEvent[] = own.map((event) =>
       event.type === "write_text" ? placeText(event as TextEvent, cursorOwn) : event,
     );
-    if (figureSvg) {
-      const firstShape = timeline.timeline.find((event) => event.type === "draw_shape" || event.type === "show_image");
-      const anchors = [firstShape ? firstShape.at : Math.max(6, Math.round(timeline.estimatedDuration * 0.12))];
-      for (const event of timeline.timeline) {
-        if (event.type === "erase" && event.at + 1 < timeline.estimatedDuration) anchors.push(event.at + 0.8);
-      }
-      for (const at of anchors.slice(0, 6)) {
-        events.push({
-          id: nextId("figure"),
-          type: "show_image",
-          at,
-          duration: 1.2,
-          src: figureSvg,
-          alt: timeline.figure?.bookLabel ?? timeline.title,
-          caption: `${timeline.figure?.bookLabel ?? ""}${timeline.figure?.page ? ` — ص${timeline.figure.page}` : ""}`.trim(),
-          x: 590,
-          y: 120,
-          width: 360,
-          height: 360,
-        } as TimelineEvent);
-      }
+
+    const firstDraw = timeline.timeline.find((event) => ["draw_shape", "show_image", "draw_table", "compare"].includes(event.type));
+    const early = Math.max(6, Math.round(timeline.estimatedDuration * 0.1));
+    const base = firstDraw ? Math.min(firstDraw.at, early) : early;
+
+    if (figureSvg && listLabels.length >= 2) {
+      // A numbered-list SVG is drawn as the flow it describes: boxes, labels, arrows.
+      const labels = listLabels.slice(0, 3);
+      const boxHeight = 92;
+      const gap = 36;
+      const total = labels.length * boxHeight + (labels.length - 1) * gap;
+      let y = Math.round((BOARD_HEIGHT - total) / 2 + 20);
+      labels.forEach((label, index) => {
+        const at = base + index * 4.5;
+        const color = COLORS[index % COLORS.length];
+        events.push(shape(nextId("flow-box"), at, "rect", 170, y, 660, boxHeight, color, "#F8FAFC"));
+        events.push(textEvent(nextId("flow-label"), at + 0.5, `${index + 1}. ${label}`.slice(0, 58), 500, y + boxHeight / 2, 24, INK, "center", 600));
+        if (index < labels.length - 1) events.push(arrow(nextId("flow-arrow"), at + 3.4, 500, y + boxHeight, 500, y + boxHeight + gap, color));
+        y += boxHeight + gap;
+      });
+    } else if (figureSvg) {
+      events.push({
+        id: nextId("figure"),
+        type: "show_image",
+        at: base,
+        duration: 1.2,
+        src: figureSvg,
+        alt: figure?.bookLabel ?? timeline.title,
+        caption: `${figure?.bookLabel ?? ""}${figure?.page ? ` — ص${figure.page}` : ""}`.trim(),
+        x: 140,
+        y: 150,
+        width: 720,
+        height: 380,
+      } as TimelineEvent);
     }
-    // Keep at most two written lines visible; the timeline's own erase events still clear the board.
+
     const erases: TimelineEvent[] = [];
     const live: string[] = [];
     for (const event of [...events].sort((a, b) => a.at - b.at)) {
       if (event.type !== "write_text") continue;
+      if (event.id.startsWith("flow-") || event.id.startsWith("figure-")) continue;
       live.push(event.id);
       while (live.length > 2) {
         const oldest = live.shift();
