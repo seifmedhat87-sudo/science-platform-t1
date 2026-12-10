@@ -97,9 +97,9 @@ export function SectionDiagram({ timeline, className }: SectionDiagramProps) {
       <div className="flex items-center justify-between gap-2">
         <p className="flex items-center gap-1.5 text-[11px] font-bold text-muted-foreground">
           <BookOpen className="size-3.5" />
-          {figure ? "رسمة القسم من الكتاب" : "رسمة القسم"}
+          {figure?.svg ? "رسمة القسم من الكتاب" : "نقاط القسم الأساسية"}
         </p>
-        {figure?.page ? (
+        {figure?.svg && figure.page ? (
           <Badge variant="outline" className="num text-[10px]">
             ص {figure.page}
           </Badge>
