@@ -179,6 +179,11 @@ input[type="range"].scrubber::-moz-range-thumb {
     transform: none !important;
     max-width: 100% !important;
     text-align: center;
+    /* A long narration line ends with an ellipsis instead of a chopped word. */
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
   }
   .board-text-band .board-text:not(:last-child) {
     display: none;
