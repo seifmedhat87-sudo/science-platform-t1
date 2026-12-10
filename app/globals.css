@@ -170,8 +170,7 @@ input[type="range"].scrubber::-moz-range-thumb {
     flex-direction: column;
     align-items: center;
     justify-content: flex-start;
-    max-height: 42%;
-    overflow: hidden;
+    max-height: 46%;
     padding: 8px 3% 0;
   }
   .board-text-band .board-text {
@@ -179,11 +178,6 @@ input[type="range"].scrubber::-moz-range-thumb {
     transform: none !important;
     max-width: 100% !important;
     text-align: center;
-    /* A long narration line ends with an ellipsis instead of a chopped word. */
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-    overflow: hidden;
   }
   .board-text-band .board-text:not(:last-child) {
     display: none;
